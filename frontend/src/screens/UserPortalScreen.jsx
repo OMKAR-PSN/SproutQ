@@ -39,6 +39,7 @@ export default function UserPortalScreen() {
   const [notes, setNotes] = useState('Urgent meal aid for community shelter');
   const [submitting, setSubmitting] = useState(false);
   const [successResult, setSuccessResult] = useState(null);
+  const [submitError, setSubmitError] = useState('');
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -63,8 +64,9 @@ export default function UserPortalScreen() {
 
       addNeedyRequest(res.request);
       setSuccessResult(res);
+      setSubmitError('');
     } catch (err) {
-      alert(`Submission error: ${err.message}`);
+      setSubmitError(`Could not submit request: ${err.message}`);
     } finally {
       setSubmitting(false);
     }
@@ -151,7 +153,7 @@ export default function UserPortalScreen() {
             {/* Locality in Pune */}
             <div>
               <label style={{ display: 'block', fontSize: 12, fontWeight: 600, color: '#475569', marginBottom: 4 }}>
-                📍 Pune Locality / Area
+                <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}><MapPin size={12} style={{ color: '#64748b' }} /> Pune Locality / Area</span>
               </label>
               <select
                 value={selectedLocality}
@@ -295,6 +297,17 @@ export default function UserPortalScreen() {
               </p>
             </div>
           )}
+          {submitError && (
+            <div style={{
+              marginTop: 12, padding: '10px 12px', borderRadius: 8,
+              background: '#fff1f2', border: '1px solid #fca5a5',
+              fontSize: 13, color: '#be123c', fontWeight: 600,
+              display: 'flex', alignItems: 'center', gap: 6,
+            }}>
+              <AlertCircle size={14} />
+              {submitError}
+            </div>
+          )}
         </div>
 
         {/* Right Column: Live Map & Nearby Relief Points */}
@@ -348,11 +361,13 @@ export default function UserPortalScreen() {
                   <div style={{ fontWeight: 700, fontSize: 13, color: '#0f172a', marginBottom: 2 }}>
                     {ngo.name}
                   </div>
-                  <div style={{ fontSize: 12, color: '#64748b' }}>
-                    📍 {ngo.locality}
+                  <div style={{ fontSize: 12, color: '#64748b', display: 'flex', alignItems: 'center', gap: 4 }}>
+                    <MapPin size={11} style={{ color: '#94a3b8', flexShrink: 0 }} />
+                    {ngo.locality}
                   </div>
-                  <div style={{ fontSize: 11, color: '#1a6b3c', fontWeight: 600, marginTop: 4 }}>
-                    📞 {ngo.contact}
+                  <div style={{ fontSize: 11, color: '#1a6b3c', fontWeight: 600, marginTop: 4, display: 'flex', alignItems: 'center', gap: 4 }}>
+                    <Phone size={11} style={{ flexShrink: 0 }} />
+                    {ngo.contact}
                   </div>
                 </div>
               ))}

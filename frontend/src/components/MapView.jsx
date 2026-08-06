@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import {
-  MapContainer, TileLayer, Marker, Polyline, Tooltip, Popup, useMap, Circle, CircleMarker, ZoomControl,
+  MapContainer, TileLayer, Marker, Polyline, Tooltip, Popup, useMap, Circle, ZoomControl,
 } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { getCategoryColor, CLASSICAL_COLOR, QUANTUM_COLOR } from '../utils/colors';
-import { Phone, Building2, MapPin, HeartHandshake, Utensils, AlertCircle, Eye, EyeOff, Layers } from 'lucide-react';
+import { Phone, Building2, MapPin, Utensils, Layers, Heart, Cookie, ShoppingCart, Droplets, User, Target, Truck } from 'lucide-react';
 
 /* ── SVG & Custom DivIcons ───────────────────────────────────────── */
 const SOURCE_SVG = `<svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2"
@@ -28,14 +28,25 @@ const CATEGORY_LABEL = {
   canned_goods: 'Canned Goods',
 };
 
+/* Inline SVG strings for map markers (Lucide icons rendered as SVG strings) */
+const ICON_SVG = {
+  heart:   `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
+  utensils:`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>`,
+  building:`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><path d="M9 22V12h6v10"/><path d="M8 7h.01"/><path d="M16 7h.01"/><path d="M8 11h.01"/><path d="M16 11h.01"/></svg>`,
+  cookie:  `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/></svg>`,
+  cart:    `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`,
+  droplets:`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/><path d="M12.56 6.6A10.97 10.97 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg>`,
+  user:    `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+};
+
 const SUPPLIER_TYPE_META = {
-  wedding:     { label: 'Wedding Banquet', icon: '💒', color: '#f59e0b', gradient: 'linear-gradient(135deg, #f59e0b, #d97706)' },
-  restaurant:  { label: 'Restaurant / Hotel', icon: '🍽️', color: '#ea580c', gradient: 'linear-gradient(135deg, #ea580c, #c2410c)' },
-  corporate:   { label: 'Corporate IT Pantry', icon: '🏢', color: '#0284c7', gradient: 'linear-gradient(135deg, #0284c7, #0369a1)' },
-  bakery:      { label: 'Commercial Bakery', icon: '🥐', color: '#d97706', gradient: 'linear-gradient(135deg, #d97706, #b45309)' },
-  supermarket: { label: 'Supermarket / Mandi', icon: '🛒', color: '#059669', gradient: 'linear-gradient(135deg, #059669, #047857)' },
-  dairy:       { label: 'Dairy Cooperative', icon: '🥛', color: '#0891b2', gradient: 'linear-gradient(135deg, #0891b2, #0e7490)' },
-  individual:  { label: 'Citizen / Society', icon: '👤', color: '#8b5cf6', gradient: 'linear-gradient(135deg, #8b5cf6, #6d28d9)' },
+  wedding:     { label: 'Wedding Banquet',     iconSvg: ICON_SVG.heart,    color: '#f59e0b', gradient: 'linear-gradient(135deg, #f59e0b, #d97706)' },
+  restaurant:  { label: 'Restaurant / Hotel',  iconSvg: ICON_SVG.utensils, color: '#ea580c', gradient: 'linear-gradient(135deg, #ea580c, #c2410c)' },
+  corporate:   { label: 'Corporate IT Pantry', iconSvg: ICON_SVG.building,  color: '#0284c7', gradient: 'linear-gradient(135deg, #0284c7, #0369a1)' },
+  bakery:      { label: 'Commercial Bakery',   iconSvg: ICON_SVG.cookie,   color: '#d97706', gradient: 'linear-gradient(135deg, #d97706, #b45309)' },
+  supermarket: { label: 'Supermarket / Mandi', iconSvg: ICON_SVG.cart,     color: '#059669', gradient: 'linear-gradient(135deg, #059669, #047857)' },
+  dairy:       { label: 'Dairy Cooperative',   iconSvg: ICON_SVG.droplets, color: '#0891b2', gradient: 'linear-gradient(135deg, #0891b2, #0e7490)' },
+  individual:  { label: 'Citizen / Society',   iconSvg: ICON_SVG.user,     color: '#8b5cf6', gradient: 'linear-gradient(135deg, #8b5cf6, #6d28d9)' },
 };
 
 /* ── DivIcon factories ───────────────────────────────────────────── */
@@ -61,8 +72,8 @@ function makeSupplierIcon(type = 'restaurant', status = 'pending_pickup') {
     html: `
       <div style="position:relative;width:38px;height:38px;display:flex;align-items:center;justify-content:center;">
         ${isPulsing ? `<div style="position:absolute;inset:-4px;border-radius:50%;background:${meta.color};opacity:0.4;animation:ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;"></div>` : ''}
-        <div style="position:relative;width:34px;height:34px;border-radius:50%;background:${meta.gradient};border:2.5px solid white;box-shadow:0 4px 14px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;font-size:16px;">
-          ${meta.icon}
+        <div style="position:relative;width:34px;height:34px;border-radius:50%;background:${meta.gradient};border:2.5px solid white;box-shadow:0 4px 14px rgba(0,0,0,0.3);display:flex;align-items:center;justify-content:center;">
+          ${meta.iconSvg}
         </div>
       </div>
     `,
@@ -336,7 +347,7 @@ export default function MapView({
                     {d.contact_person && <div><strong>Contact:</strong> {d.contact_person} ({d.contact_phone})</div>}
                     {d.assigned_ngo && (
                       <div style={{ marginTop: 6, padding: '6px 8px', background: '#ecfdf5', borderRadius: 6, border: '1px solid #a7f3d0' }}>
-                        <div style={{ color: '#047857', fontWeight: 700, fontSize: 11 }}>🎯 CONNECTED NEAREST NGO:</div>
+                        <div style={{ color: '#047857', fontWeight: 700, fontSize: 11, display: 'flex', alignItems: 'center', gap: 4 }}><Target size={11} /> CONNECTED NEAREST NGO:</div>
                         <div style={{ color: '#065f46', fontWeight: 600, fontSize: 12 }}>{d.assigned_ngo.name}</div>
                         <div style={{ color: '#047857', fontSize: 11 }}>
                           {d.assigned_ngo.distance_km} km away &bull; ETA: ~{d.assigned_ngo.eta_minutes || 15} mins
@@ -375,9 +386,9 @@ export default function MapView({
                 <span style={{ fontFamily: 'Plus Jakarta Sans, sans-serif', fontSize: 12 }}>
                   <strong>{d.supplier_name}</strong> &rarr; <strong>{d.assigned_ngo.name}</strong>
                   <br />
-                  📦 {d.quantity_kg} kg (~{d.servings_count || d.quantity_kg * 2} meals) &bull; ₹{d.food_value_inr?.toLocaleString('en-IN') || 0}
+                  {d.quantity_kg} kg (~{d.servings_count || d.quantity_kg * 2} meals) &bull; ₹{d.food_value_inr?.toLocaleString('en-IN') || 0}
                   <br />
-                  📍 {d.assigned_ngo.distance_km} km &bull; Status: {d.status?.replace('_', ' ').toUpperCase()}
+                  {d.assigned_ngo.distance_km} km away &bull; Status: {d.status?.replace('_', ' ').toUpperCase()}
                 </span>
               </Tooltip>
             </Polyline>
@@ -487,7 +498,9 @@ export default function MapView({
           <span>Verified Pune NGOs</span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
-          <span style={{ fontSize: 13 }}>💒🍽️</span>
+          <span style={{ width: 18, height: 18, borderRadius: '50%', background: 'linear-gradient(135deg,#f59e0b,#ea580c)', display:'flex', alignItems:'center', justifyContent:'center', flexShrink:0 }}>
+            <Utensils size={10} color="white" />
+          </span>
           <span>Food Suppliers (Weddings / Rest.)</span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>

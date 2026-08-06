@@ -24,15 +24,17 @@ export default function AdminPortalScreen({ onNavigate }) {
   const [phone, setPhone] = useState('+91 20 2553 0100');
   const [submitting, setSubmitting] = useState(false);
   const [addSuccess, setAddSuccess] = useState('');
+  const [addError, setAddError] = useState('');
 
   const handleAddDonation = async (e) => {
     e.preventDefault();
     setSubmitting(true);
     setAddSuccess('');
+    setAddError('');
     try {
-      const res = await api.donateSurplus({
+      const res = await api.donateSupplierSurplus({
         instance_id: instance?.instance_id || null,
-        donor_name: donorName,
+        supplier_name: donorName,
         category,
         quantity_kg: parseFloat(quantityKg),
         expiry_hours: parseFloat(expiryHours),
@@ -42,7 +44,7 @@ export default function AdminPortalScreen({ onNavigate }) {
       setAddSuccess(`Surplus batch from '${donorName}' registered for quantum dispatch!`);
       setDonorName('');
     } catch (err) {
-      alert(`Error adding surplus: ${err.message}`);
+      setAddError(`Could not register surplus: ${err.message}`);
     } finally {
       setSubmitting(false);
     }
@@ -54,7 +56,7 @@ export default function AdminPortalScreen({ onNavigate }) {
       setInstance(res);
       setInstanceId(res.instance_id);
     } catch (err) {
-      alert(`Error loading Pune full network: ${err.message}`);
+      setAddError(`Error loading Pune network: ${err.message}`);
     }
   };
 
@@ -324,8 +326,21 @@ export default function AdminPortalScreen({ onNavigate }) {
               marginTop: 12, padding: '10px 12px', borderRadius: 8,
               background: '#f0fdf4', border: '1px solid #bbf7d0',
               fontSize: 12, color: '#166534', fontWeight: 600,
+              display: 'flex', alignItems: 'center', gap: 6,
             }}>
+              <CheckCircle2 size={14} />
               {addSuccess}
+            </div>
+          )}
+          {addError && (
+            <div style={{
+              marginTop: 12, padding: '10px 12px', borderRadius: 8,
+              background: '#fff1f2', border: '1px solid #fca5a5',
+              fontSize: 12, color: '#be123c', fontWeight: 600,
+              display: 'flex', alignItems: 'center', gap: 6,
+            }}>
+              <AlertCircle size={14} />
+              {addError}
             </div>
           )}
         </div>

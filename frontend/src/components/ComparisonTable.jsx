@@ -1,4 +1,4 @@
-import { CheckCircle, XCircle } from 'lucide-react';
+import { CheckCircle, XCircle, Cpu, Atom, Search } from 'lucide-react';
 
 function Gap({ pct }) {
   const good = pct !== null && pct !== undefined && Math.abs(pct) < 5;
@@ -37,14 +37,20 @@ export default function ComparisonTable({ classicalResult, quantumResult, compar
           <tr className="bg-brand-50 border-b-2 border-brand-200">
             <th className="py-3 px-4 text-left text-gray-600 font-bold">Metric</th>
             <th className="py-3 px-4 text-center text-forest-700 font-bold">
-              🟢 Classical ILP
+              <span style={{ display:'inline-flex', alignItems:'center', gap:6 }}>
+                <Cpu size={14} className="text-forest-600" /> Classical ILP
+              </span>
             </th>
             <th className="py-3 px-4 text-center text-brand-700 font-bold">
-              🟠 QAOA
+              <span style={{ display:'inline-flex', alignItems:'center', gap:6 }}>
+                <Atom size={14} className="text-brand-600" /> QAOA
+              </span>
             </th>
             {ex && (
               <th className="py-3 px-4 text-center text-gray-600 font-bold">
-                ⚫ Exact Brute-force
+                <span style={{ display:'inline-flex', alignItems:'center', gap:6 }}>
+                  <Search size={14} className="text-gray-500" /> Exact Brute-force
+                </span>
               </th>
             )}
           </tr>
