@@ -150,9 +150,9 @@ function Shell() {
       }}>
         <div style={{
           maxWidth: 1440, margin: '0 auto',
-          padding: '0 20px',
-          height: 64,
-          display: 'flex', alignItems: 'center', gap: 14,
+          padding: '8px 20px',
+          minHeight: 64,
+          display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap',
         }}>
           <Logo />
 
@@ -167,7 +167,7 @@ function Shell() {
             background: isVendor ? '#fff7ed' : '#f0fdf4',
             color: isVendor ? '#9a3412' : '#166534',
             fontSize: 12, fontWeight: 700,
-            whiteSpace: 'nowrap',
+            whiteSpace: 'nowrap', flexShrink: 0,
           }}>
             {isVendor ? (
               <Store size={15} className="text-brand-600" />
@@ -185,6 +185,7 @@ function Shell() {
               padding: '5px 10px', borderRadius: 8,
               background: '#f1f5f9', border: '1px solid #cbd5e1',
               color: '#475569', fontSize: 12, fontWeight: 600, cursor: 'pointer',
+              whiteSpace: 'nowrap', flexShrink: 0,
             }}
             title="Log out and return to Portal Selection Login page"
           >
@@ -197,11 +198,11 @@ function Shell() {
             onClick={() => setShowWeatherModal(true)}
             style={{
               display: 'flex', alignItems: 'center', gap: 6,
-              padding: '6px 12px', borderRadius: 99,
+              padding: '5px 10px', borderRadius: 99,
               background: weather.spoilage_multiplier > 1.3 ? '#fff1f2' : '#f8fafc',
               border: `1px solid ${weather.spoilage_multiplier > 1.3 ? '#fecdd3' : '#e2e8f0'}`,
               fontSize: 12, fontWeight: 600, color: '#334155', cursor: 'pointer',
-              whiteSpace: 'nowrap',
+              whiteSpace: 'nowrap', flexShrink: 0,
             }}
             title="Click to view weather planning & simulate heatwave/monsoon"
           >
@@ -217,15 +218,15 @@ function Shell() {
               fontSize: 10, fontWeight: 700,
               color: weather.spoilage_multiplier > 1.3 ? '#e11d48' : '#16a34a',
             }}>
-              ({weather.spoilage_multiplier}x spoilage)
+              ({weather.spoilage_multiplier}x)
             </span>
           </button>
 
           {/* Spacer */}
-          <div style={{ flex: 1 }} />
+          <div style={{ flex: 1, minWidth: 10 }} />
 
           {/* Tab nav */}
-          <nav style={{ display: 'flex', gap: 4 }}>
+          <nav style={{ display: 'flex', gap: 4, alignItems: 'center', overflowX: 'auto', whiteSpace: 'nowrap', maxWidth: '100%' }}>
             {activeTabs.map(({ id, label, icon: Icon }) => (
               <button
                 key={id}
@@ -234,8 +235,8 @@ function Shell() {
                 className={`nav-tab ${tab === id ? 'nav-tab-active' : 'nav-tab-inactive'}`}
                 style={{ opacity: id === 'solve' && !instance ? 0.4 : 1 }}
               >
-                <Icon size={13} style={{ display: 'inline', marginRight: 5, verticalAlign: 'middle' }} />
-                {label}
+                <Icon size={14} />
+                <span>{label}</span>
               </button>
             ))}
           </nav>
@@ -249,11 +250,11 @@ function Shell() {
             disabled={demoRunning}
             style={{
               display: 'flex', alignItems: 'center', gap: 7,
-              padding: '7px 16px', borderRadius: 8,
+              padding: '6px 14px', borderRadius: 8,
               background: demoRunning ? '#f1ede8' : '#1e293b',
               color: demoRunning ? '#94a3b8' : 'white',
               border: 'none', cursor: demoRunning ? 'not-allowed' : 'pointer',
-              fontSize: 13, fontWeight: 600,
+              fontSize: 12, fontWeight: 700,
               transition: 'all 0.2s',
               whiteSpace: 'nowrap',
               flexShrink: 0,

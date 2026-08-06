@@ -91,7 +91,7 @@
 
   /* Nav */
   .nav-tab {
-    @apply px-4 py-2 rounded-lg font-medium text-sm transition-all duration-150 cursor-pointer;
+    @apply px-3 py-1.5 rounded-lg font-semibold text-xs transition-all duration-150 cursor-pointer whitespace-nowrap inline-flex items-center gap-1.5 flex-shrink-0;
   }
 
   .nav-tab-active {
