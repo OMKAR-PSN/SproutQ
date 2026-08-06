@@ -81,23 +81,6 @@ function makeNgoIcon(demand_kg = 100, isVerifiedAll = false) {
   });
 }
 
-function makeUserNeedIcon() {
-  return L.divIcon({
-    className: '',
-    iconSize: [36, 36],
-    iconAnchor: [18, 18],
-    popupAnchor: [0, -22],
-    html: `
-      <div style="position:relative;width:36px;height:36px;display:flex;align-items:center;justify-content:center;">
-        <div style="position:absolute;inset:0;border-radius:50%;background:#38bdf8;opacity:0.6;animation:ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;"></div>
-        <div style="position:relative;width:30px;height:30px;border-radius:50%;background:#0284c7;border:2.5px solid white;box-shadow:0 4px 12px rgba(2,132,199,0.5);display:flex;align-items:center;justify-content:center;">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="white"/></svg>
-        </div>
-      </div>
-    `,
-  });
-}
-
 /* ── Auto-fit bounds ─────────────────────────────────────────────── */
 function FitBounds({ instance, allNgos, needyRequests, supplierDonations }) {
   const map = useMap();
@@ -401,64 +384,7 @@ export default function MapView({
           );
         })}
 
-        {/* 5. Needy User-Input Pinned Requests */}
-        {needyRequests.map(r => (
-          <Marker
-            key={r.id}
-            position={[r.lat, r.lon]}
-            icon={makeUserNeedIcon()}
-          >
-            <Popup>
-              <div style={{ fontFamily: 'Plus Jakarta Sans, sans-serif', fontSize: 13, minWidth: 220, padding: 2 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 4 }}>
-                  <HeartHandshake size={16} className="text-sky-600" />
-                  <strong style={{ fontSize: 14, color: '#0284c7' }}>Needy Food Request</strong>
-                </div>
-                <div style={{ color: '#475569', fontSize: 12, lineHeight: 1.5 }}>
-                  <div><strong>Requester:</strong> {r.requester_name}</div>
-                  <div><strong>Portion / Need:</strong> {r.servings_or_kg} kg ({CATEGORY_LABEL[r.category] || r.category})</div>
-                  <div><strong>Locality:</strong> {r.locality}</div>
-                  <div><strong>Urgency:</strong> Level {r.urgency} / 3</div>
-                  {r.closest_ngo && (
-                    <div style={{ marginTop: 6, padding: '6px 8px', background: '#f0fdf4', borderRadius: 6, border: '1px solid #bbf7d0' }}>
-                      <strong style={{ color: '#166534', display: 'block' }}>Matched Relief Hub:</strong>
-                      <span style={{ fontSize: 11, color: '#15803d' }}>
-                        {r.closest_ngo.name} ({r.closest_ngo.distance_km} km away)
-                      </span>
-                    </div>
-                  )}
-                </div>
-              </div>
-            </Popup>
-          </Marker>
-        ))}
-
-        {/* 6. Routes: Direct Needy User to NGO dispatch lines */}
-        {needyRequests.map((r, idx) => {
-          if (!r.closest_ngo || !r.lat || !r.lon) return null;
-          const ngoCoord = coordMap[r.closest_ngo.id];
-          if (!ngoCoord) return null;
-          return (
-            <Polyline
-              key={`needy-link-${idx}`}
-              positions={[[r.lat, r.lon], ngoCoord]}
-              pathOptions={{
-                color: '#0284c7',
-                weight: 2.5,
-                dashArray: '4 4',
-                opacity: 0.8,
-              }}
-            >
-              <Tooltip sticky>
-                <span style={{ fontFamily: 'Plus Jakarta Sans, sans-serif', fontSize: 12 }}>
-                  <strong>Needy Relief Route:</strong> {r.closest_ngo.name} &rarr; {r.requester_name} ({r.closest_ngo.distance_km} km)
-                </span>
-              </Tooltip>
-            </Polyline>
-          );
-        })}
-
-        {/* 7. Classical ILP routes — solid green */}
+        {/* 5. Classical ILP routes — solid green */}
         <AnimatedLines
           assignments={classicalResult?.assignments}
           color={CLASSICAL_COLOR}
@@ -467,7 +393,7 @@ export default function MapView({
           label="Classical ILP"
         />
 
-        {/* 8. Quantum QAOA routes — dashed purple */}
+        {/* 6. Quantum QAOA routes — dashed purple */}
         <AnimatedLines
           assignments={quantumResult?.assignments}
           color={QUANTUM_COLOR}
@@ -567,10 +493,6 @@ export default function MapView({
         <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
           <span style={{ width: 14, height: 3, background: '#f59e0b', borderRadius: 2 }} />
           <span>Supplier &rarr; NGO Route</span>
-        </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
-          <span style={{ width: 10, height: 10, borderRadius: '50%', background: '#0284c7' }} />
-          <span>Needy User Request</span>
         </div>
         {showMicroZones && (
           <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>

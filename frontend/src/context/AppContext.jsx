@@ -141,48 +141,7 @@ export function AppProvider({ children }) {
     } catch { /* ignore */ }
   }, []);
 
-  const [needyRequests, setNeedyRequests] = useState([
-    {
-      id: 'NEED-DEMO-01',
-      requester_name: 'Kothrud Shelter for Senior Citizens',
-      category: 'cooked_meals',
-      servings_or_kg: 35.0,
-      urgency: 3,
-      locality: 'Kothrud / Paud Road',
-      lat: 18.5065,
-      lon: 73.8090,
-      contact_phone: '+91 98220 44551',
-      notes: 'Hot lunch meals needed for 70 senior residents.',
-      status: 'Allocated to Nearest NGO Hub',
-      closest_ngo: {
-        id: 'NGO_PUN_05',
-        name: 'Seva Sahayog Foundation (Food Relief Cell)',
-        locality: 'Kothrud / Paud Road',
-        distance_km: 0.35,
-        contact: 'Community Coordinator (+91 20 2538 4411)',
-      },
-    },
-    {
-      id: 'NEED-DEMO-02',
-      requester_name: 'Hinjawadi Migrant Worker Relief Kitchen',
-      category: 'produce',
-      servings_or_kg: 60.0,
-      urgency: 2,
-      locality: 'Hinjawadi IT Hub',
-      lat: 18.5880,
-      lon: 73.7410,
-      contact_phone: '+91 94220 18833',
-      notes: 'Fresh vegetables and lentils required for evening community dinner.',
-      status: 'Allocated to Nearest NGO Hub',
-      closest_ngo: {
-        id: 'NGO_PUN_12',
-        name: 'Tara Mobile Creches Kitchen',
-        locality: 'Hinjawadi IT Hub',
-        distance_km: 0.42,
-        contact: 'Creche Kitchen (+91 20 6653 2200)',
-      },
-    }
-  ]);
+  const [needyRequests, setNeedyRequests] = useState([]);
   const [activeUserRequest, setActiveUserRequest] = useState(null);
 
   // ---- Solvers Results ----
