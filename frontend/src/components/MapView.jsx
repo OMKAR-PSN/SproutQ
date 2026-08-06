@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import {
-  MapContainer, TileLayer, Marker, Polyline, Tooltip, Popup, useMap, Circle, CircleMarker,
+  MapContainer, TileLayer, Marker, Polyline, Tooltip, Popup, useMap, Circle, CircleMarker, ZoomControl,
 } from 'react-leaflet';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
@@ -210,7 +210,9 @@ export default function MapView({
         zoom={12}
         style={{ height: '100%', width: '100%', minHeight: 450 }}
         scrollWheelZoom
+        zoomControl={false}
       >
+        <ZoomControl position="bottomright" />
         <TileLayer
           attribution='&copy; <a href="https://carto.com/">CARTO</a> &copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>'
           url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
