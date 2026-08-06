@@ -5,42 +5,13 @@ import {
   Sparkles, CheckCircle2, MapPin, Activity, Flame, HeartHandshake, KeyRound, Mail, User
 } from 'lucide-react';
 
+import SproutQLogo from '../components/SproutQLogo';
+
 /* ── SproutQ Logo Header for Login ── */
 function LoginLogo() {
   return (
-    <div className="flex items-center justify-center gap-3 mb-4">
-      <div style={{
-        width: 48, height: 48,
-        background: 'linear-gradient(135deg, #1a6b3c 0%, #e8500a 100%)',
-        borderRadius: 14,
-        display: 'flex', alignItems: 'center', justifyContent: 'center',
-        boxShadow: '0 8px 20px rgba(26, 107, 60, 0.25)',
-      }}>
-        <svg viewBox="0 0 24 24" width="26" height="26" fill="none"
-          stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M12 22V12" />
-          <path d="M5 12C5 7.029 9 3 14 3c0 5-4 9-9 9z" fill="white" stroke="none" />
-          <circle cx="17" cy="10" r="1.5" fill="white" stroke="none"/>
-          <circle cx="17" cy="14" r="1.5" fill="white" stroke="none"/>
-          <line x1="14" y1="10" x2="15.5" y2="10" stroke="white" strokeWidth="1.5"/>
-          <line x1="14" y1="14" x2="15.5" y2="14" stroke="white" strokeWidth="1.5"/>
-        </svg>
-      </div>
-      <div>
-        <div style={{
-          fontFamily: "'Plus Jakarta Sans', sans-serif",
-          fontWeight: 800,
-          fontSize: 26,
-          color: '#0f172a',
-          letterSpacing: '-0.04em',
-          lineHeight: 1.1,
-        }}>
-          SproutQ
-        </div>
-        <div style={{ fontSize: 12, color: '#64748b', fontWeight: 600 }}>
-          Quantum Food Redistribution Network &bull; Pune Region
-        </div>
-      </div>
+    <div className="flex items-center justify-center mb-4">
+      <SproutQLogo size="large" layout="vertical" showSubtitle={true} />
     </div>
   );
 }
