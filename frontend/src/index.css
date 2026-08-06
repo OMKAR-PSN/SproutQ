@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..900;1,14..32,300..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design Tokens ─────────────────────────────────────────────── */
+:root {
+  --color-brand:     #e8500a;
+  --color-brand-lt:  #fff4ee;
+  --color-forest:    #1a6b3c;
+  --color-forest-lt: #edf7f1;
+  --color-quantum:   #5b21b6;
+  --color-quantum-lt:#f5f0ff;
+  --color-slate:     #1e293b;
+  --color-muted:     #64748b;
+  --color-border:    #e8e2da;
+  --color-surface:   #faf8f5;
+  --radius-card:     14px;
+  --shadow-card:     0 1px 4px rgba(0,0,0,0.06), 0 4px 20px rgba(0,0,0,0.04);
+  --shadow-elevate:  0 2px 8px rgba(0,0,0,0.08), 0 8px 32px rgba(0,0,0,0.06);
+}
+
+@layer base {
+  html { font-size: 16px; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: var(--color-surface);
+    color: var(--color-slate);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* ── Component Classes ─────────────────────────────────────────── */
+@layer components {
+
+  /* Buttons */
+  .btn {
+    @apply inline-flex items-center gap-2 font-semibold rounded-xl
+           px-5 py-2.5 text-sm transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-[#e8500a] hover:bg-[#c94309] active:scale-[0.98] text-white shadow-sm;
+  }
+
+  .btn-forest {
+    @apply btn bg-[#1a6b3c] hover:bg-[#155a31] active:scale-[0.98] text-white shadow-sm;
+  }
+
+  .btn-quantum {
+    @apply btn bg-[#5b21b6] hover:bg-[#4c1d95] active:scale-[0.98] text-white shadow-sm;
+  }
+
+  .btn-ghost {
+    @apply btn border border-[#e8e2da] bg-white hover:bg-[#faf8f5]
+           text-[#1e293b] hover:border-[#d4ccc3];
+  }
+
+  .btn-secondary {
+    @apply btn-forest;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-[#e8500a] text-[#e8500a] hover:bg-[#fff4ee];
+  }
+
+  /* Cards */
+  .card {
+    background: #ffffff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: 1.5rem;
+  }
+
+  .card-inset {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1rem;
+  }
+
+  /* Nav */
+  .nav-tab {
+    @apply px-4 py-2 rounded-lg font-medium text-sm transition-all duration-150 cursor-pointer;
+  }
+
+  .nav-tab-active {
+    background: var(--color-brand);
+    color: white;
+    box-shadow: 0 1px 4px rgba(232,80,10,0.3);
+  }
+
+  .nav-tab-inactive {
+    color: var(--color-muted);
+  }
+
+  .nav-tab-inactive:hover {
+    background: #f1ede8;
+    color: var(--color-slate);
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold;
+  }
+
+  .badge-green  { background: #dcfce7; color: #15803d; }
+  .badge-orange { background: #ffedd5; color: #c2410c; }
+  .badge-purple { background: #ede9fe; color: #6d28d9; }
+  .badge-gray   { background: #f1f5f9; color: #475569; }
+
+  /* Section labels */
+  .section-label {
+    @apply text-xs font-bold uppercase tracking-widest text-[#94a3b8];
+  }
+
+  /* Slider */
+  input[type="range"] {
+    @apply h-1.5 rounded-full appearance-none cursor-pointer;
+    background: #e8e2da;
+    accent-color: var(--color-brand);
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px; height: 18px;
+    border-radius: 50%;
+    background: var(--color-brand);
+    border: 2px solid white;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+  }
+}
+
+/* ── Leaflet overrides ────────────────────────────────────────── */
+.leaflet-container {
+  font-family: 'Inter', system-ui, sans-serif !important;
+  border-radius: 10px;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 10px !important;
+  box-shadow: var(--shadow-elevate) !important;
+}
+.leaflet-tooltip {
+  border-radius: 8px !important;
+  font-size: 12px !important;
+  font-family: 'Inter', sans-serif !important;
+  box-shadow: var(--shadow-card) !important;
+  border: 1px solid #e8e2da !important;
+  padding: 6px 10px !important;
+}
+
+/* ── Custom scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--color-surface); }
+::-webkit-scrollbar-thumb { background: #d4ccc3; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #b8afa6; }
+
+/* ── Map marker styles (SVG-based, no emoji) ──────────────────── */
+.map-source-pin {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  border: 2.5px solid white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.22);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.map-source-pin:hover {
+  transform: scale(1.15);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+.map-source-pin svg { width: 14px; height: 14px; }
+
+.map-ngo-pin {
+  border-radius: 8px 8px 8px 2px;
+  border: 2.5px solid white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.22);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  background: #1a6b3c;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.map-ngo-pin:hover {
+  transform: scale(1.12);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+.map-ngo-pin svg { width: 14px; height: 14px; }
+
+/* ── Allocation line animation ────────────────────────────────── */
+@keyframes lineReveal {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.line-animate {
+  animation: lineReveal 0.4s ease-out forwards;
+  opacity: 0;
+}
+
+/* ── Fade-up animation ────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fadeUp 0.22s ease-out; }
+
+/* ── Quantum popover ──────────────────────────────────────────── */
+.quantum-popover {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0; right: 0;
+  background: white;
+  border: 1px solid #ddd6fe;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: #4c1d95;
+  box-shadow: var(--shadow-elevate);
+  z-index: 10;
+  animation: fadeUp 0.18s ease-out;
+}
+
+/* ── Step connector line ──────────────────────────────────────── */
+.step-connector {
+  width: 28px; height: 1px;
+  background: #e8e2da;
+  flex-shrink: 0;
+}
+.step-connector.done { background: #1a6b3c; }

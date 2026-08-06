@@ -1,0 +1,16 @@
+# Pinned to known-compatible versions -- newer qiskit (1.x/2.x) breaks the
+# Sampler primitive API used by qiskit-algorithms 0.2.x. If you must use
+# newer qiskit, migrate to qiskit.primitives.StatevectorSampler and check
+# qiskit-algorithms release notes for the QAOA primitive interface changes.
+qiskit==0.45.3
+qiskit-aer==0.13.3
+qiskit-algorithms==0.2.2
+qiskit-optimization==0.6.1
+pulp==2.8.0
+pandas
+numpy<2
+matplotlib
+plotly
+fastapi
+uvicorn[standard]
+python-multipart
