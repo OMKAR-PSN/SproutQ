@@ -14,8 +14,8 @@ import urllib.parse
 import json
 from typing import Dict, Any, Optional, List
 
-# OpenWeatherMap API configuration (Default Pune API Key)
-WEATHER_API_KEY = os.environ.get("WEATHER_API_KEY", "d7300926e706ae2a590e31bb626311e6")
+# OpenWeatherMap API configuration
+WEATHER_API_KEY = os.environ.get("WEATHER_API_KEY", "")
 WEATHER_API_URL = os.environ.get("WEATHER_API_URL", "https://api.openweathermap.org/data/2.5/weather")
 
 # Default baseline Pune coordinates
