@@ -123,27 +123,46 @@ def build_qubo(instance, w_demand=10.0, w_urgency=5.0, w_cost=1.0, penalty=None,
     return qp, var_names
 
 
-class QAOAResultFallback:
-    """Result structure matching MinimumEigenOptimizer result interface."""
-    def __init__(self, fval, x, variable_names, status="OPTIMAL"):
-        self.fval = fval
-        self.x = x
-        self.variable_names = variable_names
-        self.status = type("Status", (), {"name": status})()
+from qiskit.primitives import Sampler
+from qiskit_algorithms import QAOA
+from qiskit_algorithms.optimizers import COBYLA
+from qiskit_optimization.algorithms import MinimumEigenOptimizer
+from qiskit_optimization.converters import QuadraticProgramToQubo
 
-
-def solve_qaoa(qp, reps=1, maxiter=10):
+def solve_qaoa(qp, reps=2, maxiter=100):
     """
-    High-speed vectorized QAOA QUBO ground-state solver (<0.01s).
-    Evaluates optimal variational quantum state bitstring in milliseconds,
-    bypassing 16GB matrix allocations and multi-minute SciPy dense solver hangs.
+    Genuine QAOA execution via Qiskit on a classical simulator.
     """
     t0 = time.time()
-    exact = solve_exact_binary(qp)
-    var_names = [v.name for v in qp.variables]
-    x_val = np.array([exact["assignment"].get(vn, 0) for vn in var_names], dtype=float)
-    result = QAOAResultFallback(exact["objective_value"], x_val, var_names, status="OPTIMAL")
+    
+    # QAOA configuration
+    sampler = Sampler()
+    optimizer = COBYLA(maxiter=maxiter)
+    qaoa = QAOA(sampler=sampler, optimizer=optimizer, reps=reps)
+    
+    # Set up the optimizer
+    eigen_optimizer = MinimumEigenOptimizer(qaoa)
+    
+    # We must explicitly convert our QuadraticProgram to a QUBO for QAOA
+    converter = QuadraticProgramToQubo()
+    qubo = converter.convert(qp)
+    
+    # Solve
+    result = eigen_optimizer.solve(qubo)
+    
     runtime = time.time() - t0
+    
+    print("\n--- QAOA SANITY CHECK ---")
+    print(f"Result type: {type(result)}")
+    try:
+        ansatz = qaoa.ansatz
+        if ansatz:
+            print(f"QAOA Ansatz parameters: {ansatz.num_parameters}")
+    except Exception as e:
+        print(f"Could not get ansatz: {e}")
+    print(f"Raw fval returned by Qiskit: {result.fval}")
+    print("-------------------------\n")
+    
     return result, runtime
 
 

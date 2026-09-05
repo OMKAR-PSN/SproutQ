@@ -69,11 +69,14 @@ def run(instance_path=None, weather=None):
     print("=" * 60)
     qaoa_result, qaoa_runtime = solve_qaoa(qp)
     qaoa_assignments = decode_result(qaoa_result, var_names, inst)
-    print(f"Objective: {qaoa_result.fval:.2f}")
+    # Qiskit MinimumEigenOptimizer flips the sign for maximize problems
+    qaoa_true_value = -qaoa_result.fval if qaoa_result.fval < 0 else qaoa_result.fval
+    
+    print(f"Objective: {qaoa_true_value:.2f}")
     print(f"Runtime: {qaoa_runtime:.2f}s")
     print(f"Assignments: {qaoa_assignments}")
 
-    gap = 100 * (exact['objective_value'] - qaoa_result.fval) / abs(exact['objective_value']) \
+    gap = 100 * (exact['objective_value'] - qaoa_true_value) / abs(exact['objective_value']) \
         if exact['objective_value'] else 0
 
     print()
@@ -83,7 +86,7 @@ def run(instance_path=None, weather=None):
     summary = {
         "n_qubits": n_qubits,
         "exact_optimum": exact['objective_value'],
-        "qaoa_result": round(qaoa_result.fval, 2),
+        "qaoa_result": round(qaoa_true_value, 2),
         "optimality_gap_pct": round(gap, 2),
         "exact_runtime_sec": exact['runtime_sec'],
         "qaoa_runtime_sec": round(qaoa_runtime, 4),

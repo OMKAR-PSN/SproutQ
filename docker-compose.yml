@@ -7,6 +7,7 @@ services:
     volumes:
       # Mount the src directory so code changes reflect instantly without rebuilding
       - ./src:/app/src
+      - ./data:/app/data
     environment:
       - PYTHONUNBUFFERED=1
 
