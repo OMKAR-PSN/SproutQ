@@ -1,0 +1,217 @@
+{
+  "retrieved_utc": "2026-11-10T04:58:17.626238+00:00",
+  "items": {
+    "de_agency_meta": {
+      "ok": true,
+      "url": "https://data.delaware.gov/api/views/drmh-cny3.json",
+      "status": 200,
+      "bytes": 20414,
+      "sha256": "a4c7ea387c6b7c1736431d40fa265bbb7f45aa4d2b4b3954c01c9aeb0fdf7f52",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\de_drmh_cny3_meta.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "de_agency_rows": {
+      "ok": true,
+      "url": "https://data.delaware.gov/resource/drmh-cny3.json?$limit=2000",
+      "status": 200,
+      "bytes": 49333,
+      "sha256": "2e150e38e1e5df0dbfa0e7e93d4fb5f67ccb6f6f7a931f67760e94324b9979e2",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\de_drmh_cny3_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "de_mobile_meta": {
+      "ok": true,
+      "url": "https://data.delaware.gov/api/views/ykhe-m9et.json",
+      "status": 200,
+      "bytes": 18880,
+      "sha256": "88b5194e4e2f48298411a8cca2e71e2d11864ff7ad4b55955c880f44f0012726",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\de_ykhe_m9et_meta.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "de_mobile_rows": {
+      "ok": true,
+      "url": "https://data.delaware.gov/resource/ykhe-m9et.json?$limit=2000",
+      "status": 200,
+      "bytes": 47561,
+      "sha256": "dc330aa22edcdf01852d527b66c01490c0f0c6cd84cc06f9d739085ea62afac3",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\de_ykhe_m9et_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "de_catalog": {
+      "ok": true,
+      "url": "https://api.us.socrata.com/api/catalog/v1?domains=data.delaware.gov&q=food",
+      "status": 200,
+      "bytes": 127926,
+      "sha256": "250f21b116af7e7d38f8967f884f5a51448e10602c0f072008a6e1d114714724",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\de_food_catalog.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "socrata_foodbank_pounds": {
+      "ok": true,
+      "url": "https://api.us.socrata.com/api/catalog/v1?q=food+bank+pounds&only=datasets&limit=20",
+      "status": 200,
+      "bytes": 54683,
+      "sha256": "0e0750d45637eae0d49ef52dbbe6ee24cc1b3c7c6e8585fb73ad5c2a1062ba3c",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\socrata_foodbank_pounds.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "nyc_gap_rows": {
+      "ok": true,
+      "url": "https://data.cityofnewyork.us/resource/4kc9-zrs2.json?$limit=2000",
+      "status": 200,
+      "bytes": 201583,
+      "sha256": "c85f479b1acc3edfcb282a4997255cfb3a665096e7c421ebb6ea0569c88bdcc6",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\nyc_4kc9_zrs2_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "nyc_cfc_meta": {
+      "ok": true,
+      "url": "https://data.cityofnewyork.us/api/views/mpqk-skis.json",
+      "status": 200,
+      "bytes": 10589,
+      "sha256": "ffb5b6cf65ab982d4108aae54a75e72dc9f8babb1aaa3bb4594cf14ba3662bef",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\nyc_mpqk_skis_meta.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "nyc_cfc_rows": {
+      "ok": true,
+      "url": "https://data.cityofnewyork.us/resource/mpqk-skis.json?$limit=2000",
+      "status": 200,
+      "bytes": 18664,
+      "sha256": "faa12c3b4b3e004a9c4b8975cd7478d7ec3006b46786dd4c414e64c3b0d4a7ec",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\nyc_mpqk_skis_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "seattle_meta": {
+      "ok": true,
+      "url": "https://cos-data.seattle.gov/api/views/kkzf-ntnu.json",
+      "status": 200,
+      "bytes": 20857,
+      "sha256": "e1836f4f6aa11eab1c39706e63750a89d01f146dae20f177ea1b9e5f5aaa4b37",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\seattle_kkzf_ntnu_meta.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "seattle_rows": {
+      "ok": true,
+      "url": "https://cos-data.seattle.gov/resource/kkzf-ntnu.json?$limit=1000",
+      "status": 200,
+      "bytes": 121765,
+      "sha256": "dab4c32b9b2ff4f0b57559e003fd5791760c2b1ae1a32c46d3c4a862d950b468",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\seattle_kkzf_ntnu_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "mesa_meta": {
+      "ok": true,
+      "url": "https://citydata.mesaaz.gov/api/views/p4v3-2bab.json",
+      "status": 200,
+      "bytes": 23569,
+      "sha256": "d80ea9cb71d093ac44503a999dbd2499390359c5cebcea2d9b75060bfe1689d6",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\mesa_p4v3_2bab_meta.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "mesa_rows": {
+      "ok": true,
+      "url": "https://citydata.mesaaz.gov/resource/p4v3-2bab.json?$limit=1000",
+      "status": 200,
+      "bytes": 15545,
+      "sha256": "ce7d76db9bead66e6880bbfa190f78b9da7483ec8a8fb382b4dd3976c9d7b8aa",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\mesa_p4v3_2bab_rows.json",
+      "content_type": "application/json;charset=utf-8"
+    },
+    "zenodo_18354909_record": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/18354909",
+      "status": 200,
+      "bytes": 4515,
+      "sha256": "b993833a28a36e9b387c1b42f21b42dce41926dbbb2dfdc5da87d8345692dca3",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_18354909_record.json",
+      "content_type": null
+    },
+    "zenodo_23105385_record": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/23105385",
+      "status": 200,
+      "bytes": 27117,
+      "sha256": "db49893fa31df8c8b326ef3887a04cc2d7d814a9738458f4733e73c1bb38e5ce",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_23105385_record.json",
+      "content_type": null
+    },
+    "zenodo_14950594_record": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/14950594",
+      "status": 200,
+      "bytes": 5923,
+      "sha256": "d5df38b9ee72b4bd2825c2ec1defda1050b1a18009f3045b9e806b36de0ea674",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_14950594_record.json",
+      "content_type": null
+    },
+    "zenodo_23660393_record": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/23660393",
+      "status": 200,
+      "bytes": 11382,
+      "sha256": "1b6fc6b191387bb5d45dbf4e1417842ef917de42a34f1ebc0ba168da5f09f1fb",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_23660393_record.json",
+      "content_type": null
+    },
+    "zenodo_14950594_donations": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/14950594/files/Food_Donations.csv/content",
+      "status": 200,
+      "bytes": 1156,
+      "sha256": "7fe8e530174a46798d7a2887f009687ddbfffdb71945ed45de64c959ec33647a",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_14950594_Food_Donations.csv",
+      "content_type": null
+    },
+    "zenodo_14950594_deliveries": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/14950594/files/Rider_Deliveries.csv/content",
+      "status": 200,
+      "bytes": 687,
+      "sha256": "91bf1022c8b9aff323de07c50a53952549760cdffccaeaeae48b0fee1c4a2441",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_14950594_Rider_Deliveries.csv",
+      "content_type": null
+    },
+    "zenodo_23105385_dict": {
+      "ok": true,
+      "url": "https://zenodo.org/api/records/23105385/files/data_dictionary.csv/content",
+      "status": 200,
+      "bytes": 42998,
+      "sha256": "f826f54ee7d6baa548c1844d33fafb1adab8995d5d9f17ae00f755926ac25262",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\zenodo_23105385_data_dictionary.csv",
+      "content_type": null
+    },
+    "pmc_ckan": {
+      "ok": false,
+      "url": "https://opendata.pmc.gov.in/api/3/action/package_search?q=food",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    "mendeley_tehran": {
+      "ok": true,
+      "url": "https://data.mendeley.com/api/datasets/mr9kbjkjk8",
+      "status": 200,
+      "bytes": 37161,
+      "sha256": "176603b62c73d868d49e23c175f728d33bf99bd9ef426a76749e2a5f8af6858e",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\mendeley_mr9kbjkjk8.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "openmeteo_pune_2025": {
+      "ok": true,
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.5204&longitude=73.8567&start_date=2025-04-01&end_date=2025-09-30&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Cwind_speed_10m%2Cpressure_msl&daily=temperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata",
+      "status": 200,
+      "bytes": 196364,
+      "sha256": "9998595e9199481c5137ae33e703db53a792fea736093249f7fb376963f9bd6e",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\openmeteo_pune_2025_apr_sep_daily_hourly.json",
+      "content_type": "application/json; charset=utf-8"
+    },
+    "openmeteo_prev_runs_test": {
+      "ok": true,
+      "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=18.5204&longitude=73.8567&start_date=2025-05-01&end_date=2025-05-07&hourly=temperature_2m%2Ctemperature_2m_previous_day1%2Cprecipitation%2Cprecipitation_previous_day1&timezone=Asia%2FKolkata",
+      "status": 200,
+      "bytes": 7012,
+      "sha256": "af8c5d09de4bbff7caff9dc48f8541b20c5296c9318e61e0253ee9f507b0bd19",
+      "file": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\sanket_2026\\raw_data\\candidates\\openmeteo_prev_runs_pune_test.json",
+      "content_type": "application/json; charset=utf-8"
+    }
+  }
+}

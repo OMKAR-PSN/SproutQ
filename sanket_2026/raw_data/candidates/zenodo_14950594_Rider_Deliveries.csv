@@ -1,0 +1,21 @@
+Rider_ID,Assigned_Donation,Vehicle_Type,Delivery_Status,Delivery_Time
+500,5,Van,Failed,2/1/2025
+501,2,Bike,Failed,3/1/2025
+502,4,Bike,Completed,4/1/2025
+503,8,Van,Completed,5/1/2025
+504,9,Van,In Progress,6/1/2025
+505,9,Bike,Failed,7/1/2025
+506,12,Car,Completed,8/1/2025
+507,9,Bike,Failed,9/1/2025
+508,16,Van,In Progress,10/1/2025
+509,3,Bike,Failed,11/1/2025
+510,7,Bike,In Progress,12/1/2025
+511,20,Bike,In Progress,13/1/2025
+512,16,Bike,Completed,14/1/2025
+513,15,Bike,Completed,15/1/2025
+514,3,Van,Completed,16/1/2025
+515,4,Van,In Progress,17/1/2025
+516,14,Bike,Failed,18/1/2025
+517,11,Car,Completed,19/1/2025
+518,4,Van,Failed,20/1/2025
+519,20,Car,Failed,21/1/2025

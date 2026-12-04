@@ -1,0 +1,162 @@
+{
+  "status": "Optimal",
+  "objective_value": 17565.3,
+  "runtime_sec": 0.6105,
+  "assignments": [
+    {
+      "source": "S3",
+      "ngo": "N1",
+      "kg": 45.4,
+      "distance_km": 1.32
+    },
+    {
+      "source": "S3",
+      "ngo": "N2",
+      "kg": 46.8,
+      "distance_km": 2.76
+    },
+    {
+      "source": "S5",
+      "ngo": "N5",
+      "kg": 39.5,
+      "distance_km": 3.68
+    },
+    {
+      "source": "S5",
+      "ngo": "N7",
+      "kg": 28.2,
+      "distance_km": 4.16
+    },
+    {
+      "source": "S7",
+      "ngo": "N3",
+      "kg": 72.9,
+      "distance_km": 9.45
+    },
+    {
+      "source": "S7",
+      "ngo": "N9",
+      "kg": 38.8,
+      "distance_km": 9.05
+    },
+    {
+      "source": "S8",
+      "ngo": "N1",
+      "kg": 10.6,
+      "distance_km": 2.56
+    },
+    {
+      "source": "S8",
+      "ngo": "N12",
+      "kg": 30.6,
+      "distance_km": 4.98
+    },
+    {
+      "source": "S11",
+      "ngo": "N8",
+      "kg": 61.9,
+      "distance_km": 1.71
+    },
+    {
+      "source": "S11",
+      "ngo": "N12",
+      "kg": 10.9,
+      "distance_km": 5.26
+    },
+    {
+      "source": "S15",
+      "ngo": "N1",
+      "kg": 16.5,
+      "distance_km": 6.27
+    },
+    {
+      "source": "S15",
+      "ngo": "N7",
+      "kg": 29.7,
+      "distance_km": 9.14
+    },
+    {
+      "source": "S15",
+      "ngo": "N11",
+      "kg": 61.7,
+      "distance_km": 7.36
+    },
+    {
+      "source": "S16",
+      "ngo": "N5",
+      "kg": 9.1,
+      "distance_km": 7.4
+    },
+    {
+      "source": "S16",
+      "ngo": "N15",
+      "kg": 54.0,
+      "distance_km": 1.79
+    },
+    {
+      "source": "S18",
+      "ngo": "N3",
+      "kg": 73.4,
+      "distance_km": 7.5
+    },
+    {
+      "source": "S18",
+      "ngo": "N4",
+      "kg": 67.9,
+      "distance_km": 1.74
+    },
+    {
+      "source": "S18",
+      "ngo": "N12",
+      "kg": 49.1,
+      "distance_km": 6.86
+    },
+    {
+      "source": "S21",
+      "ngo": "N13",
+      "kg": 26.6,
+      "distance_km": 8.89
+    },
+    {
+      "source": "S21",
+      "ngo": "N15",
+      "kg": 38.0,
+      "distance_km": 7.0
+    },
+    {
+      "source": "S22",
+      "ngo": "N6",
+      "kg": 36.8,
+      "distance_km": 1.43
+    },
+    {
+      "source": "S22",
+      "ngo": "N13",
+      "kg": 22.8,
+      "distance_km": 3.78
+    },
+    {
+      "source": "S23",
+      "ngo": "N4",
+      "kg": 15.0,
+      "distance_km": 2.6
+    },
+    {
+      "source": "S23",
+      "ngo": "N10",
+      "kg": 64.2,
+      "distance_km": 12.12
+    },
+    {
+      "source": "S23",
+      "ngo": "N14",
+      "kg": 95.5,
+      "distance_km": 9.76
+    }
+  ],
+  "total_shipped_kg": 1045.9,
+  "demand_satisfaction_pct": 88.0,
+  "supply_utilization_pct": 33.4,
+  "n_variables": 271,
+  "weather_applied": false
+}

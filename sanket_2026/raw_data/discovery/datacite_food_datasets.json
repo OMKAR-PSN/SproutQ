@@ -1,0 +1,3907 @@
+{
+  "data": [
+    {
+      "id": "10.5281/zenodo.23660519",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23660519",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23660519",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Matic",
+            "familyName": "Sokli\u010d",
+            "name": "Sokli\u010d, Matic",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0002-5259-5109"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Peter",
+            "familyName": "Seljak",
+            "name": "Seljak, Peter",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0003-0291-1959"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "ETRI skupina"
+            ],
+            "givenName": "Lenka",
+            "familyName": "Puh",
+            "name": "Puh, Lenka",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Ilona",
+            "familyName": "Rac",
+            "name": "Rac, Ilona",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4344-267X"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Osrednjeslovenska (Ljubljana region): Survey on wellbeing impact of package-based vs. canteen-based food donation"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-26",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23660518",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Survey on wellbeing impacts of receiving redistributed food in 3 different locations."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "European Commission",
+            "funderIdentifier": "10.13039/501100000780",
+            "awardTitle": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "101061051"
+          },
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "UK Research and Innovation",
+            "funderIdentifier": "10.13039/100014013",
+            "awardTitle": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "10041384"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23660519",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-10-29T11:04:02Z",
+        "registered": "2026-10-29T11:04:02Z",
+        "published": null,
+        "updated": "2026-10-29T11:04:02Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23660518",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23660518",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Matic",
+            "familyName": "Sokli\u010d",
+            "name": "Sokli\u010d, Matic",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0002-5259-5109"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Peter",
+            "familyName": "Seljak",
+            "name": "Seljak, Peter",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0003-0291-1959"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "ETRI skupina"
+            ],
+            "givenName": "Lenka",
+            "familyName": "Puh",
+            "name": "Puh, Lenka",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Ilona",
+            "familyName": "Rac",
+            "name": "Rac, Ilona",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4344-267X"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Osrednjeslovenska (Ljubljana region): Survey on wellbeing impact of package-based vs. canteen-based food donation"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-26",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23660519",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Survey on wellbeing impacts of receiving redistributed food in 3 different locations."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "European Commission",
+            "funderIdentifier": "10.13039/501100000780",
+            "awardTitle": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "101061051"
+          },
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "UK Research and Innovation",
+            "funderIdentifier": "10.13039/100014013",
+            "awardTitle": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "10041384"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23660518",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-10-29T11:04:02Z",
+        "registered": "2026-10-29T11:04:02Z",
+        "published": null,
+        "updated": "2026-10-29T11:04:02Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23660392",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23660392",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Matic",
+            "familyName": "Sokli\u010d",
+            "name": "Sokli\u010d, Matic",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0002-5259-5109"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Ilona",
+            "familyName": "Rac",
+            "name": "Rac, Ilona",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4344-267X"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "University of Ljubljana"
+            ],
+            "givenName": "Emil",
+            "familyName": "Erjavec",
+            "name": "Erjavec, Emil",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-4577-0178"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Osrednjeslovenska (Ljubljana region): Food Redistribution System Dynamics Model: Variables, Scenario Inputs and Simulation Results"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-26",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23660393",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This dataset documents a system dynamics model developed to analyse the operational feasibility, labour configuration, costs and outcomes of surplus food redistribution organisations. The package includes an English variable list, key equations/program code, scenario inputs, calibration inputs, deterministic scenario results and Monte Carlo summary results. The model integrates accounting and logistics data from Etri, qualitative insights from focus groups and interviews, and regional calibration assumptions for urban and rural scenarios."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "European Commission",
+            "funderIdentifier": "10.13039/501100000780",
+            "awardTitle": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "101061051"
+          },
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "UK Research and Innovation",
+            "funderIdentifier": "10.13039/100014013",
+            "awardTitle": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "10041384"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23660392",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-10-29T11:03:53Z",
+        "registered": "2026-10-29T11:03:53Z",
+        "published": null,
+        "updated": "2026-10-29T11:03:53Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23660393",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23660393",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23660393",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Matic",
+            "familyName": "Sokli\u010d",
+            "name": "Sokli\u010d, Matic",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0002-5259-5109"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Ilona",
+            "familyName": "Rac",
+            "name": "Rac, Ilona",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4344-267X"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "University of Ljubljana"
+            ],
+            "givenName": "Emil",
+            "familyName": "Erjavec",
+            "name": "Erjavec, Emil",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-4577-0178"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Osrednjeslovenska (Ljubljana region): Food Redistribution System Dynamics Model: Variables, Scenario Inputs and Simulation Results"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-26",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23660392",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This dataset documents a system dynamics model developed to analyse the operational feasibility, labour configuration, costs and outcomes of surplus food redistribution organisations. The package includes an English variable list, key equations/program code, scenario inputs, calibration inputs, deterministic scenario results and Monte Carlo summary results. The model integrates accounting and logistics data from Etri, qualitative insights from focus groups and interviews, and regional calibration assumptions for urban and rural scenarios."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "European Commission",
+            "funderIdentifier": "10.13039/501100000780",
+            "awardTitle": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "101061051"
+          },
+          {
+            "funderIdentifierType": "Crossref Funder ID",
+            "funderName": "UK Research and Innovation",
+            "funderIdentifier": "10.13039/100014013",
+            "awardTitle": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+            "awardNumber": "10041384"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23660393",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-10-29T11:03:52Z",
+        "registered": "2026-10-29T11:03:52Z",
+        "published": null,
+        "updated": "2026-10-29T11:03:52Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23396986",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23396986",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23396986",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Santi",
+            "familyName": "Novani",
+            "name": "Novani, Santi",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-2193-6898"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Yasmin",
+            "familyName": "Shofiyyah",
+            "name": "Shofiyyah, Yasmin",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0003-4222-6948"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Universiti Malaysia Pahang Al-Sultan Abdullah"
+            ],
+            "givenName": "Yudi",
+            "familyName": "Fernando",
+            "name": "Fernando, Yudi",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-0907-886X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Alyani Khalisha Zahra",
+            "familyName": "Amalia",
+            "name": "Amalia, Alyani Khalisha Zahra",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data and simulation code for \"Modelling Social Signalling in Food Bank Donation for Food Waste Reduction\""
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "food bank"
+          },
+          {
+            "subject": "food waste"
+          },
+          {
+            "subject": "donation behaviour"
+          },
+          {
+            "subject": "agent-based modelling"
+          },
+          {
+            "subject": "PLS-SEM"
+          },
+          {
+            "subject": "soft systems methodology"
+          },
+          {
+            "subject": "Indonesia"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-15",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.23396985",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This record contains the data and code supporting the article \u201cModelling Social Signalling in Food Bank Donation for Food Waste Reduction\u201d (submitted to Cleaner and Responsible Consumption). It includes: (1) the anonymised survey dataset (n = 400) used in the PLS-SEM analysis; (2) the SmartPLS model file; (3) an R script (abm_foodbank_rev3.R) that implements the agent-based simulation and reproduces all reported simulation results (four scenarios, 100 replications each, random seeds 1\u2013100) and the sensitivity analysis; (4) AnyLogic model files for the four scenarios; and (5) a README describing the files and how to run them. Interview transcripts are not included to protect informant confidentiality."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderName": "School of Business and Management, Institut Teknologi Bandung",
+            "awardTitle": "PPMI ITB 2023"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23396986",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2026-10-16T06:03:46Z",
+        "registered": "2026-10-16T06:03:46Z",
+        "published": null,
+        "updated": "2026-10-16T06:03:46Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23396985",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23396985",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Santi",
+            "familyName": "Novani",
+            "name": "Novani, Santi",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-2193-6898"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Yasmin",
+            "familyName": "Shofiyyah",
+            "name": "Shofiyyah, Yasmin",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0009-0003-4222-6948"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Universiti Malaysia Pahang Al-Sultan Abdullah"
+            ],
+            "givenName": "Yudi",
+            "familyName": "Fernando",
+            "name": "Fernando, Yudi",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-0907-886X"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "School of Business and Management, Institut Teknologi Bandung"
+            ],
+            "givenName": "Alyani Khalisha Zahra",
+            "familyName": "Amalia",
+            "name": "Amalia, Alyani Khalisha Zahra",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Data and simulation code for \"Modelling Social Signalling in Food Bank Donation for Food Waste Reduction\""
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "food bank"
+          },
+          {
+            "subject": "food waste"
+          },
+          {
+            "subject": "donation behaviour"
+          },
+          {
+            "subject": "agent-based modelling"
+          },
+          {
+            "subject": "PLS-SEM"
+          },
+          {
+            "subject": "soft systems methodology"
+          },
+          {
+            "subject": "Indonesia"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-15",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23396986",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This record contains the data and code supporting the article \u201cModelling Social Signalling in Food Bank Donation for Food Waste Reduction\u201d (submitted to Cleaner and Responsible Consumption). It includes: (1) the anonymised survey dataset (n = 400) used in the PLS-SEM analysis; (2) the SmartPLS model file; (3) an R script (abm_foodbank_rev3.R) that implements the agent-based simulation and reproduces all reported simulation results (four scenarios, 100 replications each, random seeds 1\u2013100) and the sensitivity analysis; (4) AnyLogic model files for the four scenarios; and (5) a README describing the files and how to run them. Interview transcripts are not included to protect informant confidentiality."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [
+          {
+            "funderName": "School of Business and Management, Institut Teknologi Bandung",
+            "awardTitle": "PPMI ITB 2023"
+          }
+        ],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23396985",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 1,
+        "versionOfCount": 0,
+        "created": "2026-10-16T06:03:46Z",
+        "registered": "2026-10-16T06:03:46Z",
+        "published": null,
+        "updated": "2026-10-16T06:03:46Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.3886/e216021v1",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.3886/e216021v1",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Brittni",
+            "familyName": "Echols",
+            "name": "Brittni Echols",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Bhagyashree",
+            "familyName": "Katare",
+            "name": "Bhagyashree Katare",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "lang": "en",
+            "title": "A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality"
+          },
+          {
+            "titleType": "Subtitle",
+            "lang": "en",
+            "title": "Version 1"
+          }
+        ],
+        "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "study"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.3886/e216021",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "V1",
+        "rightsList": [],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Data and code uploaded for the analysis presented in the paper <br>A Food Pantry Nutrition\nEducation Program RCT: Food Choices and Diet-Quality  <br>",
+            "lang": "en"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://www.icpsr.umich.edu/sites/icpsr/view/studies/216021/versions/V1",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2025-01-17T21:29:17Z",
+        "registered": "2025-01-17T21:29:17Z",
+        "published": null,
+        "updated": "2026-10-13T22:42:07Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gesis.icpsr",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.3886/e216021",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.3886/e216021",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Brittni",
+            "familyName": "Echols",
+            "name": "Brittni Echols",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "givenName": "Bhagyashree",
+            "familyName": "Katare",
+            "name": "Bhagyashree Katare",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "lang": "en",
+            "title": "A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality"
+          },
+          {
+            "titleType": "Subtitle",
+            "lang": "en",
+            "title": "Archival Version"
+          }
+        ],
+        "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": "en",
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "study"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.3886/e216021v1",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "V0",
+        "rightsList": [],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Data and code uploaded for the analysis presented in the paper <br>A Food Pantry Nutrition\nEducation Program RCT: Food Choices and Diet-Quality  <br>",
+            "lang": "en"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://www.icpsr.umich.edu/sites/icpsr/view/studies/216021",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 1,
+        "versionOfCount": 0,
+        "created": "2025-01-17T21:29:15Z",
+        "registered": "2025-01-17T21:29:16Z",
+        "published": null,
+        "updated": "2026-10-13T22:42:07Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gesis.icpsr",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.20558879",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.20558879",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Culverhouse College of Business, University of Alabama, Tuscaloosa, AL, USA"
+            ],
+            "familyName": "Lewis, Dwight W., Jr.",
+            "name": "Lewis, Dwight W., Jr.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7107-7975"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Industrial and Systems Engineering, College of Engineering, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Lauren B.",
+            "familyName": "Davis",
+            "name": "Davis, Lauren B.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-4958-5375"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Marketing and Supply Chain Management, Willie A. Deese College of Business and Economics, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Shona D.",
+            "familyName": "Morgan",
+            "name": "Morgan, Shona D.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4712-6922"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Synthetic Food Bank Network Dataset"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "food banks"
+          },
+          {
+            "subject": "food security"
+          },
+          {
+            "subject": "food insecurity"
+          },
+          {
+            "subject": "synthetic data"
+          },
+          {
+            "subject": "preference modeling"
+          },
+          {
+            "subject": "Plackett-Luce"
+          },
+          {
+            "subject": "spatial accessibility"
+          },
+          {
+            "subject": "E2SFCA"
+          },
+          {
+            "subject": "origin-destination matrices"
+          },
+          {
+            "subject": "operations research"
+          },
+          {
+            "subject": "reproducible research"
+          },
+          {
+            "subject": "West Alabama Food Bank"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-02",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementedBy",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifier": "https://github.com/UnivAL-IDA/synthetic-foodbank-network-dataset",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.23105385",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasVersion",
+            "relatedIdentifier": "10.5281/zenodo.20558880",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "1.0.1",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "A fully synthetic, openly licensed dataset describing a multi-stakeholder food bank network: clients with demographic attributes and modeled food preferences (stated and revealed), partner pantries with locations and operating hours, grocery-store and residential donors, volunteers with availability and delivery capacity, an inventory catalog, a stream of donation events, simulated pickup, delivery, and volunteer-shift histories, and driving-time origin-destination (OD) matrices connecting block groups, pantries, donors, and clients.\n\n\nThe data is modeled on the West Alabama Food Bank nine-county service area but contains no real individuals, addresses, or identifying information. It is generated from open demographic inputs (American Community Survey tables and a fitted spatial point process) together with a preference model fit to a consented research survey. Only fitted model parameters, distributional summaries, and fully regenerated synthetic records are released, so the dataset can be inspected, regenerated, and reused without privacy constraints.\n\n\nUnderstanding the columns. Start with DATA_DICTIONARY.md in the file list above: every table, column, data type and join key, with an entity-relationship diagram, a join-key reference and cross-stage join recipes. data_dictionary.csv carries the same content as one row per file and column, for tooling, and previews as a table in the browser. README.md orients you to the record. None of the three requires downloading the archive. The dictionary also travels inside the archive at docs/data_dictionary.md, alongside per-stage schema files under 01_synthetic_data_generator/schemas/ and 02_preference_modeling/schemas/.\n\n\nWhat is in this record. 53 Apache Parquet tables, 6 JSON model-fit diagnostics, 1 Markdown fit summary, and one archive containing the complete project (all of the data together with the generation pipeline, schema documentation, and source code) for users who prefer a single download.\n\n\n\n\nSynthetic core entities (12 tables). clients, pantries, pantry_hours, donors_grocery, donors_residential, volunteers, volunteer_availability, inventory_catalog, donations, and the three 12-month behavioral histories client_pickup_history, client_delivery_history, volunteer_shift_history.\n\nSpatial backbone (4 tables). wafb_block_groups, wafb_bg_demographics, alabama_counties, ms_block_group_weights.\n\nPreferences (6 tables). Per-client synthesized preferences and catalog projections for both the revealed and the stated model, plus the two crosswalks linking mock-store items to catalog stock-keeping units.\n\nFitted preference parameters and diagnostics (4 tables, 4 JSON). Per-item utilities and category-by-demographic coefficients for the revealed and stated models, with their cross-validation and fit diagnostics.\n\nTravel-time decay (1 table, 1 JSON). Global and per-tract fitted decay parameters.\n\nPantry utilization, two views (6 tables). The realized view is computed from the simulated pickup history. The predicted view is a Huff-model forecast and is deposited under a huff_ filename prefix, because a Zenodo record is a flat namespace and the two views share base names. They are complementary rather than competing.\n\nPantry-choice model (1 table, 1 JSON, 1 Markdown). The fitted multinomial-logit coefficients and their projection onto the synthetic pantry network. This is the model that generates the pickup history, so it is what you need in order to audit the realized flows or substitute a choice model of your own.\n\nOrigin-destination travel-time matrices (19 tables). A master location key plus 18 matrices covering six entity-pair configurations across three time-of-day windows. These are the bulk of the volume.\n\n\n\nHow to use the data. The tables are Apache Parquet and load directly in pandas, polars, DuckDB, R (arrow), and Spark. Entities join on client_id, pantry_id, donor_id, volunteer_id, sku_id, and block_group_geoid; the OD matrices join through the location key table. The dictionary's join-key reference gives the full map. Runnable tutorials and worked examples are maintained in a companion GitHub repository that will be made public when the accompanying Data Descriptor is published; until then, the archive in this record is self-contained and carries the pipeline and documentation.\n\n\nHow to cite. If you use this dataset, please cite the accompanying Data Descriptor (Nature Scientific Data, in preparation; citation forthcoming). Until it is published, please cite this Zenodo dataset by its DOI. Cite the version DOI to refer to these exact files, or the concept DOI to refer to the dataset generally, in which case the link always resolves to the newest version.\n\n\nLicense. The dataset and its documentation are released under CC-BY-4.0; the accompanying source code (in the bundled archive and the companion repository) is released under the MIT License.\n\n\nFunded under the U.S. National Science Foundation SHARING program (Award No. 2125600). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation."
+          },
+          {
+            "descriptionType": "Other",
+            "description": "Unpublished draft deposited for confidential peer review and collaborator access. Source code MIT; synthetic data and documentation CC-BY-4.0."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.20558879",
+        "contentUrl": null,
+        "metadataVersion": 2,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 2,
+        "versionOfCount": 0,
+        "created": "2026-09-30T17:33:10Z",
+        "registered": "2026-09-30T17:33:11Z",
+        "published": null,
+        "updated": "2026-10-02T17:04:42Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.23105385",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.23105385",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:23105385",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Culverhouse College of Business, University of Alabama, Tuscaloosa, AL, USA"
+            ],
+            "familyName": "Lewis, Dwight W., Jr.",
+            "name": "Lewis, Dwight W., Jr.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7107-7975"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Industrial and Systems Engineering, College of Engineering, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Lauren B.",
+            "familyName": "Davis",
+            "name": "Davis, Lauren B.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-4958-5375"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Marketing and Supply Chain Management, Willie A. Deese College of Business and Economics, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Shona D.",
+            "familyName": "Morgan",
+            "name": "Morgan, Shona D.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4712-6922"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Synthetic Food Bank Network Dataset"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "food banks"
+          },
+          {
+            "subject": "food security"
+          },
+          {
+            "subject": "food insecurity"
+          },
+          {
+            "subject": "synthetic data"
+          },
+          {
+            "subject": "preference modeling"
+          },
+          {
+            "subject": "Plackett-Luce"
+          },
+          {
+            "subject": "spatial accessibility"
+          },
+          {
+            "subject": "E2SFCA"
+          },
+          {
+            "subject": "origin-destination matrices"
+          },
+          {
+            "subject": "operations research"
+          },
+          {
+            "subject": "reproducible research"
+          },
+          {
+            "subject": "West Alabama Food Bank"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-10-02",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementedBy",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifier": "https://github.com/UnivAL-IDA/synthetic-foodbank-network-dataset",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.20558879",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "1.0.1",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "A fully synthetic, openly licensed dataset describing a multi-stakeholder food bank network: clients with demographic attributes and modeled food preferences (stated and revealed), partner pantries with locations and operating hours, grocery-store and residential donors, volunteers with availability and delivery capacity, an inventory catalog, a stream of donation events, simulated pickup, delivery, and volunteer-shift histories, and driving-time origin-destination (OD) matrices connecting block groups, pantries, donors, and clients.\n\n\nThe data is modeled on the West Alabama Food Bank nine-county service area but contains no real individuals, addresses, or identifying information. It is generated from open demographic inputs (American Community Survey tables and a fitted spatial point process) together with a preference model fit to a consented research survey. Only fitted model parameters, distributional summaries, and fully regenerated synthetic records are released, so the dataset can be inspected, regenerated, and reused without privacy constraints.\n\n\nUnderstanding the columns. Start with DATA_DICTIONARY.md in the file list above: every table, column, data type and join key, with an entity-relationship diagram, a join-key reference and cross-stage join recipes. data_dictionary.csv carries the same content as one row per file and column, for tooling, and previews as a table in the browser. README.md orients you to the record. None of the three requires downloading the archive. The dictionary also travels inside the archive at docs/data_dictionary.md, alongside per-stage schema files under 01_synthetic_data_generator/schemas/ and 02_preference_modeling/schemas/.\n\n\nWhat is in this record. 53 Apache Parquet tables, 6 JSON model-fit diagnostics, 1 Markdown fit summary, and one archive containing the complete project (all of the data together with the generation pipeline, schema documentation, and source code) for users who prefer a single download.\n\n\n\n\nSynthetic core entities (12 tables). clients, pantries, pantry_hours, donors_grocery, donors_residential, volunteers, volunteer_availability, inventory_catalog, donations, and the three 12-month behavioral histories client_pickup_history, client_delivery_history, volunteer_shift_history.\n\nSpatial backbone (4 tables). wafb_block_groups, wafb_bg_demographics, alabama_counties, ms_block_group_weights.\n\nPreferences (6 tables). Per-client synthesized preferences and catalog projections for both the revealed and the stated model, plus the two crosswalks linking mock-store items to catalog stock-keeping units.\n\nFitted preference parameters and diagnostics (4 tables, 4 JSON). Per-item utilities and category-by-demographic coefficients for the revealed and stated models, with their cross-validation and fit diagnostics.\n\nTravel-time decay (1 table, 1 JSON). Global and per-tract fitted decay parameters.\n\nPantry utilization, two views (6 tables). The realized view is computed from the simulated pickup history. The predicted view is a Huff-model forecast and is deposited under a huff_ filename prefix, because a Zenodo record is a flat namespace and the two views share base names. They are complementary rather than competing.\n\nPantry-choice model (1 table, 1 JSON, 1 Markdown). The fitted multinomial-logit coefficients and their projection onto the synthetic pantry network. This is the model that generates the pickup history, so it is what you need in order to audit the realized flows or substitute a choice model of your own.\n\nOrigin-destination travel-time matrices (19 tables). A master location key plus 18 matrices covering six entity-pair configurations across three time-of-day windows. These are the bulk of the volume.\n\n\n\nHow to use the data. The tables are Apache Parquet and load directly in pandas, polars, DuckDB, R (arrow), and Spark. Entities join on client_id, pantry_id, donor_id, volunteer_id, sku_id, and block_group_geoid; the OD matrices join through the location key table. The dictionary's join-key reference gives the full map. Runnable tutorials and worked examples are maintained in a companion GitHub repository that will be made public when the accompanying Data Descriptor is published; until then, the archive in this record is self-contained and carries the pipeline and documentation.\n\n\nHow to cite. If you use this dataset, please cite the accompanying Data Descriptor (Nature Scientific Data, in preparation; citation forthcoming). Until it is published, please cite this Zenodo dataset by its DOI. Cite the version DOI to refer to these exact files, or the concept DOI to refer to the dataset generally, in which case the link always resolves to the newest version.\n\n\nLicense. The dataset and its documentation are released under CC-BY-4.0; the accompanying source code (in the bundled archive and the companion repository) is released under the MIT License.\n\n\nFunded under the U.S. National Science Foundation SHARING program (Award No. 2125600). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation."
+          },
+          {
+            "descriptionType": "Other",
+            "description": "Unpublished draft deposited for confidential peer review and collaborator access. Source code MIT; synthetic data and documentation CC-BY-4.0."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.23105385",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2026-10-02T17:04:42Z",
+        "registered": "2026-10-02T17:04:42Z",
+        "published": null,
+        "updated": "2026-10-02T17:04:42Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.5281/zenodo.20558880",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.5281/zenodo.20558880",
+        "identifiers": [
+          {
+            "identifier": "oai:zenodo.org:20558880",
+            "identifierType": "oai"
+          }
+        ],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Culverhouse College of Business, University of Alabama, Tuscaloosa, AL, USA"
+            ],
+            "familyName": "Lewis, Dwight W., Jr.",
+            "name": "Lewis, Dwight W., Jr.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-7107-7975"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Industrial and Systems Engineering, College of Engineering, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Lauren B.",
+            "familyName": "Davis",
+            "name": "Davis, Lauren B.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0002-4958-5375"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Department of Marketing and Supply Chain Management, Willie A. Deese College of Business and Economics, North Carolina Agricultural and Technical State University, Greensboro, NC, USA"
+            ],
+            "givenName": "Shona D.",
+            "familyName": "Morgan",
+            "name": "Morgan, Shona D.",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "nameIdentifier": "0000-0003-4712-6922"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Synthetic Food Bank Network Dataset"
+          }
+        ],
+        "publisher": "Zenodo",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "food banks"
+          },
+          {
+            "subject": "food security"
+          },
+          {
+            "subject": "food insecurity"
+          },
+          {
+            "subject": "synthetic data"
+          },
+          {
+            "subject": "preference modeling"
+          },
+          {
+            "subject": "Plackett-Luce"
+          },
+          {
+            "subject": "spatial accessibility"
+          },
+          {
+            "subject": "E2SFCA"
+          },
+          {
+            "subject": "origin-destination matrices"
+          },
+          {
+            "subject": "operations research"
+          },
+          {
+            "subject": "reproducible research"
+          },
+          {
+            "subject": "West Alabama Food Bank"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-09-29",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": ""
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementedBy",
+            "resourceTypeGeneral": "Software",
+            "relatedIdentifier": "https://github.com/UnivAL-IDA/synthetic-foodbank-network-dataset",
+            "relatedIdentifierType": "URL"
+          },
+          {
+            "relationType": "IsVersionOf",
+            "relatedIdentifier": "10.5281/zenodo.20558879",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": "1.0.0",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "A fully synthetic, openly licensed dataset describing a multi-stakeholder food bank network: clients with demographic attributes and modeled food preferences (stated and revealed), partner pantries with locations and operating hours, grocery-store and residential donors, volunteers with availability and delivery capacity, an inventory catalog, a stream of donation events, simulated pickup, delivery, and volunteer-shift histories, and driving-time origin-destination (OD) matrices connecting block groups, pantries, donors, and clients.\n\n\nThe data is modeled on the West Alabama Food Bank nine-county service area but contains no real individuals, addresses, or identifying information. It is generated from open demographic inputs (American Community Survey tables and a fitted spatial point process) together with a preference model fit to a consented research survey. Only fitted model parameters, distributional summaries, and fully regenerated synthetic records are released, so the dataset can be inspected, regenerated, and reused without privacy constraints.\n\n\nUnderstanding the columns. Every table, column, data type, and join key is documented in a per-file data dictionary that travels inside the bundled archive at docs/data_dictionary.md. It includes an entity-relationship diagram, a join-key reference, and cross-stage join recipes. Per-stage schema files are also in the archive under 01_synthetic_data_generator/schemas/ and 02_preference_modeling/schemas/. If you are downloading individual tables rather than the archive, download the archive as well, or read the dictionary from it, before working with the columns.\n\n\nWhat is in this record. 53 Apache Parquet tables, 6 JSON model-fit diagnostics, 1 Markdown fit summary, and one archive containing the complete project (all of the data together with the generation pipeline, schema documentation, and source code) for users who prefer a single download.\n\n\n\n\nSynthetic core entities (12 tables). clients, pantries, pantry_hours, donors_grocery, donors_residential, volunteers, volunteer_availability, inventory_catalog, donations, and the three 12-month behavioral histories client_pickup_history, client_delivery_history, volunteer_shift_history.\n\nSpatial backbone (4 tables). wafb_block_groups, wafb_bg_demographics, alabama_counties, ms_block_group_weights.\n\nPreferences (6 tables). Per-client synthesized preferences and catalog projections for both the revealed and the stated model, plus the two crosswalks linking mock-store items to catalog stock-keeping units.\n\nFitted preference parameters and diagnostics (4 tables, 4 JSON). Per-item utilities and category-by-demographic coefficients for the revealed and stated models, with their cross-validation and fit diagnostics.\n\nTravel-time decay (1 table, 1 JSON). Global and per-tract fitted decay parameters.\n\nPantry utilization, two views (6 tables). The realized view is computed from the simulated pickup history. The predicted view is a Huff-model forecast and is deposited under a huff_ filename prefix, because a Zenodo record is a flat namespace and the two views share base names. They are complementary rather than competing.\n\nPantry-choice model (1 table, 1 JSON, 1 Markdown). The fitted multinomial-logit coefficients and their projection onto the synthetic pantry network. This is the model that generates the pickup history, so it is what you need in order to audit the realized flows or substitute a choice model of your own.\n\nOrigin-destination travel-time matrices (19 tables). A master location key plus 18 matrices covering six entity-pair configurations across three time-of-day windows. These are the bulk of the volume.\n\n\n\nHow to use the data. The tables are Apache Parquet and load directly in pandas, polars, DuckDB, R (arrow), and Spark. Entities join on client_id, pantry_id, donor_id, volunteer_id, sku_id, and block_group_geoid; the OD matrices join through the location key table. The dictionary's join-key reference gives the full map. Runnable tutorials and worked examples are maintained in a companion GitHub repository that will be made public when the accompanying Data Descriptor is published; until then, the archive in this record is self-contained and carries the pipeline and documentation.\n\n\nHow to cite. If you use this dataset, please cite the accompanying Data Descriptor (Nature Scientific Data, in preparation; citation forthcoming). Until it is published, please cite this Zenodo dataset by its DOI. Cite the version DOI to refer to these exact files, or the concept DOI to refer to the dataset generally, in which case the link always resolves to the newest version.\n\n\nLicense. The dataset and its documentation are released under CC-BY-4.0; the accompanying source code (in the bundled archive and the companion repository) is released under the MIT License.\n\n\nFunded under the U.S. National Science Foundation SHARING program (Award No. 2125600). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation."
+          },
+          {
+            "descriptionType": "Other",
+            "description": "Unpublished draft deposited for confidential peer review and collaborator access. Source code MIT; synthetic data and documentation CC-BY-4.0."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://zenodo.org/doi/10.5281/zenodo.20558880",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2026-09-30T17:33:10Z",
+        "registered": "2026-09-30T17:33:11Z",
+        "published": null,
+        "updated": "2026-10-02T14:40:25Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "cern.zenodo",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.6084/m9.figshare.30166909.v1",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.6084/m9.figshare.30166909.v1",
+        "identifiers": [],
+        "creators": [
+          {
+            "givenName": "Niso",
+            "familyName": "Randellini",
+            "name": "Randellini, Niso",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0009-4935-2123"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giovanni",
+            "familyName": "Scotti",
+            "name": "Scotti, Giovanni",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0002-3207-0962"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giulia",
+            "familyName": "Valentini",
+            "name": "Valentini, Giulia",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0000-9802-5633"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Paola",
+            "familyName": "Garrone",
+            "name": "Garrone, Paola",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-0953-5007"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Survey data on Circular Economy practices in Italian farms: a focus on surplus food and food waste."
+          }
+        ],
+        "publisher": "figshare",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "Industry Economics and Industrial Organisation"
+          },
+          {
+            "subject": "Agricultural Economics"
+          },
+          {
+            "subject": "Ecological Economics"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-05-23",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-05-23",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2026-05-23",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsIdenticalTo",
+            "relatedIdentifier": "10.6084/m9.figshare.30166909",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1038/s41597-026-06942-9",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "651171 Bytes"
+        ],
+        "formats": [],
+        "version": "1",
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "A new representative dataset on Italian farms. Data were collected through a structured survey administered to 1,200 farms. The dataset comprises 443 variables covering farm characteristics, surplus generation and valorization, regenerative practices, use of circular inputs, and food waste performance providing the first granular overview of circular economy and food waste management practices in agriculture."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://springernature.figshare.com/articles/dataset/Survey_data_on_Circular_Economy_practices_in_Italian_farms_a_focus_on_surplus_food_and_food_waste_/30166909/1",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-05-23T07:03:51Z",
+        "registered": "2026-05-23T07:03:51Z",
+        "published": null,
+        "updated": "2026-05-23T07:03:52Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "figshare.ars",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.6084/m9.figshare.30166909",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.6084/m9.figshare.30166909",
+        "identifiers": [],
+        "creators": [
+          {
+            "givenName": "Niso",
+            "familyName": "Randellini",
+            "name": "Randellini, Niso",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0009-4935-2123"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giovanni",
+            "familyName": "Scotti",
+            "name": "Scotti, Giovanni",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0002-3207-0962"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giulia",
+            "familyName": "Valentini",
+            "name": "Valentini, Giulia",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0000-9802-5633"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Paola",
+            "familyName": "Garrone",
+            "name": "Garrone, Paola",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-0953-5007"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Survey data on Circular Economy practices in Italian farms: a focus on surplus food and food waste."
+          }
+        ],
+        "publisher": "figshare",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "Industry Economics and Industrial Organisation"
+          },
+          {
+            "subject": "Agricultural Economics"
+          },
+          {
+            "subject": "Ecological Economics"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2026-05-23",
+            "dateType": "Created"
+          },
+          {
+            "date": "2026-05-23",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2026-05-23",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1038/s41597-026-06942-9",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "651171 Bytes"
+        ],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "A new representative dataset on Italian farms. Data were collected through a structured survey administered to 1,200 farms. The dataset comprises 443 variables covering farm characteristics, surplus generation and valorization, regenerative practices, use of circular inputs, and food waste performance providing the first granular overview of circular economy and food waste management practices in agriculture."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://springernature.figshare.com/articles/dataset/Survey_data_on_Circular_Economy_practices_in_Italian_farms_a_focus_on_surplus_food_and_food_waste_/30166909",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2025-09-19T17:15:27Z",
+        "registered": "2026-05-23T07:03:51Z",
+        "published": null,
+        "updated": "2026-05-23T07:03:51Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "figshare.ars",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/pgzuzo",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/pgzuzo",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Des Moines Area Religious Council"
+            ],
+            "givenName": "Linda",
+            "familyName": "Gobberdiel",
+            "name": "Gobberdiel, Linda",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "\"Replication Data for\" Advancing Access to Healthier Food Choices for Food Pantry Clientele in Iowa Through an Incentive-Based Nutrition Point System"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2019,
+        "subjects": [
+          {
+            "subject": "Medicine, Health and Life Sciences"
+          },
+          {
+            "subject": "healthy food, client choice, incentivize, food pantry point system"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Food and You, LLC"
+            ],
+            "givenName": "Linda",
+            "familyName": "Gobberdiel",
+            "name": "Gobberdiel, Linda",
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2019-08-07",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2019-08-08",
+            "dateType": "Available"
+          },
+          {
+            "date": "2019",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/pgzuzo/vs72sy",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/pgzuzo/ivhhvr",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/pgzuzo/ililzq",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/pgzuzo/h1xm0p",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/pgzuzo/0flczu",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "17553",
+          "16429",
+          "15304",
+          "420",
+          "12979",
+          "1843",
+          "13044",
+          "18280",
+          "14362",
+          "335"
+        ],
+        "formats": [
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "text/tab-separated-values",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "text/tab-separated-values",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "text/tab-separated-values"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This Dataset contains all data collected during the pilot study cited within the entitiled journal ariticle submitted to Journal of Hunger and Environmental Nutrition."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/PGZUZO",
+        "contentUrl": null,
+        "metadataVersion": 2,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 101,
+        "downloadCount": 5,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2019-08-08T13:52:06Z",
+        "registered": "2019-08-08T13:52:07Z",
+        "published": null,
+        "updated": "2026-04-20T08:27:13Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/nqynqo",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/nqynqo",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Guofang",
+            "familyName": "Liu",
+            "name": "Liu, Guofang",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-2502-2244"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "The watching eyes effect in food bank use"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2022,
+        "subjects": [
+          {
+            "subject": "Business and Management"
+          },
+          {
+            "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+            "subject": "FOS: Economics and business",
+            "subjectScheme": "Fields of Science and Technology (FOS)"
+          },
+          {
+            "subject": "Social Sciences"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "givenName": "Guofang",
+            "familyName": "Liu",
+            "name": "Liu, Guofang",
+            "contributorType": "ContactPerson",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2022-05-14",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2022-05-14",
+            "dateType": "Available"
+          },
+          {
+            "date": "2022",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [
+          "8231"
+        ],
+        "formats": [
+          "text/tab-separated-values"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This is the data for \"The watching eyes effect in food bank use: An explanation of social rationality\"."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/NQYNQO",
+        "contentUrl": null,
+        "metadataVersion": 2,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 60,
+        "downloadCount": 7,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2022-05-14T05:57:23Z",
+        "registered": "2022-05-14T06:00:16Z",
+        "published": null,
+        "updated": "2026-04-20T03:50:46Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/laurpz",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/laurpz",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Tufts University"
+            ],
+            "givenName": "Norbert",
+            "familyName": "Wilson",
+            "name": "Wilson, Norbert",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-4924-1505"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Food Pantry Selection Solutions"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2018,
+        "subjects": [
+          {
+            "subject": "Medicine, Health and Life Sciences"
+          },
+          {
+            "subject": "Social Sciences"
+          },
+          {
+            "subject": "food pantry"
+          },
+          {
+            "subject": "behavioral economics"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Tufts University"
+            ],
+            "givenName": "Norbert",
+            "familyName": "Wilson",
+            "name": "Wilson, Norbert",
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2018-02-23",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2018-02-23",
+            "dateType": "Available"
+          },
+          {
+            "date": "2023-11-30",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2018",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1093/pubmed/fdw043",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/laurpz/jxg140",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "11960",
+          "2292"
+        ],
+        "formats": [
+          "text/tab-separated-values",
+          "application/x-stata-syntax"
+        ],
+        "version": "2.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Data from food pantry study"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/LAURPZ",
+        "contentUrl": null,
+        "metadataVersion": 3,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 112,
+        "downloadCount": 14,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "partCount": 2,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2018-02-23T17:16:16Z",
+        "registered": "2018-02-23T17:16:17Z",
+        "published": null,
+        "updated": "2026-04-19T20:56:59Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/1armfq",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/1armfq",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Medical College of WI"
+            ],
+            "givenName": "Daniel",
+            "familyName": "Sterba",
+            "name": "Sterba, Daniel",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-3994-3562"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Friedens Community Ministries"
+            ],
+            "givenName": "Catherine",
+            "familyName": "Draeger-Pederson",
+            "name": "Draeger-Pederson, Catherine",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Friedens Community Ministries"
+            ],
+            "givenName": "Max",
+            "familyName": "Ramsey",
+            "name": "Ramsey, Max",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Medical College of WI"
+            ],
+            "givenName": "David",
+            "familyName": "Nelson",
+            "name": "Nelson, David",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Shining a Light on Transportation Needs: The Fragility of Transportation Options for Regular Patrons of a Food Pantry"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2017,
+        "subjects": [
+          {
+            "subject": "Medicine, Health and Life Sciences"
+          },
+          {
+            "subject": "Social Sciences"
+          },
+          {
+            "subject": "Food pantries"
+          },
+          {
+            "subject": "Social determinants of health"
+          },
+          {
+            "subject": "Food insecurity"
+          },
+          {
+            "subject": "Transportation"
+          },
+          {
+            "subject": "Food access"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Medical College of WI"
+            ],
+            "givenName": "Daniel",
+            "familyName": "Sterba",
+            "name": "Sterba, Daniel",
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2017-05-21",
+            "dateType": "Created"
+          },
+          {
+            "date": "2017-05-21",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2017-05-22",
+            "dateType": "Available"
+          },
+          {
+            "date": "2015-09-26/2016-05-07",
+            "dateType": "Collected"
+          },
+          {
+            "date": "2017",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Cross-sectional"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/1armfq/d91do5",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/1armfq/fsjewg",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "HasPart",
+            "relatedIdentifier": "10.7910/dvn/1armfq/alppha",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "778523",
+          "26227",
+          "37148"
+        ],
+        "formats": [
+          "application/pdf",
+          "text/tab-separated-values",
+          "application/x-stata-syntax"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Data collected from 36 question transportation survey conducted at Despensa de la Paz food pantry in Milwaukee, WI during 2015-2016. All subjects were adults who spoke either English or Spanish. Participation in the survey was voluntary."
+          },
+          {
+            "descriptionType": "TechnicalInfo",
+            "description": "Small Stata, 13.0"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/1ARMFQ",
+        "contentUrl": null,
+        "metadataVersion": 2,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 99,
+        "downloadCount": 11,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 3,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2017-05-22T22:31:20Z",
+        "registered": "2017-05-22T22:31:22Z",
+        "published": null,
+        "updated": "2026-04-16T21:34:58Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/dil6cn",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/dil6cn",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Texas State University"
+            ],
+            "givenName": "Yiwen",
+            "familyName": "Zhao",
+            "name": "Zhao, Yiwen",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Pennsylvania State University"
+            ],
+            "name": "Linlin Fan",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Duke University"
+            ],
+            "givenName": "Norbert",
+            "familyName": "Wilson",
+            "name": "Wilson, Norbert",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Tufts University"
+            ],
+            "givenName": "Ang\u00e9lica",
+            "familyName": "Vald\u00e9s Valderrama",
+            "name": "Vald\u00e9s Valderrama, Ang\u00e9lica",
+            "nameIdentifiers": []
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Tufts University"
+            ],
+            "name": "Parke Wilde",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Relaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "Social Sciences"
+          },
+          {
+            "subject": "Thrifty Food Plan"
+          },
+          {
+            "subject": "SNAP"
+          },
+          {
+            "subject": "Optimization"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Texas State University"
+            ],
+            "givenName": "Yiwen",
+            "familyName": "Zhao",
+            "name": "Zhao, Yiwen",
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-02-12",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2026-02-12",
+            "dateType": "Available"
+          },
+          {
+            "date": "2026",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [
+          "0",
+          "3304",
+          "0",
+          "2399"
+        ],
+        "formats": [
+          "application/octet-stream",
+          "text/plain",
+          "application/octet-stream",
+          "text/plain"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This dataset contains replication materials for the paper \u201cRelaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets.\u201d The archive includes optimization code, a data dictionary, and documentation necessary to reproduce the results. All underlying input data are publicly available from the USDA 2021 Thrifty Food Plan report."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/DIL6CN",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 21,
+        "downloadCount": 5,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2026-02-12T19:57:43Z",
+        "registered": "2026-02-12T21:18:20Z",
+        "published": null,
+        "updated": "2026-02-12T21:18:20Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.17632/3jmk96pznt.1",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.17632/3jmk96pznt.1",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Morgan",
+            "familyName": "Lain",
+            "name": "Lain, Morgan",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Perceptual Misalignment Between Food Pantry Staff and Clients: A Cross-Sectional Analysis of Actual and Assumed Satisfaction, Preferences, and Capabilities"
+          }
+        ],
+        "publisher": "Mendeley Data",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "Community Health"
+          },
+          {
+            "subject": "Community Resources"
+          },
+          {
+            "subject": "Community Intervention"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Organizational",
+            "affiliation": [],
+            "name": "Indiana University School of Medicine",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ROR",
+                "schemeUri": "https://ror.org",
+                "nameIdentifier": "https://ror.org/02ets8c94"
+              }
+            ],
+            "contributorType": "Other"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-02-10T08:46:24Z",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsVersionOf",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.17632/3jmk96pznt",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This is the raw data from a cross-sectional survey of staff and clients from 35 food pantries in Indiana. Results showed that staff and clients held fundamentally different views. The survey instrument was comprised of multiple choice, Likert scale, numeric value, and free response questions that assessed demographic information, client satisfaction with their pantry experience, confidence in their own food management practices (i.e., meal planning, making shopping lists, comparing prices across stores), and the degree to which their preferences affected their food choices. Additional questions assessed topics such as transportation and food storage."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://data.mendeley.com/datasets/3jmk96pznt/1",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 1,
+        "created": "2026-02-10T08:46:26Z",
+        "registered": "2026-02-10T08:46:26Z",
+        "published": null,
+        "updated": "2026-02-10T08:46:26Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "bl.mendeley",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.17632/3jmk96pznt",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.17632/3jmk96pznt",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "givenName": "Morgan",
+            "familyName": "Lain",
+            "name": "Lain, Morgan",
+            "affiliation": [],
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Perceptual Misalignment Between Food Pantry Staff and Clients: A Cross-Sectional Analysis of Actual and Assumed Satisfaction, Preferences, and Capabilities"
+          }
+        ],
+        "publisher": "Mendeley Data",
+        "container": {},
+        "publicationYear": 2026,
+        "subjects": [
+          {
+            "subject": "Community Health"
+          },
+          {
+            "subject": "Community Resources"
+          },
+          {
+            "subject": "Community Intervention"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Organizational",
+            "affiliation": [],
+            "name": "Indiana University School of Medicine",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ROR",
+                "schemeUri": "https://ror.org",
+                "nameIdentifier": "https://ror.org/02ets8c94"
+              }
+            ],
+            "contributorType": "Other"
+          }
+        ],
+        "dates": [
+          {
+            "date": "2026-02-10T08:46:24Z",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.17632/3jmk96pznt.1",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This is the raw data from a cross-sectional survey of staff and clients from 35 food pantries in Indiana. Results showed that staff and clients held fundamentally different views. The survey instrument was comprised of multiple choice, Likert scale, numeric value, and free response questions that assessed demographic information, client satisfaction with their pantry experience, confidence in their own food management practices (i.e., meal planning, making shopping lists, comparing prices across stores), and the degree to which their preferences affected their food choices. Additional questions assessed topics such as transportation and food storage."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://data.mendeley.com/datasets/3jmk96pznt",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 10,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 1,
+        "versionOfCount": 0,
+        "created": "2026-02-10T08:46:24Z",
+        "registered": "2026-02-10T08:46:24Z",
+        "published": null,
+        "updated": "2026-02-10T08:46:24Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "bl.mendeley",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.13140/rg.2.2.21832.75521",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.13140/rg.2.2.21832.75521",
+        "identifiers": [],
+        "creators": [
+          {
+            "affiliation": [],
+            "name": "Monireh Mahmoudi",
+            "nameIdentifiers": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "food bank network design -- Case study of the State of Connecticut"
+          }
+        ],
+        "publisher": "Unpublished",
+        "container": {},
+        "publicationYear": 2020,
+        "subjects": [],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2020",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Code"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [],
+        "descriptions": [],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://www.researchgate.net/doi/10.13140/RG.2.2.21832.75521",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2020-10-03T18:45:54Z",
+        "registered": "2020-10-03T18:45:55Z",
+        "published": null,
+        "updated": "2025-10-17T22:23:28Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "rg.rg",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.7910/dvn/cvsv19",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.7910/dvn/cvsv19",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Kainan University"
+            ],
+            "givenName": "Chun-Hua",
+            "familyName": "Hsiao",
+            "name": "Hsiao, Chun-Hua",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0001-6454-5964"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "National Chung Hsing University"
+            ],
+            "givenName": "Kai-Yu",
+            "familyName": "Tang",
+            "name": "Tang, Kai-Yu",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-3965-3055"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Replication Data for: From food waste to consumer choice: Understanding the drivers of surplus food app adoption through cost-benefit theory"
+          }
+        ],
+        "publisher": "Harvard Dataverse",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Business and Management"
+          },
+          {
+            "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+            "subject": "FOS: Economics and business",
+            "subjectScheme": "Fields of Science and Technology (FOS)"
+          },
+          {
+            "subject": "Social Sciences"
+          },
+          {
+            "subject": "surplus food app adoption"
+          }
+        ],
+        "contributors": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "National Chung Hsing University"
+            ],
+            "givenName": "Kai-Yu",
+            "familyName": "Tang",
+            "name": "Tang, Kai-Yu",
+            "contributorType": "ContactPerson",
+            "nameIdentifiers": []
+          }
+        ],
+        "dates": [
+          {
+            "date": "2025-09-21",
+            "dateType": "Submitted"
+          },
+          {
+            "date": "2025-09-21",
+            "dateType": "Available"
+          },
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA"
+        },
+        "relatedIdentifiers": [],
+        "relatedItems": [],
+        "sizes": [
+          "416768"
+        ],
+        "formats": [
+          "application/vnd.ms-excel"
+        ],
+        "version": "1.0",
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Zero v1.0 Universal",
+            "lang": "en",
+            "rightsIdentifier": "cc0-1.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "From food waste to consumer choice: Understanding the drivers of surplus food app adoption through cost-benefit theory"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/CVSV19",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 13,
+        "downloadCount": 1,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2025-09-21T07:15:21Z",
+        "registered": "2025-09-21T07:16:34Z",
+        "published": null,
+        "updated": "2025-09-21T07:16:34Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "gdcc.harvard-dv",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.6084/m9.figshare.28204499.v1",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.6084/m9.figshare.28204499.v1",
+        "identifiers": [],
+        "creators": [
+          {
+            "givenName": "Giulia",
+            "familyName": "Valentini",
+            "name": "Valentini, Giulia",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0000-9802-5633"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Niso",
+            "familyName": "Randellini",
+            "name": "Randellini, Niso",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0009-4935-2123"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giovanni",
+            "familyName": "Scotti",
+            "name": "Scotti, Giovanni",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0002-3207-0962"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Paola",
+            "familyName": "Garrone",
+            "name": "Garrone, Paola",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-0953-5007"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Survey data on firm-level surplus food and food waste management from the Italian food processing industry"
+          }
+        ],
+        "publisher": "figshare",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Environmental Management"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025-08-01",
+            "dateType": "Created"
+          },
+          {
+            "date": "2025-08-01",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsIdenticalTo",
+            "relatedIdentifier": "10.6084/m9.figshare.28204499",
+            "relatedIdentifierType": "DOI"
+          },
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1038/s41597-025-05667-5",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "458546 Bytes"
+        ],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Food waste is a major challenge for the food industry, accounting for 14% of the world's food between harvest and the retail market. The adoption of effective prevention and reduction strategies requires awareness of the quantity of waste generated, yet firm-level data is lacking. Collecting and exploiting more data is essential for addressing societal, climate, and environmental challenges. Despite recognizing the importance of measuring food waste, companies lack cohesive and applicable measures, and there is limited empirical research on the topic due to its complexity. Accurate data collection is hindered by improper recording, lack of standardized methods, and diverse sources.\nThis paper contributes to filling this gap by presenting a novel dataset on surplus food and food waste management practices in the Italian food processing industry, gathered from 1,812 firms. The dataset includes 181 variables, covering 31 topics related to firm characteristics, food waste practices, and food waste performance, and provides a detailed, representative snapshot of the sector. This extensive dataset aims to facilitate further studies and enhance understanding of food waste management."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://springernature.figshare.com/articles/dataset/Survey_data_on_firm-level_surplus_food_and_food_waste_management_from_the_Italian_food_processing_industry/28204499/1",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 1,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2025-08-01T07:01:45Z",
+        "registered": "2025-08-01T07:01:45Z",
+        "published": null,
+        "updated": "2025-08-01T07:01:46Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "figshare.ars",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.6084/m9.figshare.28204499",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.6084/m9.figshare.28204499",
+        "identifiers": [],
+        "creators": [
+          {
+            "givenName": "Giulia",
+            "familyName": "Valentini",
+            "name": "Valentini, Giulia",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0000-9802-5633"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Niso",
+            "familyName": "Randellini",
+            "name": "Randellini, Niso",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0009-4935-2123"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Giovanni",
+            "familyName": "Scotti",
+            "name": "Scotti, Giovanni",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0009-0002-3207-0962"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "givenName": "Paola",
+            "familyName": "Garrone",
+            "name": "Garrone, Paola",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-0953-5007"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "titles": [
+          {
+            "title": "Survey data on firm-level surplus food and food waste management from the Italian food processing industry"
+          }
+        ],
+        "publisher": "figshare",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Environmental Management"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025-08-01",
+            "dateType": "Created"
+          },
+          {
+            "date": "2025-08-01",
+            "dateType": "Updated"
+          },
+          {
+            "date": "2025",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "IsSupplementTo",
+            "relatedIdentifier": "10.1038/s41597-025-05667-5",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [
+          "458546 Bytes"
+        ],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "Food waste is a major challenge for the food industry, accounting for 14% of the world's food between harvest and the retail market. The adoption of effective prevention and reduction strategies requires awareness of the quantity of waste generated, yet firm-level data is lacking. Collecting and exploiting more data is essential for addressing societal, climate, and environmental challenges. Despite recognizing the importance of measuring food waste, companies lack cohesive and applicable measures, and there is limited empirical research on the topic due to its complexity. Accurate data collection is hindered by improper recording, lack of standardized methods, and diverse sources.\nThis paper contributes to filling this gap by presenting a novel dataset on surplus food and food waste management practices in the Italian food processing industry, gathered from 1,812 firms. The dataset includes 181 variables, covering 31 topics related to firm characteristics, food waste practices, and food waste performance, and provides a detailed, representative snapshot of the sector. This extensive dataset aims to facilitate further studies and enhance understanding of food waste management."
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://springernature.figshare.com/articles/dataset/Survey_data_on_firm-level_surplus_food_and_food_waste_management_from_the_Italian_food_processing_industry/28204499",
+        "contentUrl": null,
+        "metadataVersion": 1,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "mds",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 0,
+        "downloadCount": 0,
+        "referenceCount": 0,
+        "citationCount": 1,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 0,
+        "versionOfCount": 0,
+        "created": "2025-01-16T17:09:05Z",
+        "registered": "2025-08-01T07:01:45Z",
+        "published": null,
+        "updated": "2025-08-01T07:01:45Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "figshare.ars",
+            "type": "clients"
+          }
+        }
+      }
+    },
+    {
+      "id": "10.17632/mr9kbjkjk8",
+      "type": "dois",
+      "attributes": {
+        "doi": "10.17632/mr9kbjkjk8",
+        "identifiers": [],
+        "creators": [
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Academic Center for Education Culture and Research"
+            ],
+            "givenName": "Javid",
+            "familyName": "Ghahremani-Nahr",
+            "name": "Ghahremani-Nahr, Javid",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0001-7428-1739"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "Nottingham Trent University Nottingham Business School"
+            ],
+            "givenName": "Ramez",
+            "familyName": "Kian",
+            "name": "Kian, Ramez",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0001-8786-6349"
+              }
+            ]
+          },
+          {
+            "nameType": "Personal",
+            "affiliation": [
+              "University of Kurdistan"
+            ],
+            "givenName": "Abdolsalam",
+            "familyName": "Ghaderi",
+            "name": "Ghaderi, Abdolsalam",
+            "nameIdentifiers": [
+              {
+                "nameIdentifierScheme": "ORCID",
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0001-9678-023X"
+              }
+            ]
+          }
+        ],
+        "titles": [
+          {
+            "title": "Food bank network design Tehran city"
+          }
+        ],
+        "publisher": "Mendeley Data",
+        "container": {},
+        "publicationYear": 2025,
+        "subjects": [
+          {
+            "subject": "Network Design"
+          },
+          {
+            "subject": "Vehicle Routing Problem"
+          },
+          {
+            "subject": "Charity"
+          },
+          {
+            "subject": "Foodomics"
+          },
+          {
+            "subject": "Facility Location"
+          }
+        ],
+        "contributors": [],
+        "dates": [
+          {
+            "date": "2025-05-14T11:28:21Z",
+            "dateType": "Issued"
+          }
+        ],
+        "language": null,
+        "types": {
+          "schemaOrg": "Dataset",
+          "resourceTypeGeneral": "Dataset",
+          "citeproc": "dataset",
+          "bibtex": "misc",
+          "ris": "DATA",
+          "resourceType": "Dataset"
+        },
+        "relatedIdentifiers": [
+          {
+            "relationType": "HasVersion",
+            "resourceTypeGeneral": "Dataset",
+            "relatedIdentifier": "10.17632/mr9kbjkjk8.1",
+            "relatedIdentifierType": "DOI"
+          }
+        ],
+        "relatedItems": [],
+        "sizes": [],
+        "formats": [],
+        "version": null,
+        "rightsList": [
+          {
+            "rightsUri": "info:eu-repo/semantics/openAccess"
+          },
+          {
+            "rightsIdentifierScheme": "SPDX",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsIdentifier": "cc-by-4.0"
+          }
+        ],
+        "descriptions": [
+          {
+            "descriptionType": "Abstract",
+            "description": "This data set is associated with a foodbank location case study problem in Tehran city. In a food bank supply network, donors donate food items or monetary assistance to food banks in order to distribute them to different charities. The aim is to design a supply network with minimum setup and operational cost and maximise the nutritional value of the distributed food and its freshness. Thus, parameters corresponding to cost, food, and distribution time are considered. \nThis data set includes these parameters:\nDistance between locations\nFixed setup cost\nDemand of charities\nShelf-life of foods\nSupply Amount\nOperational cost\nHolding cost\nLoading/Unloading times\nTransportation cost\nAverage speed of vehicles\nCapacity of vehicles\nFixed cost of vehicles\nNutritional value of foods\nVolume of a unit pack\nProcuring cost of food items\nBudget of financial donors"
+          }
+        ],
+        "geoLocations": [],
+        "fundingReferences": [],
+        "url": "https://data.mendeley.com/datasets/mr9kbjkjk8",
+        "contentUrl": null,
+        "metadataVersion": 0,
+        "schemaVersion": "http://datacite.org/schema/kernel-4",
+        "source": "api",
+        "isActive": true,
+        "state": "findable",
+        "reason": null,
+        "viewCount": 32,
+        "downloadCount": 6,
+        "referenceCount": 0,
+        "citationCount": 0,
+        "partCount": 0,
+        "partOfCount": 0,
+        "versionCount": 1,
+        "versionOfCount": 0,
+        "created": "2025-05-14T11:28:22Z",
+        "registered": "2025-05-14T11:28:22Z",
+        "published": null,
+        "updated": "2025-06-01T05:57:14Z"
+      },
+      "relationships": {
+        "client": {
+          "data": {
+            "id": "bl.mendeley",
+            "type": "clients"
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "total": 44,
+    "totalPages": 2,
+    "page": 1
+  },
+  "links": {
+    "self": "https://api.datacite.org/dois?query=titles.title%3A%28%22food+rescue%22+OR+%22food+bank%22+OR+%22food+donation%22+OR+%22food+redistribution%22+OR+%22food+pantry%22+OR+%22surplus+food%22%29&resource-type-id=dataset&page%5Bsize%5D=25",
+    "next": "https://api.datacite.org/dois?page%5Bnumber%5D=2&page%5Bsize%5D=25&query=titles.title%3A%28%22food+rescue%22+OR+%22food+bank%22+OR+%22food+donation%22+OR+%22food+redistribution%22+OR+%22food+pantry%22+OR+%22surplus+food%22%29&resource-type-id=dataset"
+  }
+}

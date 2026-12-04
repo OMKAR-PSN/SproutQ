@@ -1,0 +1,14 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\begin{equation}\begin{aligned}S=\operatorname{round}_2[\operatorname{clip}(A,0.85,3.5)]\\A=1+0.075\max(T-24,0)\\\quad+0.006\max(H-60,0)\end{aligned}\tag{1}\end{equation}
+\begin{equation}\begin{aligned}\phi=\operatorname{round}_2[\operatorname{clip}(B,1,2.2)]\\B=1+0.018\min(R,60)+0.10\mathbf{1}_{W>40}\end{aligned}\tag{2}\end{equation}
+\begin{equation}\begin{aligned}u_i=\max\left(0.1,1-\frac{e_i}{48\max(0.5,1+(S-1)a_i)}\right)\end{aligned}\tag{3}\end{equation}
+\begin{equation}\begin{aligned}\max_y\ \sum_{(i,j)\in E}y_{ij}[10+5u_i p_j-0.1D_{ij}\phi]\end{aligned}\tag{4}\end{equation}
+\begin{equation}\begin{aligned}\sum_j y_{ij}\leq s_i,\quad\sum_i y_{ij}\leq\min(d_j,b_j),\\0\leq y_{ij}\leq150\quad ((i,j)\in E)\end{aligned}\tag{5}\end{equation}
+\begin{equation}\begin{aligned}g_{ij}=10s_i/100+5u_i p_j-0.1D_{ij}\phi,\\U(x)=\sum_{(i,j)\in E}g_{ij}x_{ij}\end{aligned}\tag{6}\end{equation}
+\begin{equation}\begin{aligned}\sum_jx_{ij}\leq1,\quad x_{ij}\in\{0,1\}\end{aligned}\tag{7}\end{equation}
+\begin{equation}\begin{aligned}\sum_i s_i x_{ij}\leq b_j\quad (\mathrm{each\ recipient}\ j)\end{aligned}\tag{8}\end{equation}
+\begin{equation}\begin{aligned}\mathcal{E}(x,z)=-U(x)+P_1\sum_i\sum_{j<k}x_{ij}x_{ik}\\\quad+P_2\sum_j\left(\sum_iq_ix_{ij}+z_j-C_j\right)^2\end{aligned}\tag{9}\end{equation}
+\begin{equation}\begin{aligned}x_k=(1-Z_k)/2,\\\mathcal{E}=\alpha+\sum_kh_kZ_k+\sum_{k<\ell}J_{k\ell}Z_kZ_\ell\end{aligned}\tag{10}\end{equation}
+\end{document}

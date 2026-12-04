@@ -1,0 +1,4132 @@
+{
+  "provenance": {
+    "script": "03_qubo_verification.py",
+    "run_utc": "2026-11-10T19:10:25.283013+00:00",
+    "python_executable": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\research_revision\\envs\\qaoa_env\\Scripts\\python.exe",
+    "qiskit_available": true,
+    "qiskit_version": "0.45.3",
+    "qiskit_aer_version": "0.13.3",
+    "instance_used": "synth_capacity_binding_small",
+    "instance_path": "sanket_2026/data/scenarios/synth_capacity_binding_small.json",
+    "instance_sha256": "35d3d4d025429235fb8761811806469a9e379a7625d1604feb947d7e23baf615",
+    "n_sources": 3,
+    "n_ngos": 3,
+    "n_assignment_variables": 9,
+    "n_slack_variables": 4,
+    "n_variables": 13,
+    "n_states_enumerated": 8192,
+    "qubo_unit_kg": 40.0,
+    "penalty_P1_exclusivity": 27.0,
+    "penalty_P2_capacity": 27.0,
+    "penalty_sufficiency_proof": "With max|w_ij|=21.2873, setting P1=P2=ceil(max|w_ij|)+5=27.0 > max|w_ij| strictly guarantees feasibility of all global QUBO minima: (1) any source assigned to k>=2 NGOs can drop one assignment, reducing P1 by >= P1*(k-1) >= P1 > max|w_ij| without raising P2; (2) any overloaded NGO (unit-40 integer excess >= 1) has P2 residual >= 1^2=1, so dropping one active incoming edge and choosing exact slack reduces P2 by >= P2 > max|w_ij|. Empirically verified across all 8,192 states: lowest infeasible energy exceeds best feasible energy.",
+    "insufficient_penalty_diagnostic_note": "Diagnostic comparison on unit-40 scale with P1=20.0, P2=0.5 (< max|w_ij|=21.5) confirms penalty insufficiency: the unconstrained reward exceeds P2=0.5, producing an infeasible capacity-violating ground state.",
+    "vehicle_capacity_enforced_note": "Vehicle capacity is NOT enforced in the binary capacity-constrained ILP (solve_binary_capacity_constrained) or QUBO; only source exclusivity (<=1 NGO per source) and NGO storage capacity (<=C_j) are enforced. In this 3x3 instance max batch 80 kg <= V1 100 kg and total supply 200 kg <= fleet 350 kg.",
+    "qubo_construction_note": "Pairwise source exclusivity P1*sum_i sum_{a<b} x_{ia}x_{ib} enforces sum_j x_{ij}<=1 rather than (sum_j x_{ij}-1)^2 because total supply (200 kg) > total NGO storage (160 kg) requires at least one source to remain unassigned. NGO capacities C=[80,40,40] kg (= [2,1,1] units of 40 kg) use exact zero-waste slack bits (1,1), (1), (1).",
+    "qaoa_note": "Genuine QAOA executed via Qiskit 0.45.3 / qiskit-aer 0.13.3 AerSimulator(method='statevector') with COBYLA(maxiter=200) and 10,000 measurement shots."
+  },
+  "qubo_construction": {
+    "variable_order": [
+      {
+        "index": 0,
+        "name": "x_SYNTH_SRC_01_SYNTH_NGO_01",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_01",
+        "ngo_id": "SYNTH_NGO_01",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 1,
+        "name": "x_SYNTH_SRC_01_SYNTH_NGO_02",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_01",
+        "ngo_id": "SYNTH_NGO_02",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 2,
+        "name": "x_SYNTH_SRC_01_SYNTH_NGO_03",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_01",
+        "ngo_id": "SYNTH_NGO_03",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 3,
+        "name": "x_SYNTH_SRC_02_SYNTH_NGO_01",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_02",
+        "ngo_id": "SYNTH_NGO_01",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 4,
+        "name": "x_SYNTH_SRC_02_SYNTH_NGO_02",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_02",
+        "ngo_id": "SYNTH_NGO_02",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 5,
+        "name": "x_SYNTH_SRC_02_SYNTH_NGO_03",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_02",
+        "ngo_id": "SYNTH_NGO_03",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 6,
+        "name": "x_SYNTH_SRC_03_SYNTH_NGO_01",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_03",
+        "ngo_id": "SYNTH_NGO_01",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 7,
+        "name": "x_SYNTH_SRC_03_SYNTH_NGO_02",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_03",
+        "ngo_id": "SYNTH_NGO_02",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 8,
+        "name": "x_SYNTH_SRC_03_SYNTH_NGO_03",
+        "type": "assignment",
+        "source_id": "SYNTH_SRC_03",
+        "ngo_id": "SYNTH_NGO_03",
+        "weight_units": 2,
+        "quantity_kg": 80.0
+      },
+      {
+        "index": 9,
+        "name": "s_SYNTH_NGO_01_0",
+        "type": "slack",
+        "source_id": null,
+        "ngo_id": "SYNTH_NGO_01",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 10,
+        "name": "s_SYNTH_NGO_01_1",
+        "type": "slack",
+        "source_id": null,
+        "ngo_id": "SYNTH_NGO_01",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 11,
+        "name": "s_SYNTH_NGO_02_0",
+        "type": "slack",
+        "source_id": null,
+        "ngo_id": "SYNTH_NGO_02",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      },
+      {
+        "index": 12,
+        "name": "s_SYNTH_NGO_03_0",
+        "type": "slack",
+        "source_id": null,
+        "ngo_id": "SYNTH_NGO_03",
+        "weight_units": 1,
+        "quantity_kg": 40.0
+      }
+    ],
+    "variable_names": [
+      "x_SYNTH_SRC_01_SYNTH_NGO_01",
+      "x_SYNTH_SRC_01_SYNTH_NGO_02",
+      "x_SYNTH_SRC_01_SYNTH_NGO_03",
+      "x_SYNTH_SRC_02_SYNTH_NGO_01",
+      "x_SYNTH_SRC_02_SYNTH_NGO_02",
+      "x_SYNTH_SRC_02_SYNTH_NGO_03",
+      "x_SYNTH_SRC_03_SYNTH_NGO_01",
+      "x_SYNTH_SRC_03_SYNTH_NGO_02",
+      "x_SYNTH_SRC_03_SYNTH_NGO_03",
+      "s_SYNTH_NGO_01_0",
+      "s_SYNTH_NGO_01_1",
+      "s_SYNTH_NGO_02_0",
+      "s_SYNTH_NGO_03_0"
+    ],
+    "constant_offset": 162.0,
+    "ising_offset": 478.48228300632405,
+    "ising_num_paulis": 44,
+    "linear_rewards_w_ij": {
+      "SYNTH_SRC_01->SYNTH_NGO_01": 17.511601,
+      "SYNTH_SRC_01->SYNTH_NGO_02": 12.393369,
+      "SYNTH_SRC_01->SYNTH_NGO_03": 7.27291,
+      "SYNTH_SRC_02->SYNTH_NGO_01": 21.287287,
+      "SYNTH_SRC_02->SYNTH_NGO_02": 16.824133,
+      "SYNTH_SRC_02->SYNTH_NGO_03": 11.758044,
+      "SYNTH_SRC_03->SYNTH_NGO_01": 20.595362,
+      "SYNTH_SRC_03->SYNTH_NGO_02": 16.651896,
+      "SYNTH_SRC_03->SYNTH_NGO_03": 12.240833
+    },
+    "max_abs_w_ij": 21.287287,
+    "penalty_params": {
+      "P1_exclusivity": 27.0,
+      "P2_capacity": 27.0,
+      "sufficiency_margin": 5.0,
+      "rationale": "P1 = P2 = ceil(max|w_ij|) + 5.0 ensures single-unit violation penalty > max single-edge reward."
+    },
+    "slack_encoding": [
+      {
+        "ngo_id": "SYNTH_NGO_01",
+        "storage_capacity_kg": 80.0,
+        "capacity_units": 2,
+        "slack_vars": [
+          "s_SYNTH_NGO_01_0",
+          "s_SYNTH_NGO_01_1"
+        ],
+        "slack_weights_units": [
+          1,
+          1
+        ],
+        "representable_range_units": [
+          0,
+          2
+        ]
+      },
+      {
+        "ngo_id": "SYNTH_NGO_02",
+        "storage_capacity_kg": 40.0,
+        "capacity_units": 1,
+        "slack_vars": [
+          "s_SYNTH_NGO_02_0"
+        ],
+        "slack_weights_units": [
+          1
+        ],
+        "representable_range_units": [
+          0,
+          1
+        ]
+      },
+      {
+        "ngo_id": "SYNTH_NGO_03",
+        "storage_capacity_kg": 40.0,
+        "capacity_units": 1,
+        "slack_vars": [
+          "s_SYNTH_NGO_03_0"
+        ],
+        "slack_weights_units": [
+          1
+        ],
+        "representable_range_units": [
+          0,
+          1
+        ]
+      }
+    ],
+    "matrix_and_ising_verification": {
+      "max_diff_sym_vs_poly": 2.2737367544323206e-13,
+      "max_diff_tri_vs_poly": 2.2737367544323206e-13,
+      "max_diff_qp_vs_poly": 2.2737367544323206e-13,
+      "max_diff_ising_vs_poly": 4.547473508864641e-13,
+      "spot_check_statevector_max_diff": 1.1368683772161603e-13,
+      "spot_check_qp_evaluate_max_diff": 1.1368683772161603e-13,
+      "all_8192_verified_to_1e9": true,
+      "manual_qaoa_vs_qiskit_ansatz_fidelity": 1.0
+    }
+  },
+  "enumeration": {
+    "runtime_sec": 0.016842,
+    "ground_state_energy": -33.680657,
+    "ground_state_x": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ground_state_full_bits": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "ground_state_bitstring_qiskit": "1000000001010",
+    "ground_state_assignments": [
+      {
+        "source": "SYNTH_SRC_01",
+        "ngo": "SYNTH_NGO_02",
+        "kg": 40.0,
+        "distance_km": 7.73,
+        "reward": 12.3934
+      },
+      {
+        "source": "SYNTH_SRC_02",
+        "ngo": "SYNTH_NGO_01",
+        "kg": 80.0,
+        "distance_km": 3.06,
+        "reward": 21.2873
+      }
+    ],
+    "ground_state_original_utility": 33.680657,
+    "ground_state_feasible": true,
+    "n_ground_states": 1,
+    "n_qubo_feasible_states": 11,
+    "n_x_feasible_assignments": 10,
+    "best_feasible_energy": -33.680657,
+    "worst_feasible_energy": 0.0,
+    "best_feasible_x": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_feasible_original_utility": 33.680657,
+    "lowest_infeasible_energy": -18.921489,
+    "feasibility_energy_gap": 14.759167,
+    "penalty_sufficiency_verified_empirically": true
+  },
+  "insufficient_penalty_diagnostic": {
+    "P1_exclusivity": 20.0,
+    "P2_capacity": 0.5,
+    "ground_state_energy": -54.894249,
+    "ground_state_x": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "ground_state_assignments": [
+      {
+        "source": "SYNTH_SRC_01",
+        "ngo": "SYNTH_NGO_01",
+        "kg": 40.0,
+        "distance_km": 2.38,
+        "reward": 17.5116
+      },
+      {
+        "source": "SYNTH_SRC_02",
+        "ngo": "SYNTH_NGO_01",
+        "kg": 80.0,
+        "distance_km": 3.06,
+        "reward": 21.2873
+      },
+      {
+        "source": "SYNTH_SRC_03",
+        "ngo": "SYNTH_NGO_01",
+        "kg": 80.0,
+        "distance_km": 8.42,
+        "reward": 20.5954
+      }
+    ],
+    "ground_state_original_utility": 59.394249,
+    "ground_state_feasible": false,
+    "ngo_loads_kg": {
+      "SYNTH_NGO_01": 200.0,
+      "SYNTH_NGO_02": 0.0,
+      "SYNTH_NGO_03": 0.0
+    },
+    "ngo_overload_kg": 120.0,
+    "explanation": "With P2=0.5 (< max|w_ij|), overloading an NGO incurs penalty < reward, so the QUBO ground state violates storage capacity and disagrees with CBC."
+  },
+  "cbc_verification": {
+    "cbc_status": "Optimal",
+    "cbc_utility": 33.6807,
+    "cbc_total_shipped_kg": 120.0,
+    "cbc_x_vector": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cbc_assignments": [
+      {
+        "source": "SYNTH_SRC_01",
+        "ngo": "SYNTH_NGO_02",
+        "kg": 40.0,
+        "distance_km": 7.73,
+        "reward": 12.3934
+      },
+      {
+        "source": "SYNTH_SRC_02",
+        "ngo": "SYNTH_NGO_01",
+        "kg": 80.0,
+        "distance_km": 3.06,
+        "reward": 21.2873
+      }
+    ],
+    "cbc_validation_is_valid": true,
+    "matches_enumeration_ground_state": true,
+    "agreement_note": "Exact match: CBC binary capacity-constrained ILP and 13-qubit QUBO exhaustive enumeration produce identical binary assignment vector and identical utility.",
+    "separable_baseline_comparison": {
+      "status": "Optimal",
+      "utility": 59.3942,
+      "total_shipped_kg": 200.0,
+      "assignments": [
+        {
+          "source": "SYNTH_SRC_01",
+          "ngo": "SYNTH_NGO_01",
+          "kg": 40.0,
+          "distance_km": 2.38,
+          "reward": 17.5116
+        },
+        {
+          "source": "SYNTH_SRC_02",
+          "ngo": "SYNTH_NGO_01",
+          "kg": 80.0,
+          "distance_km": 3.06,
+          "reward": 21.2873
+        },
+        {
+          "source": "SYNTH_SRC_03",
+          "ngo": "SYNTH_NGO_01",
+          "kg": 80.0,
+          "distance_km": 8.42,
+          "reward": 20.5954
+        }
+      ],
+      "feasible_under_capacity_model": false,
+      "ngo_loads_kg": {
+        "SYNTH_NGO_01": 200.0,
+        "SYNTH_NGO_02": 0.0,
+        "SYNTH_NGO_03": 0.0
+      },
+      "ngo_overload_kg": 120.0,
+      "violations": [
+        "NGO storage capacity exceeded: NGO SYNTH_NGO_01 received 200.0000 kg, exceeding capacity of 80.0000 kg."
+      ],
+      "note": "Without capacity constraints, separable baseline crowds NGO1 above storage capacity."
+    }
+  },
+  "qaoa": {
+    "available": true,
+    "simulator": "qiskit_aer.AerSimulator(method='statevector')",
+    "p_layers": 1,
+    "optimizer": "COBYLA",
+    "maxiter": 200,
+    "seed": 42,
+    "shots": 10000,
+    "optimized_gamma": 2.433349,
+    "optimized_beta": 2.382213,
+    "top5_states": [
+      {
+        "bitstring_qiskit": "0000111001111",
+        "state_int": 463,
+        "count": 88,
+        "probability": 0.0088,
+        "qubo_energy": 513.046743,
+        "original_utility": 107.953257,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 40.0,
+            "distance_km": 2.38,
+            "reward": 17.5116
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 40.0,
+            "distance_km": 7.73,
+            "reward": 12.3934
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 40.0,
+            "distance_km": 13.1,
+            "reward": 7.2729
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 21.2873
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 16.6519
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 80.0,
+            "distance_km": 2.38,
+            "reward": 12.2408
+          }
+        ],
+        "approximation_ratio": -15.232682
+      },
+      {
+        "bitstring_qiskit": "0000001110111",
+        "state_int": 119,
+        "count": 80,
+        "probability": 0.008,
+        "qubo_energy": 264.644582,
+        "original_utility": 86.355418,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 40.0,
+            "distance_km": 2.38,
+            "reward": 17.5116
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 40.0,
+            "distance_km": 7.73,
+            "reward": 12.3934
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 40.0,
+            "distance_km": 13.1,
+            "reward": 7.2729
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 80.0,
+            "distance_km": 2.38,
+            "reward": 16.8241
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 80.0,
+            "distance_km": 7.73,
+            "reward": 11.758
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          }
+        ],
+        "approximation_ratio": -7.857465
+      },
+      {
+        "bitstring_qiskit": "0000111001000",
+        "state_int": 456,
+        "count": 78,
+        "probability": 0.0078,
+        "qubo_energy": 172.224622,
+        "original_utility": 70.775378,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 21.2873
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 16.6519
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 80.0,
+            "distance_km": 2.38,
+            "reward": 12.2408
+          }
+        ],
+        "approximation_ratio": -5.113458
+      },
+      {
+        "bitstring_qiskit": "0000001001000",
+        "state_int": 72,
+        "count": 66,
+        "probability": 0.0066,
+        "qubo_energy": 120.117351,
+        "original_utility": 41.882649,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 21.2873
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          }
+        ],
+        "approximation_ratio": -3.56636
+      },
+      {
+        "bitstring_qiskit": "0000001110000",
+        "state_int": 112,
+        "count": 64,
+        "probability": 0.0064,
+        "qubo_energy": 31.822462,
+        "original_utility": 49.177538,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 80.0,
+            "distance_km": 2.38,
+            "reward": 16.8241
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 80.0,
+            "distance_km": 7.73,
+            "reward": 11.758
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          }
+        ],
+        "approximation_ratio": -0.944829
+      }
+    ],
+    "ground_state_probability": 0.0001,
+    "feasible_subspace_probability": 0.0007,
+    "approximation_ratio": -15.232682,
+    "approximation_ratio_best_measured_feasible": 1.0,
+    "approximation_ratio_mean_all_shots": -11.416431,
+    "runtime_sec": 1.2622,
+    "p1_seed42": {
+      "p_layers": 1,
+      "optimizer": "COBYLA",
+      "maxiter": 200,
+      "seed": 42,
+      "shots": 10000,
+      "initial_gammas": [
+        2.431455
+      ],
+      "initial_betas": [
+        1.378777
+      ],
+      "optimized_gammas": [
+        2.433349
+      ],
+      "optimized_betas": [
+        2.382213
+      ],
+      "optimizer_evals": 68,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "final_expected_energy_sv": 383.695248,
+      "mean_energy_shots": 384.512901,
+      "mean_feasible_energy_shots": -20.279494,
+      "ground_state_probability_shots": 0.0001,
+      "ground_state_probability_statevector": 8.5e-05,
+      "optimal_x_probability_shots": 0.0017,
+      "optimal_x_probability_statevector": 0.001333,
+      "feasible_subspace_probability_shots": 0.0007,
+      "feasible_subspace_probability_statevector": 0.00046,
+      "x_feasible_probability_shots": 0.024,
+      "x_feasible_probability_statevector": 0.021231,
+      "approximation_ratio_top1": -15.232682,
+      "approximation_ratio_best_measured_feasible": 1.0,
+      "approximation_ratio_mean_all_shots": -11.416431,
+      "approximation_ratio_mean_feasible_shots": 0.602111,
+      "top1_most_probable_state": {
+        "bitstring_qiskit": "0000111001111",
+        "state_int": 463,
+        "count": 88,
+        "probability": 0.0088,
+        "qubo_energy": 513.046743,
+        "original_utility": 107.953257,
+        "qubo_feasible": false,
+        "x_feasible": false,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 40.0,
+            "distance_km": 2.38,
+            "reward": 17.5116
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 40.0,
+            "distance_km": 7.73,
+            "reward": 12.3934
+          },
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 40.0,
+            "distance_km": 13.1,
+            "reward": 7.2729
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 21.2873
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 16.6519
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 80.0,
+            "distance_km": 2.38,
+            "reward": 12.2408
+          }
+        ],
+        "approximation_ratio": -15.232682
+      },
+      "best_measured_feasible_state": {
+        "bitstring_qiskit": "1000000001010",
+        "state_int": 4106,
+        "count": 1,
+        "probability": 0.0001,
+        "qubo_energy": -33.680657,
+        "original_utility": 33.680657,
+        "qubo_feasible": true,
+        "x_feasible": true,
+        "is_ground_state": true,
+        "is_optimal_x": true,
+        "x_vector": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 40.0,
+            "distance_km": 7.73,
+            "reward": 12.3934
+          },
+          {
+            "source": "SYNTH_SRC_02",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 3.06,
+            "reward": 21.2873
+          }
+        ],
+        "approximation_ratio": 1.0
+      },
+      "top5_states": [
+        {
+          "bitstring_qiskit": "0000111001111",
+          "state_int": 463,
+          "count": 88,
+          "probability": 0.0088,
+          "qubo_energy": 513.046743,
+          "original_utility": 107.953257,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -15.232682
+        },
+        {
+          "bitstring_qiskit": "0000001110111",
+          "state_int": 119,
+          "count": 80,
+          "probability": 0.008,
+          "qubo_energy": 264.644582,
+          "original_utility": 86.355418,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 16.8241
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": -7.857465
+        },
+        {
+          "bitstring_qiskit": "0000111001000",
+          "state_int": 456,
+          "count": 78,
+          "probability": 0.0078,
+          "qubo_energy": 172.224622,
+          "original_utility": 70.775378,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -5.113458
+        },
+        {
+          "bitstring_qiskit": "0000001001000",
+          "state_int": 72,
+          "count": 66,
+          "probability": 0.0066,
+          "qubo_energy": 120.117351,
+          "original_utility": 41.882649,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": -3.56636
+        },
+        {
+          "bitstring_qiskit": "0000001110000",
+          "state_int": 112,
+          "count": 64,
+          "probability": 0.0064,
+          "qubo_energy": 31.822462,
+          "original_utility": 49.177538,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 16.8241
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": -0.944829
+        }
+      ],
+      "runtime_sec": 1.2622
+    },
+    "p2_seed42": {
+      "p_layers": 2,
+      "optimizer": "COBYLA",
+      "maxiter": 200,
+      "seed": 42,
+      "shots": 10000,
+      "initial_gammas": [
+        2.431455,
+        1.378777
+      ],
+      "initial_betas": [
+        2.697365,
+        2.190846
+      ],
+      "optimized_gammas": [
+        3.430137,
+        2.379529
+      ],
+      "optimized_betas": [
+        3.698748,
+        2.190461
+      ],
+      "optimizer_evals": 47,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "final_expected_energy_sv": 350.204921,
+      "mean_energy_shots": 350.149959,
+      "mean_feasible_energy_shots": -21.212149,
+      "ground_state_probability_shots": 0.0,
+      "ground_state_probability_statevector": 0.000109,
+      "optimal_x_probability_shots": 0.0012,
+      "optimal_x_probability_statevector": 0.000915,
+      "feasible_subspace_probability_shots": 0.0078,
+      "feasible_subspace_probability_statevector": 0.008515,
+      "x_feasible_probability_shots": 0.0698,
+      "x_feasible_probability_statevector": 0.069042,
+      "approximation_ratio_top1": 0.02578,
+      "approximation_ratio_best_measured_feasible": 0.979456,
+      "approximation_ratio_mean_all_shots": -10.396174,
+      "approximation_ratio_mean_feasible_shots": 0.629802,
+      "top1_most_probable_state": {
+        "bitstring_qiskit": "1100001000100",
+        "state_int": 6212,
+        "count": 94,
+        "probability": 0.0094,
+        "qubo_energy": -0.868271,
+        "original_utility": 27.868271,
+        "qubo_feasible": false,
+        "x_feasible": true,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_03",
+            "kg": 40.0,
+            "distance_km": 13.1,
+            "reward": 7.2729
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          }
+        ],
+        "approximation_ratio": 0.02578
+      },
+      "best_measured_feasible_state": {
+        "bitstring_qiskit": "1000001000010",
+        "state_int": 4162,
+        "count": 7,
+        "probability": 0.0007,
+        "qubo_energy": -32.988731,
+        "original_utility": 32.988731,
+        "qubo_feasible": true,
+        "x_feasible": true,
+        "is_ground_state": false,
+        "is_optimal_x": false,
+        "x_vector": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "slack_vector": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "assignments": [
+          {
+            "source": "SYNTH_SRC_01",
+            "ngo": "SYNTH_NGO_02",
+            "kg": 40.0,
+            "distance_km": 7.73,
+            "reward": 12.3934
+          },
+          {
+            "source": "SYNTH_SRC_03",
+            "ngo": "SYNTH_NGO_01",
+            "kg": 80.0,
+            "distance_km": 8.42,
+            "reward": 20.5954
+          }
+        ],
+        "approximation_ratio": 0.979456
+      },
+      "top5_states": [
+        {
+          "bitstring_qiskit": "1100001000100",
+          "state_int": 6212,
+          "count": 94,
+          "probability": 0.0094,
+          "qubo_energy": -0.868271,
+          "original_utility": 27.868271,
+          "qubo_feasible": false,
+          "x_feasible": true,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": 0.02578
+        },
+        {
+          "bitstring_qiskit": "1100001100100",
+          "state_int": 6244,
+          "count": 83,
+          "probability": 0.0083,
+          "qubo_energy": 203.373685,
+          "original_utility": 39.626315,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": -6.038293
+        },
+        {
+          "bitstring_qiskit": "1100000101100",
+          "state_int": 6188,
+          "count": 62,
+          "probability": 0.0062,
+          "qubo_energy": 229.68176,
+          "original_utility": 40.31824,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            }
+          ],
+          "approximation_ratio": -6.819397
+        },
+        {
+          "bitstring_qiskit": "1100000101000",
+          "state_int": 6184,
+          "count": 61,
+          "probability": 0.0061,
+          "qubo_energy": 101.954669,
+          "original_utility": 33.045331,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            }
+          ],
+          "approximation_ratio": -3.027099
+        },
+        {
+          "bitstring_qiskit": "1100010000100",
+          "state_int": 6276,
+          "count": 56,
+          "probability": 0.0056,
+          "qubo_energy": 219.075194,
+          "original_utility": 23.924806,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            }
+          ],
+          "approximation_ratio": -6.504481
+        }
+      ],
+      "runtime_sec": 0.9599
+    },
+    "p1_multiseed": [
+      {
+        "p_layers": 1,
+        "optimizer": "COBYLA",
+        "maxiter": 200,
+        "seed": 42,
+        "shots": 10000,
+        "initial_gammas": [
+          2.431455
+        ],
+        "initial_betas": [
+          1.378777
+        ],
+        "optimized_gammas": [
+          2.433349
+        ],
+        "optimized_betas": [
+          2.382213
+        ],
+        "optimizer_evals": 68,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully.",
+        "final_expected_energy_sv": 383.695248,
+        "mean_energy_shots": 384.512901,
+        "mean_feasible_energy_shots": -20.279494,
+        "ground_state_probability_shots": 0.0001,
+        "ground_state_probability_statevector": 8.5e-05,
+        "optimal_x_probability_shots": 0.0017,
+        "optimal_x_probability_statevector": 0.001333,
+        "feasible_subspace_probability_shots": 0.0007,
+        "feasible_subspace_probability_statevector": 0.00046,
+        "x_feasible_probability_shots": 0.024,
+        "x_feasible_probability_statevector": 0.021231,
+        "approximation_ratio_top1": -15.232682,
+        "approximation_ratio_best_measured_feasible": 1.0,
+        "approximation_ratio_mean_all_shots": -11.416431,
+        "approximation_ratio_mean_feasible_shots": 0.602111,
+        "top1_most_probable_state": {
+          "bitstring_qiskit": "0000111001111",
+          "state_int": 463,
+          "count": 88,
+          "probability": 0.0088,
+          "qubo_energy": 513.046743,
+          "original_utility": 107.953257,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -15.232682
+        },
+        "best_measured_feasible_state": {
+          "bitstring_qiskit": "1000000001010",
+          "state_int": 4106,
+          "count": 1,
+          "probability": 0.0001,
+          "qubo_energy": -33.680657,
+          "original_utility": 33.680657,
+          "qubo_feasible": true,
+          "x_feasible": true,
+          "is_ground_state": true,
+          "is_optimal_x": true,
+          "x_vector": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            }
+          ],
+          "approximation_ratio": 1.0
+        },
+        "top5_states": [
+          {
+            "bitstring_qiskit": "0000111001111",
+            "state_int": 463,
+            "count": 88,
+            "probability": 0.0088,
+            "qubo_energy": 513.046743,
+            "original_utility": 107.953257,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -15.232682
+          },
+          {
+            "bitstring_qiskit": "0000001110111",
+            "state_int": 119,
+            "count": 80,
+            "probability": 0.008,
+            "qubo_energy": 264.644582,
+            "original_utility": 86.355418,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              }
+            ],
+            "approximation_ratio": -7.857465
+          },
+          {
+            "bitstring_qiskit": "0000111001000",
+            "state_int": 456,
+            "count": 78,
+            "probability": 0.0078,
+            "qubo_energy": 172.224622,
+            "original_utility": 70.775378,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -5.113458
+          },
+          {
+            "bitstring_qiskit": "0000001001000",
+            "state_int": 72,
+            "count": 66,
+            "probability": 0.0066,
+            "qubo_energy": 120.117351,
+            "original_utility": 41.882649,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              }
+            ],
+            "approximation_ratio": -3.56636
+          },
+          {
+            "bitstring_qiskit": "0000001110000",
+            "state_int": 112,
+            "count": 64,
+            "probability": 0.0064,
+            "qubo_energy": 31.822462,
+            "original_utility": 49.177538,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              }
+            ],
+            "approximation_ratio": -0.944829
+          }
+        ],
+        "runtime_sec": 1.2622
+      },
+      {
+        "p_layers": 1,
+        "optimizer": "COBYLA",
+        "maxiter": 200,
+        "seed": 43,
+        "shots": 10000,
+        "initial_gammas": [
+          2.049259
+        ],
+        "initial_betas": [
+          0.137524
+        ],
+        "optimized_gammas": [
+          3.150419
+        ],
+        "optimized_betas": [
+          0.150646
+        ],
+        "optimizer_evals": 200,
+        "optimizer_success": false,
+        "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+        "final_expected_energy_sv": 428.333809,
+        "mean_energy_shots": 429.76046,
+        "mean_feasible_energy_shots": -20.073769,
+        "ground_state_probability_shots": 0.0006,
+        "ground_state_probability_statevector": 0.000274,
+        "optimal_x_probability_shots": 0.0043,
+        "optimal_x_probability_statevector": 0.003435,
+        "feasible_subspace_probability_shots": 0.0031,
+        "feasible_subspace_probability_statevector": 0.002301,
+        "x_feasible_probability_shots": 0.0228,
+        "x_feasible_probability_statevector": 0.022573,
+        "approximation_ratio_top1": -23.919248,
+        "approximation_ratio_best_measured_feasible": 1.0,
+        "approximation_ratio_mean_all_shots": -12.75986,
+        "approximation_ratio_mean_feasible_shots": 0.596003,
+        "top1_most_probable_state": {
+          "bitstring_qiskit": "0001111011101",
+          "state_int": 989,
+          "count": 11,
+          "probability": 0.0011,
+          "qubo_energy": 805.615979,
+          "original_utility": 112.384021,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "slack_vector": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 16.8241
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -23.919248
+        },
+        "best_measured_feasible_state": {
+          "bitstring_qiskit": "1000000001010",
+          "state_int": 4106,
+          "count": 6,
+          "probability": 0.0006,
+          "qubo_energy": -33.680657,
+          "original_utility": 33.680657,
+          "qubo_feasible": true,
+          "x_feasible": true,
+          "is_ground_state": true,
+          "is_optimal_x": true,
+          "x_vector": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            }
+          ],
+          "approximation_ratio": 1.0
+        },
+        "top5_states": [
+          {
+            "bitstring_qiskit": "0001111011101",
+            "state_int": 989,
+            "count": 11,
+            "probability": 0.0011,
+            "qubo_energy": 805.615979,
+            "original_utility": 112.384021,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -23.919248
+          },
+          {
+            "bitstring_qiskit": "0000111111011",
+            "state_int": 507,
+            "count": 11,
+            "probability": 0.0011,
+            "qubo_energy": 977.737476,
+            "original_utility": 129.262524,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -29.029644
+          },
+          {
+            "bitstring_qiskit": "0000011100110",
+            "state_int": 230,
+            "count": 10,
+            "probability": 0.001,
+            "qubo_energy": 201.32842,
+            "original_utility": 68.67158,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              }
+            ],
+            "approximation_ratio": -5.977568
+          },
+          {
+            "bitstring_qiskit": "0000101011010",
+            "state_int": 346,
+            "count": 10,
+            "probability": 0.001,
+            "qubo_energy": 213.659016,
+            "original_utility": 83.340984,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -6.343671
+          },
+          {
+            "bitstring_qiskit": "0110000001000",
+            "state_int": 3080,
+            "count": 9,
+            "probability": 0.0009,
+            "qubo_energy": 32.712713,
+            "original_utility": 21.287287,
+            "qubo_feasible": false,
+            "x_feasible": true,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              }
+            ],
+            "approximation_ratio": -0.971261
+          }
+        ],
+        "runtime_sec": 2.5595
+      },
+      {
+        "p_layers": 1,
+        "optimizer": "COBYLA",
+        "maxiter": 200,
+        "seed": 44,
+        "shots": 10000,
+        "initial_gammas": [
+          0.385051
+        ],
+        "initial_betas": [
+          0.810886
+        ],
+        "optimized_gammas": [
+          -0.126651
+        ],
+        "optimized_betas": [
+          2.395865
+        ],
+        "optimizer_evals": 46,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully.",
+        "final_expected_energy_sv": 380.143226,
+        "mean_energy_shots": 378.719454,
+        "mean_feasible_energy_shots": -24.877331,
+        "ground_state_probability_shots": 0.0,
+        "ground_state_probability_statevector": 2.4e-05,
+        "optimal_x_probability_shots": 0.0009,
+        "optimal_x_probability_statevector": 0.000851,
+        "feasible_subspace_probability_shots": 0.0003,
+        "feasible_subspace_probability_statevector": 0.000228,
+        "x_feasible_probability_shots": 0.0237,
+        "x_feasible_probability_statevector": 0.022789,
+        "approximation_ratio_top1": -2.538903,
+        "approximation_ratio_best_measured_feasible": 0.84797,
+        "approximation_ratio_mean_all_shots": -11.24442,
+        "approximation_ratio_mean_feasible_shots": 0.738624,
+        "top1_most_probable_state": {
+          "bitstring_qiskit": "0000111000000",
+          "state_int": 448,
+          "count": 92,
+          "probability": 0.0092,
+          "qubo_energy": 85.51191,
+          "original_utility": 49.48809,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -2.538903
+        },
+        "best_measured_feasible_state": {
+          "bitstring_qiskit": "0100000001100",
+          "state_int": 2060,
+          "count": 2,
+          "probability": 0.0002,
+          "qubo_energy": -28.560197,
+          "original_utility": 28.560197,
+          "qubo_feasible": true,
+          "x_feasible": true,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            }
+          ],
+          "approximation_ratio": 0.84797
+        },
+        "top5_states": [
+          {
+            "bitstring_qiskit": "0000111000000",
+            "state_int": 448,
+            "count": 92,
+            "probability": 0.0092,
+            "qubo_energy": 85.51191,
+            "original_utility": 49.48809,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -2.538903
+          },
+          {
+            "bitstring_qiskit": "0000000111111",
+            "state_int": 63,
+            "count": 91,
+            "probability": 0.0091,
+            "qubo_energy": 317.952656,
+            "original_utility": 87.047344,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              }
+            ],
+            "approximation_ratio": -9.440215
+          },
+          {
+            "bitstring_qiskit": "0000000111000",
+            "state_int": 56,
+            "count": 83,
+            "probability": 0.0083,
+            "qubo_energy": 85.130536,
+            "original_utility": 49.869464,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              }
+            ],
+            "approximation_ratio": -2.527579
+          },
+          {
+            "bitstring_qiskit": "0000111000111",
+            "state_int": 455,
+            "count": 77,
+            "probability": 0.0077,
+            "qubo_energy": 318.33403,
+            "original_utility": 86.66597,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -9.451539
+          },
+          {
+            "bitstring_qiskit": "0000000000111",
+            "state_int": 7,
+            "count": 69,
+            "probability": 0.0069,
+            "qubo_energy": 70.82212,
+            "original_utility": 37.17788,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              }
+            ],
+            "approximation_ratio": -2.102754
+          }
+        ],
+        "runtime_sec": 0.6007
+      },
+      {
+        "p_layers": 1,
+        "optimizer": "COBYLA",
+        "maxiter": 200,
+        "seed": 45,
+        "shots": 10000,
+        "initial_gammas": [
+          1.800543
+        ],
+        "initial_betas": [
+          1.660304
+        ],
+        "optimized_gammas": [
+          2.226275
+        ],
+        "optimized_betas": [
+          1.348221
+        ],
+        "optimizer_evals": 200,
+        "optimizer_success": false,
+        "optimizer_message": "Maximum number of function evaluations has been exceeded.",
+        "final_expected_energy_sv": 451.95153,
+        "mean_energy_shots": 450.879844,
+        "mean_feasible_energy_shots": -15.8758,
+        "ground_state_probability_shots": 0.0,
+        "ground_state_probability_statevector": 2.5e-05,
+        "optimal_x_probability_shots": 0.0008,
+        "optimal_x_probability_statevector": 0.000927,
+        "feasible_subspace_probability_shots": 0.0018,
+        "feasible_subspace_probability_statevector": 0.001852,
+        "x_feasible_probability_shots": 0.0161,
+        "x_feasible_probability_statevector": 0.01675,
+        "approximation_ratio_top1": -16.528082,
+        "approximation_ratio_best_measured_feasible": 0.979456,
+        "approximation_ratio_mean_all_shots": -13.386908,
+        "approximation_ratio_mean_feasible_shots": 0.471363,
+        "top1_most_probable_state": {
+          "bitstring_qiskit": "1000101110011",
+          "state_int": 4467,
+          "count": 16,
+          "probability": 0.0016,
+          "qubo_energy": 556.676659,
+          "original_utility": 91.323341,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 16.8241
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 7.73,
+              "reward": 11.758
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 80.0,
+              "distance_km": 2.38,
+              "reward": 12.2408
+            }
+          ],
+          "approximation_ratio": -16.528082
+        },
+        "best_measured_feasible_state": {
+          "bitstring_qiskit": "1000001000010",
+          "state_int": 4162,
+          "count": 2,
+          "probability": 0.0002,
+          "qubo_energy": -32.988731,
+          "original_utility": 32.988731,
+          "qubo_feasible": true,
+          "x_feasible": true,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            }
+          ],
+          "approximation_ratio": 0.979456
+        },
+        "top5_states": [
+          {
+            "bitstring_qiskit": "1000101110011",
+            "state_int": 4467,
+            "count": 16,
+            "probability": 0.0016,
+            "qubo_energy": 556.676659,
+            "original_utility": 91.323341,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -16.528082
+          },
+          {
+            "bitstring_qiskit": "0111111111001",
+            "state_int": 4089,
+            "count": 16,
+            "probability": 0.0016,
+            "qubo_energy": 1395.130845,
+            "original_utility": 116.869155,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -41.422317
+          },
+          {
+            "bitstring_qiskit": "0000111010111",
+            "state_int": 471,
+            "count": 15,
+            "probability": 0.0015,
+            "qubo_energy": 625.509897,
+            "original_utility": 103.490103,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -18.571784
+          },
+          {
+            "bitstring_qiskit": "0011111001100",
+            "state_int": 1996,
+            "count": 14,
+            "probability": 0.0014,
+            "qubo_energy": 569.951713,
+            "original_utility": 78.048287,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "slack_vector": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -16.922227
+          },
+          {
+            "bitstring_qiskit": "0000011000000",
+            "state_int": 192,
+            "count": 13,
+            "probability": 0.0013,
+            "qubo_energy": 43.752742,
+            "original_utility": 37.247258,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              }
+            ],
+            "approximation_ratio": -1.299047
+          }
+        ],
+        "runtime_sec": 3.3048
+      },
+      {
+        "p_layers": 1,
+        "optimizer": "COBYLA",
+        "maxiter": 200,
+        "seed": 46,
+        "shots": 10000,
+        "initial_gammas": [
+          2.84504
+        ],
+        "initial_betas": [
+          0.242615
+        ],
+        "optimized_gammas": [
+          3.84879
+        ],
+        "optimized_betas": [
+          0.260646
+        ],
+        "optimizer_evals": 44,
+        "optimizer_success": true,
+        "optimizer_message": "Optimization terminated successfully.",
+        "final_expected_energy_sv": 398.986146,
+        "mean_energy_shots": 395.547465,
+        "mean_feasible_energy_shots": -13.120272,
+        "ground_state_probability_shots": 0.0,
+        "ground_state_probability_statevector": 0.000135,
+        "optimal_x_probability_shots": 0.0012,
+        "optimal_x_probability_statevector": 0.001668,
+        "feasible_subspace_probability_shots": 0.0021,
+        "feasible_subspace_probability_statevector": 0.00255,
+        "x_feasible_probability_shots": 0.0262,
+        "x_feasible_probability_statevector": 0.026187,
+        "approximation_ratio_top1": -10.786238,
+        "approximation_ratio_best_measured_feasible": 0.84797,
+        "approximation_ratio_mean_all_shots": -11.744054,
+        "approximation_ratio_mean_feasible_shots": 0.389549,
+        "top1_most_probable_state": {
+          "bitstring_qiskit": "0000011001111",
+          "state_int": 207,
+          "count": 32,
+          "probability": 0.0032,
+          "qubo_energy": 363.287576,
+          "original_utility": 95.712424,
+          "qubo_feasible": false,
+          "x_feasible": false,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 40.0,
+              "distance_km": 2.38,
+              "reward": 17.5116
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 40.0,
+              "distance_km": 7.73,
+              "reward": 12.3934
+            },
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 8.42,
+              "reward": 20.5954
+            },
+            {
+              "source": "SYNTH_SRC_03",
+              "ngo": "SYNTH_NGO_02",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 16.6519
+            }
+          ],
+          "approximation_ratio": -10.786238
+        },
+        "best_measured_feasible_state": {
+          "bitstring_qiskit": "0100000001100",
+          "state_int": 2060,
+          "count": 1,
+          "probability": 0.0001,
+          "qubo_energy": -28.560197,
+          "original_utility": 28.560197,
+          "qubo_feasible": true,
+          "x_feasible": true,
+          "is_ground_state": false,
+          "is_optimal_x": false,
+          "x_vector": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "slack_vector": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "assignments": [
+            {
+              "source": "SYNTH_SRC_01",
+              "ngo": "SYNTH_NGO_03",
+              "kg": 40.0,
+              "distance_km": 13.1,
+              "reward": 7.2729
+            },
+            {
+              "source": "SYNTH_SRC_02",
+              "ngo": "SYNTH_NGO_01",
+              "kg": 80.0,
+              "distance_km": 3.06,
+              "reward": 21.2873
+            }
+          ],
+          "approximation_ratio": 0.84797
+        },
+        "top5_states": [
+          {
+            "bitstring_qiskit": "0000011001111",
+            "state_int": 207,
+            "count": 32,
+            "probability": 0.0032,
+            "qubo_energy": 363.287576,
+            "original_utility": 95.712424,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              }
+            ],
+            "approximation_ratio": -10.786238
+          },
+          {
+            "bitstring_qiskit": "0000110001111",
+            "state_int": 399,
+            "count": 21,
+            "probability": 0.0021,
+            "qubo_energy": 263.642104,
+            "original_utility": 87.357896,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -7.827701
+          },
+          {
+            "bitstring_qiskit": "0000011111100",
+            "state_int": 252,
+            "count": 21,
+            "probability": 0.0021,
+            "qubo_energy": 472.610369,
+            "original_utility": 94.389631,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              }
+            ],
+            "approximation_ratio": -14.032101
+          },
+          {
+            "bitstring_qiskit": "0000101011111",
+            "state_int": 351,
+            "count": 20,
+            "probability": 0.002,
+            "qubo_energy": 485.874506,
+            "original_utility": 108.125494,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 40.0,
+                "distance_km": 7.73,
+                "reward": 12.3934
+              },
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 40.0,
+                "distance_km": 13.1,
+                "reward": 7.2729
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 8.42,
+                "reward": 20.5954
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -14.425921
+          },
+          {
+            "bitstring_qiskit": "0000110111001",
+            "state_int": 441,
+            "count": 20,
+            "probability": 0.002,
+            "qubo_energy": 524.726207,
+            "original_utility": 96.273793,
+            "qubo_feasible": false,
+            "x_feasible": false,
+            "is_ground_state": false,
+            "is_optimal_x": false,
+            "x_vector": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "slack_vector": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "assignments": [
+              {
+                "source": "SYNTH_SRC_01",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 40.0,
+                "distance_km": 2.38,
+                "reward": 17.5116
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_01",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 21.2873
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 16.8241
+              },
+              {
+                "source": "SYNTH_SRC_02",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 7.73,
+                "reward": 11.758
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_02",
+                "kg": 80.0,
+                "distance_km": 3.06,
+                "reward": 16.6519
+              },
+              {
+                "source": "SYNTH_SRC_03",
+                "ngo": "SYNTH_NGO_03",
+                "kg": 80.0,
+                "distance_km": 2.38,
+                "reward": 12.2408
+              }
+            ],
+            "approximation_ratio": -15.579453
+          }
+        ],
+        "runtime_sec": 0.571
+      }
+    ],
+    "p1_multiseed_summary": {
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "mean_ground_state_probability_shots": 0.00014,
+      "max_ground_state_probability_shots": 0.0006,
+      "mean_feasible_subspace_probability_shots": 0.0016,
+      "mean_ar_all_shots": -12.110335,
+      "best_measured_feasible_ar_across_seeds": [
+        1.0,
+        1.0,
+        0.84797,
+        0.979456,
+        0.84797
+      ]
+    }
+  }
+}

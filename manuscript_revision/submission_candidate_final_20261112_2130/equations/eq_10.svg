@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="219.6pt" height="42.48pt" viewBox="0 0 219.6 42.48" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T21:34:41.223936</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 42.48 
+L 219.6 42.48 
+L 219.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <!-- $x_k=(1-Z_k)/2,$ -->
+    <g transform="translate(3.96 14.117656)">
+     <text>
+      <tspan x="0" y="-0.234375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">x</tspan>
+      <tspan x="38.027988" y="-0.234375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">Z</tspan>
+      <tspan x="4.440002" y="1.265625" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="43.587985" y="1.265625" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="9.998004" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="18.847995" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">(</tspan>
+      <tspan x="22.177997" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">1</tspan>
+      <tspan x="29.177997" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">−</tspan>
+      <tspan x="47.145987" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">)</tspan>
+      <tspan x="50.475989" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">/</tspan>
+      <tspan x="53.255988" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">2</tspan>
+      <tspan x="58.255988" y="-0.234375" style="font-size: 10px; font-family: 'STIXGeneral'">,</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_2">
+    <!-- $\mathcal{E}=\alpha+\sum_kh_kZ_k+\sum_{k&lt;\ell}J_{k\ell}Z_kZ_\ell$ -->
+    <g transform="translate(3.96 30.06)">
+     <text>
+      <tspan x="0" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXNonUnicode'"></tspan>
+      <tspan x="7.529999" y="-0.375" style="font-size: 10px; font-family: 'STIXGeneral'">=</tspan>
+      <tspan x="23.899979" y="-0.375" style="font-size: 10px; font-family: 'STIXGeneral'">+</tspan>
+      <tspan x="32.749969" y="-0.375" style="font-size: 10px; font-family: 'STIXGeneral'">∑</tspan>
+      <tspan x="60.410345" y="-0.375" style="font-size: 10px; font-family: 'STIXGeneral'">+</tspan>
+      <tspan x="72.260336" y="-0.375" style="font-size: 10px; font-family: 'STIXGeneral'">∑</tspan>
+      <tspan x="16.37999" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">α</tspan>
+      <tspan x="40.734344" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">h</tspan>
+      <tspan x="49.292346" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">Z</tspan>
+      <tspan x="84.016327" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">J</tspan>
+      <tspan x="96.067326" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">Z</tspan>
+      <tspan x="105.185326" y="-0.375" style="font-style: italic; font-size: 10px; font-family: 'STIXGeneral'">Z</tspan>
+      <tspan x="34.749969" y="8.873438" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="45.734344" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="54.852344" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="69.260336" y="8.90625" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="79.963332" y="8.90625" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">ℓ</tspan>
+      <tspan x="88.456329" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="91.564331" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">ℓ</tspan>
+      <tspan x="101.627324" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">k</tspan>
+      <tspan x="110.745323" y="1.125" style="font-style: italic; font-size: 7px; font-family: 'STIXGeneral'">ℓ</tspan>
+      <tspan x="73.768338" y="8.90625" style="font-size: 7px; font-family: 'STIXGeneral'">&lt;</tspan>
+     </text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

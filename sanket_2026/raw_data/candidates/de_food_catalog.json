@@ -1,0 +1,3320 @@
+{
+  "results" :
+    [
+      {
+        "resource" :
+          {
+            "name" : "Food Establishment Inspection Violations",
+            "id" : "384s-wygj",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "This is a public use data file on Delaware Food Establishment inspections for the past two years. It includes a list of food establishments with violations reported during inspections. There may be more than one record for a specific food establishment for a specific inspection date. Multiple records for the same food establishment and inspection date indicate multiple violations. \n\nIf you have questions regarding a food inspection report, whether currently reported or for a prior reporting period, please contact the Office of Food Protection at 302-744-4546.",
+            "attribution" : "Department of Health and Social Services, Division of Public Health, Office of Food Protection",
+            "attribution_link" : "http://dhss.delaware.gov/dhss/dph/hsp/feir.html",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-11-06T08:31:06.000Z",
+            "createdAt" : "2016-08-03T18:25:47.000Z",
+            "metadata_updated_at" : "2026-11-06T08:30:59.000Z",
+            "data_updated_at" : "2026-11-06T08:31:06.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 416,
+                "page_views_last_month" : 1980,
+                "page_views_total" : 101662,
+                "page_views_last_week_log" : 8.703903573444665,
+                "page_views_last_month_log" : 10.952013164889488,
+                "page_views_total_log" : 16.633435183828457
+              },
+            "columns_name" :
+              [
+                "Food Establishment Zip Code",
+                "Inspection Type",
+                "Geocoded Location",
+                "New Georeferenced Column (state)",
+                "Food Establishment City",
+                "New Georeferenced Column (address)",
+                "New Georeferenced Column (city)",
+                "Inspection Date",
+                "Food Establishment Street Address",
+                "Food Establishment Name",
+                "Violation Description",
+                "New Georeferenced Column (zip)",
+                "Violation Code"
+              ],
+            "columns_field_name" :
+              [
+                "restzip",
+                "insp_type",
+                "geocoded_column",
+                "geocoded_column_state",
+                "restcity",
+                "geocoded_column_address",
+                "geocoded_column_city",
+                "insp_date",
+                "restaddress",
+                "restname",
+                "vio_desc",
+                "geocoded_column_zip",
+                "violation"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Point",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Calendar date",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Food Establishment Zip Code",
+                "Inspection visit type:  routine, follow-up, or complaint.",
+                "Street address, city, state and zip code for geolocation purposes",
+                "",
+                "Food Establishment city",
+                "",
+                "",
+                "Date of Food Establishment inspection conducted by the Division of Public Health - Office of Food Protection",
+                "Food Establishment street address",
+                "Food Establishment name",
+                "Description of the violation which corresponds to the violation code.",
+                "",
+                "The violation code that this Food Establishment was cited for in this inspection. If no violation code is present, there were no violations for this inspection. There may be numerous violations that a Food Establishment is cited for in a single visit.  If this is the case, there will be multiple rows for this Food Establishment with the same inspection date."
+              ],
+            "columns_format" :
+              [
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                {},
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                {},
+                { "view" : "date", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                { "displayStyle" : "plain", "align" : "left" }
+              ],
+            "download_count" : 9300,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2019-04-22T14:51:12.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [
+                "restaurant",
+                "violation",
+                "restaurant inspection violations",
+                "inspection",
+                "food",
+                "establishment"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "Past two years"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Weekly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/384s-wygj",
+        "link" : "https://data.delaware.gov/Health/Food-Establishment-Inspection-Violations/384s-wygj",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Commodity Supplemental Food Program",
+            "id" : "wbsg-xczp",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The Food Bank of Delaware Commodity Supplemental Food Program shows the agency locations that are participating in this program. It also shows the quantity and weight of each quarter that is distributed.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-07-27T01:48:05.000Z",
+            "createdAt" : "2021-08-19T13:11:44.000Z",
+            "metadata_updated_at" : "2025-07-27T01:48:02.000Z",
+            "data_updated_at" : "2025-07-27T01:48:05.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 26,
+                "page_views_last_month" : 56,
+                "page_views_total" : 708,
+                "page_views_last_week_log" : 4.754887502163469,
+                "page_views_last_month_log" : 5.832890014164742,
+                "page_views_total_log" : 9.469641817239516
+              },
+            "columns_name" :
+              [
+                "the_geom",
+                "Quarter 1 Weight",
+                "Quarter 1 Quantity",
+                "Quarter 4 Weight",
+                "Quarter 2 Weight",
+                "Quarter 2 Quantity",
+                "Zipcode",
+                "City",
+                "Agency Name",
+                "Address",
+                "Fiscal Year",
+                "Quarter 4 Quantity",
+                "Quarter 3 Weight",
+                "Quarter 3 Quantity",
+                "State",
+                "OBJECTID"
+              ],
+            "columns_field_name" :
+              [
+                "the_geom",
+                "q1_wt",
+                "q1_qty",
+                "q4_wt",
+                "q2_wt",
+                "q2_qty",
+                "zipcode",
+                "city",
+                "agency_name",
+                "address",
+                "fyear",
+                "q4_qty",
+                "q3_wt",
+                "q3_qty",
+                "state",
+                "objectid"
+              ],
+            "columns_datatype" :
+              [
+                "Point",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 330,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-07-27T01:48:01.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Location-Intelligence_ESRIAPIEndpoint",
+                  "value" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/2"
+                },
+                {
+                  "key" : "Additional-Information_IsEsriImport",
+                  "value" : "Y"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/wbsg-xczp",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Commodity-Supplemental-Food-/wbsg-xczp",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Establishment Inspection Violations by Frequency",
+            "id" : "9ubi-inbe",
+            "resource_name" : null,
+            "parent_fxf" : [ "384s-wygj" ],
+            "description" : "This is a public use data file on Delaware restaurant inspections for the past two years.  It includes a list of restaurants with violations reported during the inspection of the establishment.  There may be more than one record for a specific restaurant for a specific inspection date.  Multiple records for the same restaurant and inspection date indicates multiple violations.",
+            "attribution" : "Department of Health and Social Services, Division of Public Health, Office of Food Protection",
+            "attribution_link" : "http://dhss.delaware.gov/dhss/dph/hsp/feir.html",
+            "contact_email" : null,
+            "type" : "chart",
+            "updatedAt" : "2026-11-06T08:31:06.000Z",
+            "createdAt" : "2019-04-22T15:10:58.000Z",
+            "metadata_updated_at" : "2026-03-23T17:57:54.000Z",
+            "data_updated_at" : "2026-11-06T08:31:06.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 22,
+                "page_views_last_month" : 69,
+                "page_views_total" : 2367,
+                "page_views_last_week_log" : 4.523561956057013,
+                "page_views_last_month_log" : 6.129283016944967,
+                "page_views_total_log" : 11.209453365628951
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 38,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_chart",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2026-03-23T17:57:54.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "Past two years"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Weekly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/9ubi-inbe",
+        "link" : "https://data.delaware.gov/Health/Food-Establishment-Inspection-Violations-by-Freque/9ubi-inbe",
+        "owner" :
+          {
+            "id" : "thy9-8afe",
+            "user_type" : "interactive",
+            "display_name" : "DE Open Data"
+          },
+        "creator" :
+          {
+            "id" : "thy9-8afe",
+            "user_type" : "interactive",
+            "display_name" : "DE Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Commodity Supplemental Food Program",
+            "id" : "6as5-7m64",
+            "resource_name" : null,
+            "parent_fxf" : [ "wbsg-xczp" ],
+            "description" : "The Food Bank of Delaware Commodity Supplemental Food Program shows the agency locations that are participating in this program. It also shows the quantity and weight of each quarter that is distributed.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:36.000Z",
+            "createdAt" : "2021-08-19T13:11:48.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:36.000Z",
+            "data_updated_at" : "2025-07-27T01:48:05.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 7,
+                "page_views_last_month" : 14,
+                "page_views_total" : 345,
+                "page_views_last_week_log" : 3.0,
+                "page_views_last_month_log" : 3.9068905956085187,
+                "page_views_total_log" : 8.434628227636725
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 10,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-08-19T13:11:49.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/6as5-7m64",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Commodity-Supplemental-Food-/6as5-7m64",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Backpack Program",
+            "id" : "sp23-nk2h",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "This data is collected to show which schools are in the Food Bank of Delaware Back Pack program and how many meals are distributed by quarter.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-07-16T01:29:53.000Z",
+            "createdAt" : "2021-08-19T13:11:38.000Z",
+            "metadata_updated_at" : "2025-07-16T01:29:51.000Z",
+            "data_updated_at" : "2025-07-16T01:29:53.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 28,
+                "page_views_last_month" : 49,
+                "page_views_total" : 1075,
+                "page_views_last_week_log" : 4.857980995127573,
+                "page_views_last_month_log" : 5.643856189774724,
+                "page_views_total_log" : 10.071462362556625
+              },
+            "columns_name" :
+              [
+                "Quarter 3 Quantity",
+                "OBJECTID",
+                "School Name",
+                "City",
+                "Address",
+                "Zip Code",
+                "the_geom",
+                "Quarter 1 Quantity",
+                "Quarter 2 Quantity",
+                "Quarter 4 Quantity",
+                "Fiscal Year",
+                "State"
+              ],
+            "columns_field_name" :
+              [
+                "q3_qty",
+                "objectid",
+                "school_name",
+                "city",
+                "address",
+                "zip_code",
+                "the_geom",
+                "q1_qty",
+                "q2_qty",
+                "q4_qty",
+                "fyear",
+                "state"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Point",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [ "", "", "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" :
+              [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 200,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-07-16T01:29:50.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Location-Intelligence_ESRIAPIEndpoint",
+                  "value" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/1"
+                },
+                {
+                  "key" : "Additional-Information_IsEsriImport",
+                  "value" : "Y"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/sp23-nk2h",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Backpack-Program/sp23-nk2h",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Establishment Inspection Violations by Inspection Type",
+            "id" : "uedd-ty44",
+            "resource_name" : null,
+            "parent_fxf" : [ "384s-wygj" ],
+            "description" : "This is a public use data file on Delaware restaurant inspections for the past two years.  It includes a list of restaurants with violations reported during the inspection of the establishment.  There may be more than one record for a specific restaurant for a specific inspection date.  Multiple records for the same restaurant and inspection date indicates multiple violations.",
+            "attribution" : "Department of Health and Social Services, Division of Public Health, Office of Food Protection",
+            "attribution_link" : "http://dhss.delaware.gov/dhss/dph/hsp/feir.html",
+            "contact_email" : null,
+            "type" : "chart",
+            "updatedAt" : "2026-11-06T08:31:06.000Z",
+            "createdAt" : "2024-04-08T17:23:26.000Z",
+            "metadata_updated_at" : "2026-03-23T18:01:41.000Z",
+            "data_updated_at" : "2026-11-06T08:31:06.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 29,
+                "page_views_last_month" : 76,
+                "page_views_total" : 1294,
+                "page_views_last_week_log" : 4.906890595608519,
+                "page_views_last_month_log" : 6.266786540694902,
+                "page_views_total_log" : 10.338736382573916
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 16,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_chart",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2026-03-23T18:01:41.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "Past two years"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Weekly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/uedd-ty44",
+        "link" : "https://data.delaware.gov/Health/Food-Establishment-Inspection-Violations-by-Inspec/uedd-ty44",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Agency Partners",
+            "id" : "drmh-cny3",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The data was collected and shows which pantries work with the Food Bank of Delaware.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-07-27T01:45:28.000Z",
+            "createdAt" : "2021-08-19T13:11:44.000Z",
+            "metadata_updated_at" : "2025-07-27T01:45:26.000Z",
+            "data_updated_at" : "2025-07-27T01:45:28.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 21,
+                "page_views_last_month" : 46,
+                "page_views_total" : 1040,
+                "page_views_last_week_log" : 4.459431618637297,
+                "page_views_last_month_log" : 5.554588851677638,
+                "page_views_total_log" : 10.023754353299418
+              },
+            "columns_name" :
+              [
+                "Quarter 2 Distribution Weight",
+                "School Pantry",
+                "State",
+                "Quarter 1 Distribution Weight",
+                "Quarter 3 Distribution Weight",
+                "Quarter 4 Distribution Weight",
+                "Fiscal Year",
+                "the_geom",
+                "OBJECTID",
+                "Address",
+                "Zip Code",
+                "Partner Name",
+                "City"
+              ],
+            "columns_field_name" :
+              [
+                "q2_dist_wt",
+                "school_pantry",
+                "state",
+                "q1_dist_wt",
+                "q3_dist_wt",
+                "q4_dist_wt",
+                "fyear",
+                "the_geom",
+                "objectid",
+                "address",
+                "zip",
+                "partner_name",
+                "city"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Point",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [ "", "", "", "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" :
+              [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 131,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-07-27T01:45:23.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Location-Intelligence_ESRIAPIEndpoint",
+                  "value" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/0"
+                },
+                {
+                  "key" : "Additional-Information_IsEsriImport",
+                  "value" : "Y"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/drmh-cny3",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Agency-Partners/drmh-cny3",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Mobile Pantries",
+            "id" : "ykhe-m9et",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The Food Bank of Delaware offers mobile food pantries to those in need. This dataset shares how many families are served, the partner name, and the pounds/boxes distributed by quarter.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-08-26T16:08:43.000Z",
+            "createdAt" : "2025-08-26T16:08:40.000Z",
+            "metadata_updated_at" : "2025-08-26T16:08:42.000Z",
+            "data_updated_at" : "2025-08-26T16:08:43.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 19,
+                "page_views_last_month" : 54,
+                "page_views_total" : 496,
+                "page_views_last_week_log" : 4.321928094887363,
+                "page_views_last_month_log" : 5.78135971352466,
+                "page_views_total_log" : 8.957102041562287
+              },
+            "columns_name" :
+              [
+                "Address",
+                "State",
+                "Zip Code",
+                "OBJECTID",
+                "Families Served",
+                "Pounds/Boxes Distributed",
+                "Quarter",
+                "the_geom",
+                "Partner Name",
+                "City"
+              ],
+            "columns_field_name" :
+              [
+                "address",
+                "state",
+                "zip_code",
+                "objectid",
+                "families_served",
+                "pounds_boxes_distributed",
+                "quarter",
+                "the_geom",
+                "partner_name",
+                "city"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Text",
+                "Point",
+                "Text",
+                "Text"
+              ],
+            "columns_description" : [ "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 16,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-08-26T16:08:42.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/ykhe-m9et",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Mobile-Pantries/ykhe-m9et",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Home Delivery",
+            "id" : "6jxt-rimh",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Food Bank of Delaware home delivery locations by Zipcode.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-07-27T01:45:50.000Z",
+            "createdAt" : "2021-08-19T13:11:49.000Z",
+            "metadata_updated_at" : "2025-07-27T01:45:48.000Z",
+            "data_updated_at" : "2025-07-27T01:45:50.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 18,
+                "page_views_last_month" : 63,
+                "page_views_total" : 730,
+                "page_views_last_week_log" : 4.247927513443585,
+                "page_views_last_month_log" : 6.0,
+                "page_views_total_log" : 9.513727595952437
+              },
+            "columns_name" :
+              [
+                "Home Delivery Quarter 3",
+                "OBJECTID",
+                "Home Delivery Quarter 4",
+                "Home Delivery Quarter 2",
+                "Home Delivery Quarter 1",
+                "City",
+                "Fiscal Year",
+                "Total",
+                "Zip Code",
+                "State",
+                "the_geom"
+              ],
+            "columns_field_name" :
+              [
+                "hd_q3",
+                "objectid",
+                "hd_q4",
+                "hd_q2",
+                "hd_q1",
+                "city",
+                "fyear",
+                "total",
+                "zipcode",
+                "state",
+                "the_geom"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "MultiPolygon"
+              ],
+            "columns_description" :
+              [ "", "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 515,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-07-27T01:45:46.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Location-Intelligence_ESRIAPIEndpoint",
+                  "value" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/3"
+                },
+                {
+                  "key" : "Additional-Information_IsEsriImport",
+                  "value" : "Y"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/6jxt-rimh",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Home-Delivery/6jxt-rimh",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Agency Partners",
+            "id" : "yrmt-9x8v",
+            "resource_name" : null,
+            "parent_fxf" : [ "drmh-cny3" ],
+            "description" : "The data was collected and shows which pantries work with the Food Bank of Delaware.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:40.000Z",
+            "createdAt" : "2021-08-19T13:11:46.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:40.000Z",
+            "data_updated_at" : "2025-07-27T01:45:28.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 7,
+                "page_views_last_month" : 34,
+                "page_views_total" : 561,
+                "page_views_last_week_log" : 3.0,
+                "page_views_last_month_log" : 5.129283016944966,
+                "page_views_total_log" : 9.134426320220927
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 8,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-08-19T13:11:47.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/yrmt-9x8v",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Agency-Partners/yrmt-9x8v",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Home Delivery",
+            "id" : "8ic6-d2ge",
+            "resource_name" : null,
+            "parent_fxf" : [ "6jxt-rimh" ],
+            "description" : "Food Bank of Delaware home delivery locations by Zipcode.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:26.000Z",
+            "createdAt" : "2021-08-19T13:11:51.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:26.000Z",
+            "data_updated_at" : "2025-07-27T01:45:50.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 12,
+                "page_views_last_month" : 33,
+                "page_views_total" : 395,
+                "page_views_last_week_log" : 3.700439718141092,
+                "page_views_last_month_log" : 5.08746284125034,
+                "page_views_total_log" : 8.62935662007961
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 8,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-08-19T13:11:52.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/8ic6-d2ge",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Home-Delivery/8ic6-d2ge",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Meal Gaps",
+            "id" : "n977-zz2f",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "As part of the 2023 release, Map the Meal Gap includes food insecurity estimates disaggregated by race and ethnicity for some groups: people who identified themselves as Black (all ethnicities), Latino or Hispanic (all races), and white non-Hispanic in the federal data used in the study. Due to constraints with the available federal data, we assumed that the race or ethnicity of the household respondent matched the race/ethnicity of all household members when calculating these numbers. We have included these estimates to illuminate further the relationship that food insecurity has to racism and structural oppression, and we believe developing effective strategies to reach people at risk of hunger requires access to the numbers that reflect the experiences of specific populations.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-10-14T14:21:32.000Z",
+            "createdAt" : "2025-08-26T16:08:39.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:32.000Z",
+            "data_updated_at" : "2025-08-26T16:08:44.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 16,
+                "page_views_last_month" : 37,
+                "page_views_total" : 428,
+                "page_views_last_week_log" : 4.08746284125034,
+                "page_views_last_month_log" : 5.247927513443585,
+                "page_views_total_log" : 8.744833837499545
+              },
+            "columns_name" :
+              [
+                "Percent Homeowner",
+                "the_geom",
+                "County",
+                "State",
+                "Year",
+                "Percent Black",
+                "OBJECTID",
+                "Geography",
+                "Zip Code",
+                "Total Population",
+                "Number of Food Insecure",
+                "Percent Food Insecure",
+                "Percent on Disability",
+                "Percent Unemployed",
+                "Percent Poverty",
+                "Percent Hispanic",
+                "Median Household Income"
+              ],
+            "columns_field_name" :
+              [
+                "pcthomeowner",
+                "the_geom",
+                "county",
+                "state",
+                "year",
+                "pblack",
+                "objectid",
+                "geography",
+                "zipcode",
+                "totpopulation",
+                "number_food_insecure",
+                "pct_food_insecure",
+                "pctdisability",
+                "unemployed",
+                "pctpoverty",
+                "pcthispanic",
+                "median_income"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "MultiPolygon",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 26,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-08-26T16:08:41.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/n977-zz2f",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Meal-Gaps/n977-zz2f",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Mobile Pantries",
+            "id" : "bhcd-yqyv",
+            "resource_name" : null,
+            "parent_fxf" : [ "ykhe-m9et" ],
+            "description" : "The Food Bank of Delaware offers mobile food pantries to those in need. This dataset shares how many families are served, the partner name, and the pounds/boxes distributed by quarter.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:37.000Z",
+            "createdAt" : "2025-08-26T16:08:43.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:37.000Z",
+            "data_updated_at" : "2025-08-26T16:08:43.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 5,
+                "page_views_last_month" : 14,
+                "page_views_total" : 298,
+                "page_views_last_week_log" : 2.584962500721156,
+                "page_views_last_month_log" : 3.9068905956085187,
+                "page_views_total_log" : 8.224001674198107
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 5,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-08-26T16:08:43.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/bhcd-yqyv",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Mobile-Pantries/bhcd-yqyv",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Meal Gaps",
+            "id" : "mv6h-4bxq",
+            "resource_name" : null,
+            "parent_fxf" : [ "n977-zz2f" ],
+            "description" : "As part of the 2023 release, Map the Meal Gap includes food insecurity estimates disaggregated by race and ethnicity for some groups: people who identified themselves as Black (all ethnicities), Latino or Hispanic (all races), and white non-Hispanic in the federal data used in the study. Due to constraints with the available federal data, we assumed that the race or ethnicity of the household respondent matched the race/ethnicity of all household members when calculating these numbers. We have included these estimates to illuminate further the relationship that food insecurity has to racism and structural oppression, and we believe developing effective strategies to reach people at risk of hunger requires access to the numbers that reflect the experiences of specific populations.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:32.000Z",
+            "createdAt" : "2025-08-26T16:08:43.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:32.000Z",
+            "data_updated_at" : "2025-08-26T16:08:44.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 10,
+                "page_views_last_month" : 35,
+                "page_views_total" : 266,
+                "page_views_last_week_log" : 3.4594316186372978,
+                "page_views_last_month_log" : 5.169925001442312,
+                "page_views_total_log" : 8.060695931687555
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 4,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-08-26T16:08:43.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/mv6h-4bxq",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Meal-Gaps/mv6h-4bxq",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Backpack Program",
+            "id" : "urga-juf2",
+            "resource_name" : null,
+            "parent_fxf" : [ "sp23-nk2h" ],
+            "description" : "This data is collected to show which schools are in the Food Bank of Delaware Back Pack program and how many meals are distributed by quarter.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-10-14T14:21:32.000Z",
+            "createdAt" : "2021-08-19T13:11:42.000Z",
+            "metadata_updated_at" : "2026-10-14T14:21:32.000Z",
+            "data_updated_at" : "2025-07-16T01:29:53.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 5,
+                "page_views_last_month" : 8,
+                "page_views_total" : 252,
+                "page_views_last_week_log" : 2.584962500721156,
+                "page_views_last_month_log" : 3.1699250014423126,
+                "page_views_total_log" : 7.98299357469431
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 8,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-08-19T13:11:43.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/urga-juf2",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Backpack-Program/urga-juf2",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Top 15 Cities with the Highest Number of Food Establishment Inspection Violations",
+            "id" : "a2rb-t3ci",
+            "resource_name" : null,
+            "parent_fxf" : [ "384s-wygj" ],
+            "description" : "This is a public use data file on Delaware restaurant inspections for the past two years.  It includes a list of restaurants with violations reported during the inspection of the establishment.  There may be more than one record for a specific restaurant for a specific inspection date.  Multiple records for the same restaurant and inspection date indicates multiple violations.",
+            "attribution" : "Department of Health and Social Services, Division of Public Health, Office of Food Protection",
+            "attribution_link" : "http://dhss.delaware.gov/dhss/dph/hsp/feir.html",
+            "contact_email" : null,
+            "type" : "chart",
+            "updatedAt" : "2026-11-06T08:31:06.000Z",
+            "createdAt" : "2024-04-09T14:08:31.000Z",
+            "metadata_updated_at" : "2026-03-23T18:02:32.000Z",
+            "data_updated_at" : "2026-11-06T08:31:06.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 16,
+                "page_views_last_month" : 53,
+                "page_views_total" : 1047,
+                "page_views_last_week_log" : 4.08746284125034,
+                "page_views_last_month_log" : 5.754887502163469,
+                "page_views_total_log" : 10.03342300153745
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 8,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_chart",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2026-03-23T18:02:32.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "Past two years"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Weekly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/a2rb-t3ci",
+        "link" : "https://data.delaware.gov/Health/Top-15-Cities-with-the-Highest-Number-of-Food-Esta/a2rb-t3ci",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "I Can Help with Supplies During Coronavirus Response",
+            "id" : "c6zw-7xr2",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The Government Support Services (GSS) office within Office of Management of Budget (OMB) administers statewide central contracts for use by state agencies, school districts, and municipalities. During Delaware’s response to the Coronavirus Disease, GSS and the Government Information Center (GIC) are providing support to the Delaware Emergency Management Agency (DEMA) in sourcing personal protective equipment (PPE).  In providing sourcing support, this dataset is based on information submitted by individuals, for-profit entities, and non-profit entities through the I Can Help with Supplies portal and the Contracting resource mailbox.\n\n**Please note that GSS makes no claims of validity of the offers nor does their inclusion here suggest that the State has validated and verified the legitimacy of any vendor claims.  This is a resource listing for consideration in individual users verification and due diligence processes.**",
+            "attribution" : "Office of Management and Budget (OMB), Government Support Services (GSS)",
+            "attribution_link" : "https://gss.omb.delaware.gov/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-11-10T03:30:54.000Z",
+            "createdAt" : "2020-05-08T17:16:09.000Z",
+            "metadata_updated_at" : "2026-11-10T03:30:51.000Z",
+            "data_updated_at" : "2026-11-10T03:30:54.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 25,
+                "page_views_last_month" : 74,
+                "page_views_total" : 3220,
+                "page_views_last_week_log" : 4.700439718141093,
+                "page_views_last_month_log" : 6.22881869049588,
+                "page_views_total_log" : 11.653292945382816
+              },
+            "columns_name" :
+              [
+                "agency_type",
+                "redistributed_immediately",
+                "order_or_manucturer",
+                "BUS_Name",
+                "primary_contact_name",
+                "primary_contact_phone",
+                "primary_contact_email",
+                "primary_contact_address",
+                "primary_contact_City",
+                "primary_contact_State",
+                "primary_contact_Zip",
+                "Business_Website",
+                "Duns_Num",
+                "SAM_Num",
+                "Bus_Lic_Num",
+                "SoD_Contract",
+                "SoD_Contract_Info",
+                "FDA_Reg",
+                "Prod_FDA_Reg",
+                "NIOSH_Cert",
+                "CE_prod",
+                "Pay_Terms",
+                "Resource_Type",
+                "universal_ppe_supplies",
+                "large_quantity",
+                "medical_supplies_quantity",
+                "delivery_time",
+                "delivery_time_over_72",
+                "med_vendor",
+                "med_supplier",
+                "med_warehouse",
+                "use_third_party_vendors",
+                "food_lic_restaurant",
+                "food_supermarket",
+                "food_wholesaler",
+                "food_source_quantity",
+                "food_delivery_time",
+                "food_delivery_time_over_72",
+                "hotel_motel",
+                "safe_clean_rooms",
+                "number_rooms",
+                "cleaning_supplies_description",
+                "cleaning_large_quantity",
+                "cleaning_quantity",
+                "cleaning_delivery_time",
+                "cleaning_delivery_time_over_72",
+                "clean_vendor",
+                "clean_supplier",
+                "clean_warehouse",
+                "technology_type",
+                "technology_large_quantity",
+                "technology_delivery_time",
+                "tech_delivery_time_over_72",
+                "tech_vendor",
+                "tech_supplier",
+                "tech_warehouse",
+                "tech_secure_install",
+                "CreationDate",
+                "PPE",
+                "Sanitizer",
+                "Medical_Equipment",
+                "Medical_Supplies",
+                "Masks",
+                "Face_Shields",
+                "Gloves",
+                "Cleaning",
+                "Food",
+                "Hotel_or_Motel",
+                "Technology",
+                "N95_Mask",
+                "Respirators",
+                "Goggles_Glasses",
+                "Tubes",
+                "Catheters",
+                "Surgical_Masks",
+                "Gowns",
+                "Oxygen_Tanks",
+                "Hair_Covers",
+                "Homemade_Mask",
+                "Other_Supplies"
+              ],
+            "columns_field_name" :
+              [
+                "agency_type",
+                "redistributed_immediately",
+                "order_or_manucturer",
+                "bus_name",
+                "primary_contact_name",
+                "primary_contact_phone",
+                "primary_contact_email",
+                "primary_contact_address",
+                "primary_contact_city",
+                "primary_contact_state",
+                "primary_contact_zip",
+                "business_website",
+                "duns_num",
+                "sam_num",
+                "bus_lic_num",
+                "sod_contract",
+                "sod_contract_info",
+                "fda_reg",
+                "prod_fda_reg",
+                "niosh_cert",
+                "ce_prod",
+                "pay_terms",
+                "resource_type",
+                "universal_ppe_supplies",
+                "large_quantity",
+                "medical_supplies_quantity",
+                "delivery_time",
+                "delivery_time_over_72",
+                "med_vendor",
+                "med_supplier",
+                "med_warehouse",
+                "use_third_party_vendors",
+                "food_lic_restaurant",
+                "food_supermarket",
+                "food_wholesaler",
+                "food_source_quantity",
+                "food_delivery_time",
+                "food_delivery_time_over_72",
+                "hotel_motel",
+                "safe_clean_rooms",
+                "number_rooms",
+                "cleaning_supplies_description",
+                "cleaning_large_quantity",
+                "cleaning_quantity",
+                "cleaning_delivery_time",
+                "cleaning_delivery_time_over",
+                "clean_vendor",
+                "clean_supplier",
+                "clean_warehouse",
+                "technology_type",
+                "technology_large_quantity",
+                "technology_delivery_time",
+                "tech_delivery_time_over_72",
+                "tech_vendor",
+                "tech_supplier",
+                "tech_warehouse",
+                "tech_secure_install",
+                "creationdate",
+                "ppe",
+                "sanitizer",
+                "medical_equipment",
+                "medical_supplies",
+                "masks",
+                "face_shields",
+                "gloves",
+                "cleaning",
+                "food",
+                "hotel_or_motel",
+                "technology",
+                "n95_mask",
+                "respirators",
+                "goggles_glasses",
+                "tubes",
+                "catheters",
+                "surgical_masks",
+                "gowns",
+                "oxygen_tanks",
+                "hair_covers",
+                "homemade_mask",
+                "other_supplies"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Checkbox",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Agency Type",
+                "Do you have supplies on hand that can be redistributed immediately?",
+                "Do you have capacity to order or manufacture supplies for future use?",
+                "Business Name",
+                "Primary Contact Name",
+                "Primary Contact Phone",
+                "Primary Contact Email",
+                "Primary Contact Address",
+                "Primary Contact City",
+                "Primary Contact State",
+                "Primary Contact Zip",
+                "Business Website ",
+                "Duns Num",
+                "SAM Number",
+                "Business License Number",
+                "Do you have a current State of Delaware contract?",
+                "State of Delaware Contract Number and Division",
+                "Do you have an FDA registration?  ",
+                "Are your products registered with the FDA? ",
+                "Do you have a NIOSH Certificate? ",
+                "Do you have a CE Product Certificate? ",
+                "Payment Terms",
+                "Resource Type",
+                "Do you have Universal Precaution or Personal Protective Equipment supplies?",
+                "Do you have access to a large quantity of supplies? (More than 100)",
+                "How many of each do you have? ",
+                "How long will it take to get the supplies to the designated location?",
+                "More than 72 hours",
+                "Are you a vendor?",
+                "Are you a supplier?",
+                "Are you a warehouse?",
+                "Do you use third party vendors for purchases?",
+                "Are you a licensed restaurant? ",
+                "Are you a licensed supermarket? ",
+                "Are you a licensed wholesaler? ",
+                "Please indicate your source and quantity of packaged food",
+                "How quickly can you deliver your food to an identified in-state source?",
+                "More than 72 hours",
+                "Are you a hotel or motel? ",
+                "Ability to provide safe clean rooms",
+                "Number of rooms are in hotel or motel",
+                "What cleaning supplies do you have on hand?",
+                "Do you have access to a large quantity of cleaning supplies? (More than 100) ",
+                "If large quantity available how many",
+                "How long will it take to get the supplies to the designated location?",
+                "Delivery time more than 72 hours for cleaning supplies",
+                "Are you a cleaning vendor?",
+                "Are you a cleaning supplier?",
+                "Are you a cleaning warehouse?",
+                "What technology do you have on hand? ",
+                "Do you have access to a large quantity of technology supplies?",
+                "How long will it take to get the technology supplies to the designated location?",
+                "Delivery time more than 72 hours for technology supplies",
+                "Are you a technology vendor?",
+                "Are you a technology supplier?",
+                "Are you a technology warehouse?",
+                "Can you install that technology with up to date industry security? ",
+                "create date on GIC daily report",
+                "Do you have Personal Protective Equipment (PPE) supplies?",
+                "Do you have hand sanitizer?",
+                "Do you have medical equipment?",
+                "Do you have medical supplies?",
+                "Do you have face masks on hand?",
+                "Do you have face shields on hand?",
+                "Do you have gloves on hand?",
+                "Are you a cleaning resource?",
+                "Are you a food resource?",
+                "Are you a hotel or motel resource?",
+                "Are you a technology resource?",
+                "Do you have N95 masks on hand?",
+                "Do you have respirators on hand?",
+                "Do you have goggles/glasses on hand?",
+                "Do you have tubes on hand?",
+                "Do you have catheters on hand?",
+                "Do you have surgical masks on hand?",
+                "Do you have gowns on hand?",
+                "Do you have oxygen tanks on hand?",
+                "Do you have hair covers on hand?",
+                "Do you have homemade masks on hand?",
+                "Do you have other supplies on hand?"
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 15638,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-05-08T17:21:56.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Government and Finance",
+            "domain_tags" : [ "coronavirus", "vendor", "offer", "portal" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "April 2020 to present"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Weekly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/c6zw-7xr2",
+        "link" : "https://data.delaware.gov/Government-and-Finance/I-Can-Help-with-Supplies-During-Coronavirus-Respon/c6zw-7xr2",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Complaint Inspection Violations",
+            "id" : "hze2-h54j",
+            "resource_name" : null,
+            "parent_fxf" : [ "384s-wygj" ],
+            "description" : "A complaint-based view provides a list of Food Establishments with violations reported during the inspection of the establishment.",
+            "attribution" : "Department of Health and Social Services, Division of Public Health, Office of Food Protection",
+            "attribution_link" : "http://dhss.delaware.gov/dhss/dph/hsp/feir.html",
+            "contact_email" : null,
+            "type" : "filter",
+            "updatedAt" : "2026-11-06T08:31:06.000Z",
+            "createdAt" : "2024-04-30T16:46:12.000Z",
+            "metadata_updated_at" : "2026-03-23T18:00:39.000Z",
+            "data_updated_at" : "2026-11-06T08:31:06.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 38,
+                "page_views_last_month" : 106,
+                "page_views_total" : 1833,
+                "page_views_last_week_log" : 5.285402218862249,
+                "page_views_last_month_log" : 6.7414669864011465,
+                "page_views_total_log" : 10.840777923595054
+              },
+            "columns_name" :
+              [
+                "Inspection Date",
+                "Food Establishment City",
+                "Violation Description",
+                "Violation Code",
+                "Food Establishment Zip Code",
+                "Food Establishment Name",
+                "Inspection Type",
+                "Geocoded Location",
+                "Food Establishment Street Address"
+              ],
+            "columns_field_name" :
+              [
+                "insp_date",
+                "restcity",
+                "vio_desc",
+                "violation",
+                "restzip",
+                "restname",
+                "insp_type",
+                "geocoded_column",
+                "restaddress"
+              ],
+            "columns_datatype" :
+              [
+                "Calendar date",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Point",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Date of Food Establishment inspection conducted by the Division of Public Health - Office of Food Protection",
+                "Food Establishment city",
+                "Description of the violation which corresponds to the violation code.",
+                "The violation code that this Food Establishment was cited for in this inspection. If no violation code is present, there were no violations for this inspection. There may be numerous violations that a Food Establishment is cited for in a single visit.  If this is the case, there will be multiple rows for this Food Establishment with the same inspection date.",
+                "Food Establishment Zip Code",
+                "Food Establishment name",
+                "Inspection visit type:  routine, follow-up, or complaint.",
+                "Street address, city, state and zip code for geolocation purposes",
+                "Food Establishment street address"
+              ],
+            "columns_format" :
+              [
+                { "view" : "date", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                { "displayStyle" : "plain", "align" : "left" }
+              ],
+            "download_count" : 835,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2024-04-30T16:46:44.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/hze2-h54j",
+        "link" : "https://data.delaware.gov/Health/Complaint-Inspection-Violations/hze2-h54j",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Delaware Coastal Cleanup Results",
+            "id" : "jumg-zbb3",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Data about the participants in Delaware's annual coastal cleanup and what they found and removed from Delaware beaches and shorelines.",
+            "attribution" : "Department of Natural Resources and Environmental Control",
+            "attribution_link" : "https://dnrec.alpha.delaware.gov/coastal-cleanup/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2022-10-06T19:23:40.000Z",
+            "createdAt" : "2019-01-23T20:15:17.000Z",
+            "metadata_updated_at" : "2022-10-06T19:23:40.000Z",
+            "data_updated_at" : "2021-02-12T17:59:33.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 29,
+                "page_views_last_month" : 62,
+                "page_views_total" : 3559,
+                "page_views_last_week_log" : 4.906890595608519,
+                "page_views_last_month_log" : 5.977279923499917,
+                "page_views_total_log" : 11.79766152585376
+              },
+            "columns_name" :
+              [
+                "Cleanup Type",
+                "County",
+                "Cars/Car Parts",
+                "Light Bulbs/Tubes",
+                "Shotgun Shells/Wadding",
+                "Clothing, Shoes",
+                "Glass Pieces",
+                "Foam Pieces",
+                "Tampons/Tampon Applicators",
+                "Syringes",
+                "Diapers",
+                "Construction Materials",
+                "Cigarette Lighters",
+                "Strapping Bands",
+                "Fishing Net & Pieces",
+                "Beverage Bottles (Glass)",
+                "Take Out/Away Containers (Plastic)",
+                "People",
+                "Children",
+                "Cleanup Site",
+                "Plastic Pieces",
+                "Appliances",
+                "Location Lat-Long (zip)",
+                "Cleanup Date",
+                "Adults",
+                "Pounds",
+                "Miles",
+                "Bags",
+                "Cigarette Butts",
+                "Food Wrappers",
+                "Take Out/Away Containers (Foam)",
+                "Bottle Caps (Plastic)",
+                "Bottle Caps (Metal)",
+                "Lids (Plastic)",
+                "Straws, Stirrers",
+                "Forks, Knives, Spoons",
+                "Beverage Bottles (Plastic)",
+                "Beverage Cans",
+                "Grocery Bags (Plastic)",
+                "Other Plastic Bags",
+                "Paper Bags",
+                "Cups, Plates (Paper)",
+                "Cups, Plates (Plastic)",
+                "Cups, Plates (Foam)",
+                "Fishing Buoys, Pots & Traps",
+                "Fishing Line",
+                "Rope",
+                "6-Pack Holders",
+                "Other Plastic/Foam Packaging",
+                "Other Plastic Bottles",
+                "Tobacco Packaging/Wrap",
+                "Balloons",
+                "Cigar Tips",
+                "Fireworks",
+                "Tires",
+                "Toys",
+                "Condoms",
+                "Batteries",
+                "55-Gallon Drums",
+                "Location Lat-Long",
+                "Location Lat-Long (state)",
+                "Location Lat-Long (address)",
+                "Location Lat-Long (city)"
+              ],
+            "columns_field_name" :
+              [
+                "cleanup_type",
+                "county",
+                "cars_car_parts",
+                "light_bulbs_tubes",
+                "shotgun_shells_wadding",
+                "clothing_shoes",
+                "glass_pieces",
+                "foam_pieces",
+                "tampons_tampon_applicators",
+                "syringes",
+                "diapers",
+                "construction_materials",
+                "cigarette_lighters",
+                "strapping_bands",
+                "fishing_net_pieces",
+                "beverage_bottles_glass",
+                "take_out_away_containers",
+                "people",
+                "children",
+                "cleanup_site",
+                "plastic_pieces",
+                "appliances",
+                "location_lat_long_zip",
+                "cleanup_date",
+                "adults",
+                "pounds",
+                "miles",
+                "bags",
+                "cigarette_butts",
+                "food_wrappers",
+                "take_out_away_containers_1",
+                "bottle_caps_plastic",
+                "bottle_caps_metal",
+                "lids_plastic",
+                "straws_stirrers",
+                "forks_knives_spoons",
+                "beverage_bottles_plastic",
+                "beverage_cans",
+                "grocery_bags_plastic",
+                "other_plastic_bags",
+                "paper_bags",
+                "cups_plates_paper",
+                "cups_plates_plastic",
+                "cups_plates_foam",
+                "fishing_buoys_pots_traps",
+                "fishing_line",
+                "rope",
+                "_6_pack_holders",
+                "other_plastic_foam_packaging",
+                "other_plastic_bottles",
+                "tobacco_packaging_wrap",
+                "balloons",
+                "cigar_tips",
+                "fireworks",
+                "tires",
+                "toys",
+                "condoms",
+                "batteries",
+                "_55_gallon_drums",
+                "location_lat_long",
+                "location_lat_long_state",
+                "location_lat_long_address",
+                "location_lat_long_city"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Calendar date",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Point",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Type of cleanup (whether land-based or water-based)",
+                "County in which cleanup location is found",
+                "Number of Cars/Car Parts found (category removed after 2012)",
+                "Number of Light Bulbs/Tubes found (category removed after 2012)",
+                "Number of Shotgun Shells/Wadding found (category removed after 2012)",
+                "Number of Clothing, Shoes found (category removed after 2012)",
+                "Number of Glass Pieces found (category created in 2013)",
+                "Number of Foam Pieces found (category created in 2013)",
+                "Number of Tampons/Tampon Applicators found",
+                "Number of Syringes found",
+                "Number of Diapers found",
+                "Number of Construction Materials found",
+                "Number of Cigarette Lighters found",
+                "Number of Strapping Bands found",
+                "Number of Fishing Net & Pieces found",
+                "Number of Beverage Bottles (Glass) found",
+                "Number of Take Out/Away Containers (Plastic) found (category combined with Food Wrappers 2008-2012)",
+                "Number of people involved in cleanup",
+                "Number of children involved in cleanup (category created in 2013)",
+                "Name for the location of the cleanup site",
+                "Number of Plastic Pieces found (category created in 2013)",
+                "Number of Appliances (refrigerators, washers, etc.) found",
+                "",
+                "Date of cleanup",
+                "Number of adults involved in cleanup (category created in 2013)",
+                "Pounds of trash collected",
+                "Miles of beach cleaned ",
+                "Number of bags of trash collected",
+                "Number of Cigarette Butts found",
+                "Number of Food Wrappers (candy, chips, etc.) found (category combined with Take Out/Away Containers 2008-2012)",
+                "Number of Take Out/Away Containers (Foam) found (category combined with Food Wrappers 2008-2012)",
+                "Number of Bottle Caps (Plastic) found (category combined with Lids (Plastic) 2008-2012)",
+                "Number of Bottle Caps (Metal) found",
+                "Number of Lids (Plastic) found (category combined with Bottle Caps (Plastic) 2008-2012)",
+                "Number of Straws, Stirrers found",
+                "Number of Forks, Knives, Spoons found (combined with Cups, Plates 2008-2012)",
+                "Number of Beverage Bottles (Plastic) found",
+                "Number of Beverage Cans found",
+                "Number of Grocery Bags (Plastic) found",
+                "Number of Other Plastic Bags found (category created in 2013)",
+                "Number of Paper Bags found",
+                "Number of Cups, Plates (Paper) found (combined with Forks, Knives, Spoons 2008-2012)",
+                "Number of Cups, Plates (Plastic) found (combined with Forks, Knives, Spoons 2008-2012)",
+                "Number of Cups, Plates (Foam) found (combined with Forks, Knives, Spoons 2008-2012)",
+                "Number of Fishing Buoys, Pots & Traps found",
+                "Number of Fishing Line (1 yard/meter = 1 piece) found",
+                "Number of pieces of Rope (1 yard/meter = 1 piece) found",
+                "Number of 6-Pack Holders found",
+                "Number of Other Plastic/Foam Packaging found",
+                "Number of Other Plastic Bottles (oil, bleach, etc.) found",
+                "Number of Tobacco Packaging/Wrap found",
+                "Number of Balloons found",
+                "Number of Cigar Tips found",
+                "Number of Fireworks found (category created in 2013)",
+                "Number of Tires found",
+                "Number of Toys found (no \"toys\" category 2013-2015)",
+                "Number of Condoms found",
+                "Number of Batteries found (category removed after 2012)",
+                "Number of 55-Gallon Drums found (category removed after 2012)",
+                "Latitude and longitude of cleanup location",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                { "view" : "date" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 3952,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2019-02-13T20:59:05.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Energy and Environment",
+            "domain_tags" :
+              [
+                "environment",
+                "litter",
+                "marine debris",
+                "trash",
+                "volunteers",
+                "outdoors and recreation",
+                "solid waste",
+                "dnrec",
+                "energy"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Latitude/Longitude"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "2008 to present"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Yearly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/jumg-zbb3",
+        "link" : "https://data.delaware.gov/Energy-and-Environment/Delaware-Coastal-Cleanup-Results/jumg-zbb3",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Lead in Drinking Water Sampling Results",
+            "id" : "r3rf-e7mm",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Lead levels in public school water samples collected from consumption and non-consumption points",
+            "attribution" : "Department of Education",
+            "attribution_link" : "https://www.dhss.delaware.gov/dhss/dph/hsp/dwsampling.html",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2023-01-13T18:00:07.000Z",
+            "createdAt" : "2022-11-21T16:57:37.000Z",
+            "metadata_updated_at" : "2023-01-13T18:00:07.000Z",
+            "data_updated_at" : "2022-11-22T18:28:41.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 39,
+                "page_views_last_month" : 107,
+                "page_views_total" : 3895,
+                "page_views_last_week_log" : 5.321928094887363,
+                "page_views_last_month_log" : 6.754887502163469,
+                "page_views_total_log" : 11.927777962082343
+              },
+            "columns_name" :
+              [
+                "Received Date",
+                "Sample Number",
+                "Sample Date",
+                "District",
+                "School",
+                "Result",
+                "MCL",
+                "Additional Sampling Completed",
+                "Consumption Point",
+                "Label D",
+                "Sample Point"
+              ],
+            "columns_field_name" :
+              [
+                "received_date",
+                "sample_number",
+                "sample_date",
+                "district",
+                "school",
+                "result",
+                "mcl",
+                "additional_sampling_completed",
+                "consumption_point",
+                "label_d",
+                "sample_point"
+              ],
+            "columns_datatype" :
+              [
+                "Calendar date",
+                "Number",
+                "Calendar date",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Checkbox",
+                "Checkbox",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "date the sample and COC was dropped off and signed over to the lab ",
+                "ID number given by LIMS, Laboratory Information Management System. Unique identifier for the sample in the labs database ",
+                "date the sample was physically taken ",
+                "School District or LEA the sample was collected from ",
+                "Individual School building sample was collected from ",
+                "amount of lead found in the sample from analysis reported in mg/L ",
+                "Maximum Contaminant Level that is being used for the work plan, i.e. 15 ppb (parts per billion) ",
+                "yes or no answer – was this fixture sampled more than once and at a different time frame?",
+                "yes or no answer – is this fixture intended to be used for drinking water or food prep? ",
+                "Barcode used on sample container and associated sample collection sheets in the field, recorded on COC and utilized by the lab until the sample is entered into the system ",
+                "fixture location description of where the sample was pulled from "
+              ],
+            "columns_format" :
+              [
+                {},
+                {
+                  "decimalSeparator" : ".",
+                  "noCommas" : "true",
+                  "groupSeparator" : ","
+                },
+                {},
+                {},
+                {},
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 274,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2022-11-21T21:03:12.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [
+                "school",
+                "additional sampling completed",
+                "consumption point",
+                "district",
+                "education",
+                "label id",
+                "mcl",
+                "received date",
+                "results",
+                "sample date",
+                "sample number",
+                "sample point"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "2020 to 2022"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Not updated / historical"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/r3rf-e7mm",
+        "link" : "https://data.delaware.gov/Health/Lead-in-Drinking-Water-Sampling-Results/r3rf-e7mm",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Licensed Child Care Providers and Facilities",
+            "id" : "iuzd-3dbt",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "This dataset contains family child care providers, large family child care providers and child care centers that are licensed by the State of Delaware. Concerns regarding a child care provider should be made at the following link: http://kids.delaware.gov/occl/complaint.shtml.",
+            "attribution" : "Department of Services for Children, Youth and Their Families, Division of Family Services, Office of Child Care Licensing",
+            "attribution_link" : "https://education.delaware.gov/families/occl/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-11-09T14:30:43.000Z",
+            "createdAt" : "2016-06-15T18:56:38.000Z",
+            "metadata_updated_at" : "2026-11-09T14:30:41.000Z",
+            "data_updated_at" : "2026-11-09T14:30:43.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 122,
+                "page_views_last_month" : 450,
+                "page_views_total" : 10509,
+                "page_views_last_week_log" : 6.94251450533924,
+                "page_views_last_month_log" : 8.816983623255382,
+                "page_views_total_log" : 13.359475048849541
+              },
+            "columns_name" :
+              [
+                "Geocoded Location",
+                "Injuries",
+                "Count",
+                "Enforcement Action",
+                "Type of Child Care",
+                "License Number",
+                "Zip Code",
+                "Special Conditions",
+                "Closing Time",
+                "Opening Time",
+                "Capacity",
+                "Name Reversed",
+                "Age Group",
+                "Age Range",
+                "State",
+                "Name",
+                "Government Programs",
+                "Phone Number",
+                "Intent to Revoke",
+                "Street Address",
+                "City",
+                "County"
+              ],
+            "columns_field_name" :
+              [
+                "geocoded_location",
+                "injuries_report",
+                "count",
+                "enforcement_action",
+                "resource_type",
+                "resource_id",
+                "site_zip_code",
+                "special_conditions",
+                "site_closes_at",
+                "site_opens_at",
+                "capacity",
+                "resource_name_reversed",
+                "age_group",
+                "age_range",
+                "site_state",
+                "resource_name",
+                "financial_arrangements",
+                "phone_number",
+                "intent_to_revoke",
+                "site_street_address",
+                "site_city",
+                "site_county"
+              ],
+            "columns_datatype" :
+              [
+                "Point",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "",
+                "Reported injuries over the last 5 years that involved medical or dental treatment",
+                "This is used strictly for providing counts and summaries of the data and is otherwise not relevant to this specific row in this dataset. The value will always be \"1\".",
+                "Current enforcement status.  If blank, there is no current enforcement action.",
+                "Type of child care:  Family Child Care, Large Family Child Care, and Child Care Center.",
+                "The license number issued by the State of Delaware.",
+                "The zip code of the child care.",
+                "Special Conditions for this child care, such as:  High Nitrate Water, Foster Care.",
+                "The closing time of the child care.  This is presented as a 24 hour clock (for example, 17:00 = 5:00PM).",
+                "The opening time of the child care.",
+                "The maximum number of children that can be served by this child care at one time.",
+                "Last name, first name when it is an individual provider.",
+                "Age group of children served by this child care facility. Examples are \"Infant through Pre-School\" and \"School-Age\" .",
+                "Ages of children served by this child care.",
+                "The state of the child care. ",
+                "The name of the child care provider or facility.",
+                "Government programs that the child care provider participates in. \nChild Care Food Program = the child care provider is reimbursed a certain amount for each meal provided.\nPurchase of Care = State subsidized child care.",
+                "The phone number of the child care.",
+                "The Office of Child Care Licensing has begun the process to revoke the license of the child care provider.",
+                "Street address of the child care.",
+                "The city of the child care.",
+                "The county where the child care is located."
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" }
+              ],
+            "download_count" : 4681,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-12-06T14:28:24.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Human Services",
+            "domain_tags" :
+              [
+                "child care",
+                "stars. daycare",
+                "occl",
+                "day care",
+                "childcare",
+                "child"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "current information"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Daily"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/iuzd-3dbt",
+        "link" : "https://data.delaware.gov/Human-Services/Licensed-Child-Care-Providers-and-Facilities/iuzd-3dbt",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Licensed Child Care Providers and Facilities sorted by County and Capacity",
+            "id" : "jxu7-wnw2",
+            "resource_name" : null,
+            "parent_fxf" : [ "iuzd-3dbt" ],
+            "description" : "This dataset contains family child care providers, large family child care providers and child care centers that are licensed by the State of Delaware. Concerns regarding a child care provider should be made at the following link: http://kids.delaware.gov/occl/complaint.shtml.",
+            "attribution" : "Department of Services for Children, Youth and Their Families, Division of Family Services, Office of Child Care Licensing",
+            "attribution_link" : "https://education.delaware.gov/families/occl/",
+            "contact_email" : null,
+            "type" : "filter",
+            "updatedAt" : "2026-11-09T14:30:43.000Z",
+            "createdAt" : "2016-08-17T19:23:35.000Z",
+            "metadata_updated_at" : "2025-01-14T17:01:37.000Z",
+            "data_updated_at" : "2026-11-09T14:30:43.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 56,
+                "page_views_last_month" : 200,
+                "page_views_total" : 3981,
+                "page_views_last_week_log" : 5.832890014164742,
+                "page_views_last_month_log" : 7.651051691178929,
+                "page_views_total_log" : 11.959277505720502
+              },
+            "columns_name" :
+              [
+                "County",
+                "Name Reversed",
+                "Type of Child Care",
+                "Enforcement Action",
+                "Intent to Revoke",
+                "Street Address",
+                "City",
+                "State",
+                "Count",
+                "Name",
+                "Phone Number",
+                "Age Range",
+                "Capacity",
+                "Opening Time",
+                "Closing Time",
+                "Government Programs",
+                "Zip Code",
+                "License Number",
+                "Special Conditions"
+              ],
+            "columns_field_name" :
+              [
+                "site_county",
+                "resource_name_reversed",
+                "resource_type",
+                "enforcement_action",
+                "intent_to_revoke",
+                "site_street_address",
+                "site_city",
+                "site_state",
+                "count",
+                "resource_name",
+                "phone_number",
+                "age_range",
+                "capacity",
+                "site_opens_at",
+                "site_closes_at",
+                "financial_arrangements",
+                "site_zip_code",
+                "resource_id",
+                "special_conditions"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "The county where the child care is located.",
+                "Last name, first name when it is an individual provider.",
+                "Type of child care:  Family Child Care, Large Family Child Care, and Child Care Center.",
+                "Current enforcement status.  If blank, there is no current enforcement action.",
+                "The Office of Child Care Licensing has begun the process to revoke the license of the child care provider.",
+                "Street address of the child care.",
+                "The city of the child care.",
+                "The state of the child care. ",
+                "This is used strictly for providing counts and summaries of the data and is otherwise not relevant to this specific row in this dataset. The value will always be \"1\".",
+                "The name of the child care provider or facility.",
+                "The phone number of the child care.",
+                "Ages of children served by this child care.",
+                "The maximum number of children that can be served by this child care at one time.",
+                "The opening time of the child care.",
+                "The closing time of the child care.  This is presented as a 24 hour clock (for example, 17:00 = 5:00PM).",
+                "Government programs that the child care provider participates in. \nChild Care Food Program = the child care provider is reimbursed a certain amount for each meal provided.\nPurchase of Care = State subsidized child care.",
+                "The zip code of the child care.",
+                "The license number issued by the State of Delaware.",
+                "Special Conditions for this child care, such as:  High Nitrate Water, Foster Care."
+              ],
+            "columns_format" :
+              [
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "displayStyle" : "plain", "align" : "left" }
+              ],
+            "download_count" : 4059,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2016-12-20T20:35:37.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [ "health", "infrastructure" ],
+            "tags" : [],
+            "domain_category" : "Human Services",
+            "domain_tags" :
+              [
+                "child care",
+                "stars. daycare",
+                "occl",
+                "childcare",
+                "day care",
+                "child"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Street Address"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "current information"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Daily"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/jxu7-wnw2",
+        "link" : "https://data.delaware.gov/Human-Services/Licensed-Child-Care-Providers-and-Facilities-sorte/jxu7-wnw2",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Division of Family Services Intake and Investigations",
+            "id" : "bsk5-8s98",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The number of Division of Family Services reports called into the Child Abuse and Neglect Hotline. The number of reports screened in to initiate a DFS investigation. The number of investigations founded for child abuse and neglect. Note: Numbers are duplicative - a family may have had more than one report that was investigated. The Division conducts Civil investigations. The standard of proof is a preponderance of evidence.\r\nMore information can be obtained in the DSCYF Parent Handbook: http://kids.delaware.gov/pdfs/fs-ParentHandbook-English-2015.pdf",
+            "attribution" : "Department of Services for Children, Youth, and their Families, Division of Family Services",
+            "attribution_link" : "http://kids.delaware.gov/pdfs/fs-ParentHandbook-English-2015.pdf",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2022-10-06T20:21:22.000Z",
+            "createdAt" : "2016-06-20T17:13:22.000Z",
+            "metadata_updated_at" : "2022-10-06T20:21:22.000Z",
+            "data_updated_at" : "2016-08-24T15:03:41.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 19,
+                "page_views_last_month" : 51,
+                "page_views_total" : 2026,
+                "page_views_last_week_log" : 4.321928094887363,
+                "page_views_last_month_log" : 5.700439718141093,
+                "page_views_total_log" : 10.985130373466898
+              },
+            "columns_name" :
+              [
+                "Sex Abuse",
+                "Fiscal Year",
+                "# of Reports Substantiated",
+                "Abuse (Non Sexual) ",
+                "Dependency",
+                "# of Reports Received ",
+                "# of Reports Investigated",
+                "Neglect"
+              ],
+            "columns_field_name" :
+              [
+                "sex_abuse",
+                "fiscal_year",
+                "of_reports_substantiated",
+                "abuse_non_sexual",
+                "dependency",
+                "of_reports_received",
+                "of_reports_investigated",
+                "neglect"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "# of substantiated investigations with a finding of Sexual Abuse.",
+                "The fiscal year for this data.  The state fiscal year runs from July 1 – June 30.  For example, fiscal year 2015 = 7/1/14 – 6/30/15, fiscal year 2014 = 7/1/13 – 6/30/14.",
+                "# of investigations that were substantiated for child abuse and neglect.  Substantiated investigations have 4 types of finding:  Abuse, Neglect, Sexual Abuse, and Dependency. More information can be found in the following DSCYF Parent Handbook: http://kids.delaware.gov/pdfs/fs-ParentHandbook-English-2015.pdf",
+                "# of substantiated investigations with a finding of Abuse (non-sexual).",
+                "# of substantiated investigations with a finding of Dependency.\n\"Dependency\" or \"dependent child\" means that a person:\na. Is responsible for the care, custody, and/or control of the child; and\nb. Does not have the ability and/or financial means to provide for the care of the child; and\nb1. Fails to provide necessary care with regard to: food, clothing, shelter, education, health care, medical care or other care necessary for the child's emotional, physical or mental health, or safety and general well-being; or\nb2. The child is living in the home of an \"adult\nindividual\" who fails to meet the definition of\n\"relative\" in this section on an extended basis without an assessment by DSCYF, or its licensed\nagency; or\nb3. The child has been placed with a licensed agency which certifies it cannot complete a suitable adoption plan.",
+                "Number of hotline reports made to Division of Family Services with allegations of child abuse and neglect.",
+                "# of hotline reports received that were screened in to investigation.",
+                "# of substantiated investigations with a finding of Neglect."
+              ],
+            "columns_format" :
+              [
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                }
+              ],
+            "download_count" : 368,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2016-08-24T15:05:04.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Human Services",
+            "domain_tags" :
+              [
+                "child welfare",
+                "reporting child abuse",
+                "child",
+                "investigation",
+                "child abuse",
+                "child abuse intake"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Information_Geographic-Unit",
+                  "value" : "Not applicable"
+                },
+                {
+                  "key" : "Additional-Information_Temporal-Coverage",
+                  "value" : "Fiscal years 2011 - 2015"
+                },
+                {
+                  "key" : "Additional-Information_Frequency-of-publishing",
+                  "value" : "Yearly"
+                },
+                {
+                  "key" : "Frequency-of-updating-dataset_data-change-cadence",
+                  "value" : "Yearly"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "data.delaware.gov", "license" : "Public Domain" },
+        "permalink" : "https://data.delaware.gov/d/bsk5-8s98",
+        "link" : "https://data.delaware.gov/Human-Services/Division-of-Family-Services-Intake-and-Investigati/bsk5-8s98",
+        "owner" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          },
+        "creator" :
+          {
+            "id" : "hcy5-vbv6",
+            "user_type" : "interactive",
+            "display_name" : "Delaware Open Data"
+          }
+      }
+    ],
+  "resultSetSize" : 23,
+  "timings" : { "serviceMillis" : 23, "searchMillis" : [ 3, 5 ] },
+  "warnings" : []
+}

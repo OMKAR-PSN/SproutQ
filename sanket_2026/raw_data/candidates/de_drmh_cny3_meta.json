@@ -1,0 +1,866 @@
+{
+  "id" : "drmh-cny3",
+  "name" : "Food Bank of Delaware Agency Partners",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1629378704,
+  "description" : "The data was collected and shows which pantries work with the Food Bank of Delaware.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 131,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41489713,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1753580723,
+  "publicationGroup" : 18417706,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1753580728,
+  "rowsUpdatedBy" : "ft46-kupe",
+  "tableId" : 19991601,
+  "totalTimesRated" : 0,
+  "viewCount" : 1040,
+  "viewLastModified" : 1753580726,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1629378706,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7008107,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1629378706,
+    "targetAudience" : "public",
+    "workflowId" : 627,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1629378706,
+      "failureCount" : 0,
+      "startedAt" : 1629378706,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "cjew-uhbe",
+      "displayName" : "Aaron.Zamojski"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 614854088,
+    "name" : "the_geom",
+    "dataTypeName" : "point",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "point",
+    "tableColumnId" : 139100250,
+    "cachedContents" : {
+      "non_null" : "172",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -75.45119850034, 39.80906999994 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.548623500425, 39.745656000258 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.094532999832, 38.71016999987 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.622621499708, 39.72214799995 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.555009000349, 39.750020999746 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.558023999767, 39.690026999813 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.60992249983, 38.65429799976 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.534187500147, 39.753926999981 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.197061000263, 38.618406000342 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.478841999947, 39.074274000347 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.585213000349, 38.801565000329 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.539912639522, 39.731811197736 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.687970499674, 39.741686999957 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.697384499797, 39.743919000102 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.228016500288, 38.613392999868 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.367926000313, 38.69709300015 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.584812499955, 39.69532800012 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.575506499787, 39.732452999823 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.727849499913, 39.603464999687 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.541389075489, 39.755841635849 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "172",
+      "cardinality" : "169"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854089,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139100251,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "172",
+      "null" : "0",
+      "top" : [ {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "117",
+        "count" : "1"
+      }, {
+        "item" : "124",
+        "count" : "1"
+      }, {
+        "item" : "172",
+        "count" : "1"
+      }, {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "91",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "169",
+        "count" : "1"
+      }, {
+        "item" : "82",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "166",
+        "count" : "1"
+      }, {
+        "item" : "112",
+        "count" : "1"
+      }, {
+        "item" : "142",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "172",
+      "cardinality" : "172"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854091,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "fieldName" : "address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139100253,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "903 Delaware Street",
+      "null" : "0",
+      "top" : [ {
+        "item" : "100 West 10th Street",
+        "count" : "2"
+      }, {
+        "item" : "4 Colby Avenue",
+        "count" : "2"
+      }, {
+        "item" : "903 Delaware Street",
+        "count" : "1"
+      }, {
+        "item" : "109 North West Street",
+        "count" : "1"
+      }, {
+        "item" : "509 West 8th Street",
+        "count" : "1"
+      }, {
+        "item" : "6632 Sharps Rd",
+        "count" : "1"
+      }, {
+        "item" : "2616 Carter St",
+        "count" : "1"
+      }, {
+        "item" : "6 North Clifton Street",
+        "count" : "1"
+      }, {
+        "item" : "2809 Baynard Boulevard",
+        "count" : "1"
+      }, {
+        "item" : "100 Campus Drive",
+        "count" : "1"
+      }, {
+        "item" : "200 South DuPont Boulevard",
+        "count" : "1"
+      }, {
+        "item" : "36926 Hideaway Lane",
+        "count" : "1"
+      }, {
+        "item" : "1104 N Adams St",
+        "count" : "1"
+      }, {
+        "item" : "24 Blevins Drive",
+        "count" : "1"
+      }, {
+        "item" : "3072 Savannah East Drive",
+        "count" : "1"
+      }, {
+        "item" : "28334 Dupont Blvd",
+        "count" : "1"
+      }, {
+        "item" : "31507 Oak Orchard Rd",
+        "count" : "1"
+      }, {
+        "item" : "400 Stanton Christiana Road",
+        "count" : "1"
+      }, {
+        "item" : "206 Sykes Road",
+        "count" : "1"
+      }, {
+        "item" : "1019 N. Walnut Street",
+        "count" : "1"
+      } ],
+      "smallest" : "1000 N Walnut St.",
+      "count" : "172",
+      "cardinality" : "170"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854092,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139100254,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "Wilmington",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Wilmington",
+        "count" : "53"
+      }, {
+        "item" : "Dover",
+        "count" : "17"
+      }, {
+        "item" : "New Castle",
+        "count" : "17"
+      }, {
+        "item" : "Newark",
+        "count" : "15"
+      }, {
+        "item" : "Seaford",
+        "count" : "11"
+      }, {
+        "item" : "Milford",
+        "count" : "9"
+      }, {
+        "item" : "Georgetown",
+        "count" : "7"
+      }, {
+        "item" : "Millsboro",
+        "count" : "6"
+      }, {
+        "item" : "Laurel",
+        "count" : "5"
+      }, {
+        "item" : "Claymont",
+        "count" : "5"
+      }, {
+        "item" : "Lewes",
+        "count" : "3"
+      }, {
+        "item" : "Rehoboth",
+        "count" : "3"
+      }, {
+        "item" : "Smyrna",
+        "count" : "2"
+      }, {
+        "item" : "Milton",
+        "count" : "2"
+      }, {
+        "item" : "Dagsboro",
+        "count" : "2"
+      }, {
+        "item" : "Frankford",
+        "count" : "2"
+      }, {
+        "item" : "Delmar",
+        "count" : "2"
+      }, {
+        "item" : "Bear",
+        "count" : "1"
+      }, {
+        "item" : "Harrington",
+        "count" : "1"
+      }, {
+        "item" : "Camden",
+        "count" : "1"
+      } ],
+      "smallest" : "Bear",
+      "count" : "172",
+      "cardinality" : "28"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854093,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139100255,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "Delaware",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Delaware",
+        "count" : "172"
+      } ],
+      "smallest" : "Delaware",
+      "count" : "172",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854100,
+    "name" : "Partner Name",
+    "dataTypeName" : "text",
+    "fieldName" : "partner_name",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406715,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "YWCA Home Life Management Center",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Plenty Food Pantry (Warehouse)",
+        "count" : "1"
+      }, {
+        "item" : "Kingswood United Methodist FC",
+        "count" : "1"
+      }, {
+        "item" : "Emergency Food Pantry",
+        "count" : "1"
+      }, {
+        "item" : "Salvation Army Seaford",
+        "count" : "1"
+      }, {
+        "item" : "Ezion Mount Carmel UMC FC",
+        "count" : "1"
+      }, {
+        "item" : "HK-Carrcroft Elementary School",
+        "count" : "1"
+      }, {
+        "item" : "First Presbyterian Church",
+        "count" : "1"
+      }, {
+        "item" : "Delaware Adolescent Program Inc",
+        "count" : "1"
+      }, {
+        "item" : "HK-Seaford Middle School-SCP",
+        "count" : "1"
+      }, {
+        "item" : "HK-Howard T Ennis",
+        "count" : "1"
+      }, {
+        "item" : "Love-In-Deed FC (Perfecting Holiness)",
+        "count" : "1"
+      }, {
+        "item" : "Christian Growth Ministries",
+        "count" : "1"
+      }, {
+        "item" : "LACC FC (Family Services)",
+        "count" : "1"
+      }, {
+        "item" : "Delmarva Teen Challenge",
+        "count" : "1"
+      }, {
+        "item" : "Black Mothers In Power",
+        "count" : "1"
+      }, {
+        "item" : "Love INC of Mid-Delmarva",
+        "count" : "1"
+      }, {
+        "item" : "The Journey, LLC.",
+        "count" : "1"
+      }, {
+        "item" : "HK-Sussex Academy-SCP",
+        "count" : "1"
+      }, {
+        "item" : "Salvation Army FC",
+        "count" : "1"
+      }, {
+        "item" : "HK-May B. Leasure Elementary-SCP",
+        "count" : "1"
+      } ],
+      "smallest" : "Agape Temple International Ministrires, Inc.",
+      "count" : "172",
+      "cardinality" : "172"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854101,
+    "name" : "Zip Code",
+    "dataTypeName" : "text",
+    "fieldName" : "zip",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406716,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "19977",
+      "null" : "0",
+      "top" : [ {
+        "item" : "19801",
+        "count" : "20"
+      }, {
+        "item" : "19720",
+        "count" : "17"
+      }, {
+        "item" : "19802",
+        "count" : "11"
+      }, {
+        "item" : "19973",
+        "count" : "11"
+      }, {
+        "item" : "19901",
+        "count" : "9"
+      }, {
+        "item" : "19963",
+        "count" : "9"
+      }, {
+        "item" : "19805",
+        "count" : "8"
+      }, {
+        "item" : "19904",
+        "count" : "8"
+      }, {
+        "item" : "19947",
+        "count" : "7"
+      }, {
+        "item" : "19966",
+        "count" : "7"
+      }, {
+        "item" : "19711",
+        "count" : "6"
+      }, {
+        "item" : "19713",
+        "count" : "6"
+      }, {
+        "item" : "19956",
+        "count" : "5"
+      }, {
+        "item" : "19703",
+        "count" : "5"
+      }, {
+        "item" : "19806",
+        "count" : "4"
+      }, {
+        "item" : "19804",
+        "count" : "4"
+      }, {
+        "item" : "19809",
+        "count" : "3"
+      }, {
+        "item" : "19971",
+        "count" : "3"
+      }, {
+        "item" : "19702",
+        "count" : "3"
+      }, {
+        "item" : "19958",
+        "count" : "3"
+      } ],
+      "smallest" : "19701",
+      "count" : "172",
+      "cardinality" : "38"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854102,
+    "name" : "School Pantry",
+    "dataTypeName" : "text",
+    "fieldName" : "school_pantry",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406717,
+    "cachedContents" : {
+      "non_null" : "172",
+      "largest" : "YES",
+      "null" : "0",
+      "top" : [ {
+        "item" : "NO",
+        "count" : "143"
+      }, {
+        "item" : "YES",
+        "count" : "29"
+      } ],
+      "smallest" : "NO",
+      "count" : "172",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854103,
+    "name" : "Quarter 1 Distribution Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q1_dist_wt",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406718,
+    "cachedContents" : {
+      "non_null" : "147",
+      "largest" : "151004.68",
+      "null" : "25",
+      "top" : [ {
+        "item" : "5900.93",
+        "count" : "1"
+      }, {
+        "item" : "5904.8",
+        "count" : "1"
+      }, {
+        "item" : "9573",
+        "count" : "1"
+      }, {
+        "item" : "16971",
+        "count" : "1"
+      }, {
+        "item" : "7445.41",
+        "count" : "1"
+      }, {
+        "item" : "474",
+        "count" : "1"
+      }, {
+        "item" : "17794",
+        "count" : "1"
+      }, {
+        "item" : "218",
+        "count" : "1"
+      }, {
+        "item" : "6592.62",
+        "count" : "1"
+      }, {
+        "item" : "691.75",
+        "count" : "1"
+      }, {
+        "item" : "1240.5",
+        "count" : "1"
+      }, {
+        "item" : "43006.68",
+        "count" : "1"
+      }, {
+        "item" : "632.1",
+        "count" : "1"
+      }, {
+        "item" : "1515",
+        "count" : "1"
+      }, {
+        "item" : "6655.74",
+        "count" : "1"
+      }, {
+        "item" : "9628.13",
+        "count" : "1"
+      }, {
+        "item" : "3747.45",
+        "count" : "1"
+      }, {
+        "item" : "814.12",
+        "count" : "1"
+      }, {
+        "item" : "89242.65",
+        "count" : "1"
+      }, {
+        "item" : "728.4",
+        "count" : "1"
+      } ],
+      "smallest" : "190.5",
+      "count" : "172",
+      "cardinality" : "147"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854104,
+    "name" : "Quarter 2 Distribution Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q2_dist_wt",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406719,
+    "cachedContents" : {
+      "non_null" : "161",
+      "largest" : "105949.2",
+      "null" : "11",
+      "top" : [ {
+        "item" : "10497.22",
+        "count" : "1"
+      }, {
+        "item" : "3952.02",
+        "count" : "1"
+      }, {
+        "item" : "5476.65",
+        "count" : "1"
+      }, {
+        "item" : "18251.46",
+        "count" : "1"
+      }, {
+        "item" : "14552.7",
+        "count" : "1"
+      }, {
+        "item" : "2960.13",
+        "count" : "1"
+      }, {
+        "item" : "961",
+        "count" : "1"
+      }, {
+        "item" : "26871.31",
+        "count" : "1"
+      }, {
+        "item" : "174",
+        "count" : "1"
+      }, {
+        "item" : "2887.31",
+        "count" : "1"
+      }, {
+        "item" : "3659.46",
+        "count" : "1"
+      }, {
+        "item" : "1366.31",
+        "count" : "1"
+      }, {
+        "item" : "3906.22",
+        "count" : "1"
+      }, {
+        "item" : "11915.11",
+        "count" : "1"
+      }, {
+        "item" : "1166.21",
+        "count" : "1"
+      }, {
+        "item" : "360",
+        "count" : "1"
+      }, {
+        "item" : "773.26",
+        "count" : "1"
+      }, {
+        "item" : "3199",
+        "count" : "1"
+      }, {
+        "item" : "29369.83",
+        "count" : "1"
+      }, {
+        "item" : "1515",
+        "count" : "1"
+      } ],
+      "smallest" : "174",
+      "count" : "172",
+      "cardinality" : "161"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854105,
+    "name" : "Quarter 3 Distribution Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q3_dist_wt",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406720,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "172",
+      "count" : "172",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854106,
+    "name" : "Quarter 4 Distribution Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q4_dist_wt",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406721,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "172",
+      "count" : "172",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854107,
+    "name" : "Fiscal Year",
+    "dataTypeName" : "number",
+    "fieldName" : "fyear",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406722,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "172",
+      "count" : "172",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Location Intelligence" : {
+        "ESRIAPIEndpoint" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/0"
+      },
+      "Additional Information" : {
+        "IsEsriImport" : "Y"
+      }
+    },
+    "arcgis_connection" : {
+      "url" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/0"
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

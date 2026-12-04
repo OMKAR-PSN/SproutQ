@@ -1,0 +1,305 @@
+file,column,type,nullable,description
+wafb_block_groups.parquet,block_group_geoid,str,no,12-digit BG GEOID (state + county + tract + 1-digit BG). Primary spatial join key across the entire repository.
+wafb_block_groups.parquet,tract_geoid,str,no,"11-digit parent census tract GEOID, denormalized for convenient filtering."
+wafb_block_groups.parquet,county_fips,str,no,"5-digit county FIPS, denormalized. The nine WAFB service counties start with `01` (Alabama); the six MS buffer counties start with `28`."
+wafb_block_groups.parquet,state_code,str,no,"`""AL""` or `""MS""`. Drives the two-tier spatial-sampling logic."
+wafb_block_groups.parquet,aland,int,no,Land area in square meters (from the source cartographic boundary file). Used in population-density derivations.
+wafb_block_groups.parquet,awater,int,no,Water area in square meters. Mostly informational; used by validation reports that compare per-BG counts.
+wafb_block_groups.parquet,geometry_wkb,bytes,no,"Polygon (or MultiPolygon) geometry in Well-Known Binary, WGS 84. Read back via `geopandas.GeoSeries.from_wkb`. Enables point-in-polygon assignment and BG-centroid computation."
+al_tract_grid_counts.parquet,tract_geoid,str,no,11-digit AL census tract GEOID.
+al_tract_grid_counts.parquet,cell_row,int,no,Zero-indexed grid row within the tract. Row axis direction is recorded in the metadata table.
+al_tract_grid_counts.parquet,cell_col,int,no,Zero-indexed grid column (west-to-east).
+al_tract_grid_counts.parquet,count,int,no,Observed CoreLogic residential-property points in this cell. Zero-count cells are omitted from the table for compactness; absent cells are zero by convention.
+al_tract_metadata.parquet,tract_geoid,str,no,11-digit AL census tract GEOID.
+al_tract_metadata.parquet,county_fips,str,no,"5-digit county FIPS, denormalized for filtering."
+al_tract_metadata.parquet,crs_local,str,no,"EPSG identifier of the local projected CRS used for the grid; `""EPSG:32616""` (UTM 16N) for every row in the current run."
+al_tract_metadata.parquet,bbox_x_min,float,no,Tract bounding box in `crs_local` meters; defines the grid's extent.
+al_tract_metadata.parquet,bbox_y_min,float,no,Tract bounding box in `crs_local` meters; defines the grid's extent.
+al_tract_metadata.parquet,bbox_x_max,float,no,Tract bounding box in `crs_local` meters; defines the grid's extent.
+al_tract_metadata.parquet,bbox_y_max,float,no,Tract bounding box in `crs_local` meters; defines the grid's extent.
+al_tract_metadata.parquet,cell_size_m,float,no,"Cell side length in meters (default 250.0). The minimum aggregation unit, and the privacy-relevant choice."
+al_tract_metadata.parquet,n_rows,int,no,Grid dimensions implied by bbox and cell size.
+al_tract_metadata.parquet,n_cols,int,no,Grid dimensions implied by bbox and cell size.
+al_tract_metadata.parquet,row_axis,str,no,"`""south_to_north""` or `""north_to_south""`. The default `""south_to_north""` matches typical UTM convention; stays fixed across runs."
+al_tract_metadata.parquet,total_count,int,no,Sum of CoreLogic counts across the tract. Drives per-tract synthetic-client allocation.
+ms_block_group_weights.parquet,block_group_geoid,str,no,12-digit MS BG GEOID.
+ms_block_group_weights.parquet,tract_geoid,str,no,11-digit parent MS tract GEOID.
+ms_block_group_weights.parquet,county_fips,str,no,"5-digit county FIPS, denormalized."
+ms_block_group_weights.parquet,total_pop,int,no,BG total population from `US_Census_BlkGrp_Charac.txt`. Drives the deprivation-weighted draw.
+ms_block_group_weights.parquet,adi_quintile,int (nullable),yes,"National ADI quintile (1=least deprived, 5=most deprived) parsed from the source `ADI_NATRANK_Quantile`. NULL when the source value is missing or non-numeric; affected BGs receive zero sampling weight."
+ms_block_group_weights.parquet,weight,float,no,Realized sampling weight `total_pop * adi_quintile`. Zero when `total_pop == 0` or `adi_quintile` is NULL.
+ms_block_group_weights.parquet,centroid_lat,float,no,"BG centroid in WGS 84 decimal degrees. Geometric centroid of the cb_2019 polygon, computed once. Stage 3 OD matrices use the BG centroid as the residential demand origin."
+ms_block_group_weights.parquet,centroid_lon,float,no,"BG centroid in WGS 84 decimal degrees. Geometric centroid of the cb_2019 polygon, computed once. Stage 3 OD matrices use the BG centroid as the residential demand origin."
+wafb_bg_demographics.parquet,block_group_geoid,str,no,12-digit block-group GEOID.
+wafb_bg_demographics.parquet,tract_geoid,str,no,11-digit parent tract GEOID.
+wafb_bg_demographics.parquet,county_fips,str,no,5-digit county FIPS.
+wafb_bg_demographics.parquet,total_pop_acs,int,no,Block-group total population from ACS B01003.
+wafb_bg_demographics.parquet,poverty_rate_tract,float,1,"Tract-level poverty rate, carried down to the block group. One block group has no tract estimate."
+wafb_bg_demographics.parquet,no_car_rate_tract,float,1,"Tract-level share of households with no vehicle available, carried down to the block group."
+alabama_counties.parquet,STATEFP,str,no,"2-digit state FIPS, `01` throughout."
+alabama_counties.parquet,COUNTYFP,str,no,3-digit county FIPS.
+alabama_counties.parquet,GEOID,str,no,5-digit state-plus-county FIPS; joins `county_fips` elsewhere.
+alabama_counties.parquet,NAME,str,no,"County name without the ""County"" suffix."
+alabama_counties.parquet,geometry_wkb,bytes,no,"Polygon geometry as well-known binary, WGS 84. Load with `shapely.wkb.loads`, or read the table with GeoPandas."
+pantries.parquet,pantry_id,str,no,`PNT_<NNNN>` (zero-padded sequential). The WAFB distribution center is `PNT_WAFB`.
+pantries.parquet,name,str,no,"Procedurally synthesized pantry name. The WAFB row retains the real `""West Alabama Food Bank""` because WAFB is the funded entity and transparency serves the project's framing. All other names are synthetic."
+pantries.parquet,city,str,no,City of the synthetic location. For AL partner rows this is the source city (the agency directory entry); for MS rows it is the city of the BG centroid.
+pantries.parquet,state,str,no,"`""AL""` or `""MS""`."
+pantries.parquet,county_fips,str,no,"5-digit county FIPS, e.g., `""01125""` for Tuscaloosa."
+pantries.parquet,tract_geoid,str,no,11-digit census tract GEOID.
+pantries.parquet,block_group_geoid,str,no,"12-digit BG GEOID, joined via point-in-polygon against `wafb_block_groups`."
+pantries.parquet,latitude,float,no,WGS 84 decimal degrees. AL rows are jittered ~150 m off the real partner directory; MS rows are sampled uniformly inside the chosen BG polygon; the WAFB row uses the published address with no jitter.
+pantries.parquet,longitude,float,no,WGS 84 decimal degrees. AL rows are jittered ~150 m off the real partner directory; MS rows are sampled uniformly inside the chosen BG polygon; the WAFB row uses the published address with no jitter.
+pantries.parquet,by_appointment,bool,no,True if the pantry has no fixed weekly schedule (resampled from the appointment-only NC template subset). Pantries with `by_appointment = true` carry zero rows in `pantry_hours`.
+pantries.parquet,is_distribution_center,bool,no,True only for the WAFB row. The volunteer generator assigns a much higher volunteer count (75-100 instead of 1-8) when this is true.
+pantries.parquet,source_origin,str,no,"`""real_AL""` if derived from `ALABAMA_PANTRIES_POINT.csv` (or hand-inserted for WAFB); `""synthetic_MS""` if synthesized for an MS buffer county."
+pantry_hours.parquet,pantry_id,str,no,FK to `pantries.pantry_id`.
+pantry_hours.parquet,day_of_week,str,no,"`Mon`, `Tue`, `Wed`, `Thu`, `Fri`, `Sat`, `Sun`. Wildcard `""Any""` in source NC templates is expanded into seven concrete-day rows at resampling time."
+pantry_hours.parquet,shift_index,int,no,1-based ordinal within the day. Single-shift days have `shift_index = 1`; two-shift days have `shift_index = 1` and `shift_index = 2` ordered by `open_time`.
+pantry_hours.parquet,open_time,str,no,"HH:MM 24-hour strings. The E2SFCA accessibility module computes per-pantry weekly hours by summing the difference, weighted by `frequency`."
+pantry_hours.parquet,close_time,str,no,"HH:MM 24-hour strings. The E2SFCA accessibility module computes per-pantry weekly hours by summing the difference, weighted by `frequency`."
+pantry_hours.parquet,frequency,str,no,"One of `weekly`, `first_of_month`, `second_of_month`, `third_of_month`, `fourth_of_month`, `fifth_of_month`, `last_of_month`. About 80% of NC source rows are `weekly`. The accessibility module applies a 0.25 multiplier to monthly frequencies when computing equivalent weekly hours."
+pantry_hours.parquet,source_template_id,str,no,"The NC partner-directory template the row was resampled from (e.g., `""NC_T0042""` or `""WAFB_FIXED""` for the depot). Enables traceability and marginal validation."
+clients.parquet,client_id,str,no,`CLI_<NNNNN>` zero-padded sequential.
+clients.parquet,tract_geoid,str,no,Geographic anchors. Tract is the key for joining tract-level covariates; BG is the demand-side aggregation unit used by the OD matrix and the utilization model.
+clients.parquet,block_group_geoid,str,no,Geographic anchors. Tract is the key for joining tract-level covariates; BG is the demand-side aggregation unit used by the OD matrix and the utilization model.
+clients.parquet,county_fips,str,no,Geographic anchors. Tract is the key for joining tract-level covariates; BG is the demand-side aggregation unit used by the OD matrix and the utilization model.
+clients.parquet,latitude,float,no,"WGS 84 decimal degrees of the synthetic residence. Sampled, not derived from any real residence; does not reverse-map."
+clients.parquet,longitude,float,no,"WGS 84 decimal degrees of the synthetic residence. Sampled, not derived from any real residence; does not reverse-map."
+clients.parquet,sex,str,no,"`""M""` or `""F""`, sampled from the tract's ACS B01001 distribution."
+clients.parquet,age,int,no,"Age in years, sampled from the tract's B01001 age-bin distribution."
+clients.parquet,household_size,int,no,Number of people in the synthetic household. Currently sampled from a national distribution; tract-specific from ACS B11001/B11016 is a documented extension. Drives bag sizing in the pre-order LP (default 8.4 lbs per person per week).
+clients.parquet,adi_quintile,int (nullable),yes,"Block-group Area Deprivation Index quintile (1 = least deprived through 5 = most deprived). Denormalized from the Neighborhood Atlas. NULL when both BG-level and tract-level fallback are missing, which affects roughly 1% of clients (typically group-quarters tracts where ADI does not apply)."
+clients.parquet,poverty_rate_tract,float,no,Tract-level fraction of population below the federal poverty line; denormalized for query convenience. Maps into the preference model's `Q20_food_security` covariate at synthesis time.
+clients.parquet,no_car_rate_tract,float,no,Tract-level fraction of households without a vehicle. Drives the `delivery_request` probability and maps into `Q26_3_car`.
+clients.parquet,rurality,str,no,"HRSA rurality classification of the tract (e.g., `""Urban""`, `""Rural""`). Informational; not directly consumed by stage 3 yet."
+clients.parquet,dietary_needs,str (nullable),yes,"Comma-separated lowercase dietary flags drawn from `{gluten_free, dairy_free, vegetarian, vegan, no_pork}`. NULL for the ~90% of clients with no restrictions. Tag values match the keys in `optimization/dietary.py`'s conflict map; drive the dietary hard-zero constraint in the pre-order LP."
+clients.parquet,delivery_request,bool,no,"True if the client is flagged as needing home delivery. Bernoulli at `clip(no_car_rate_tract + 0.15 * 1[age >= 65], 0, 1)`. Stage 3's food-delivery routing filters on this column."
+clients.parquet,location_origin,str,no,"`""corelogic_AL""` if sampled from the CoreLogic-fitted point process; `""acs_block_group_MS""` if sampled from BG centroids in MS buffer counties."
+donors_grocery.parquet,donor_id,str,no,`GRO_<NNNN>` zero-padded sequential.
+donors_grocery.parquet,name,str,no,"Procedurally synthesized grocery name (e.g., `""Crossroads Market""`). The corpus contains no real chain or independent-store names."
+donors_grocery.parquet,city,str,no,"City of the synthetic location, retained from the source record."
+donors_grocery.parquet,state,str,no,"`""AL""` or `""MS""`."
+donors_grocery.parquet,zip,str (nullable),yes,5-digit ZIP from the source. String-typed to preserve leading zero.
+donors_grocery.parquet,county_fips,str,no,Geographic anchors recovered via point-in-polygon against the spatial backbone.
+donors_grocery.parquet,tract_geoid,str,no,Geographic anchors recovered via point-in-polygon against the spatial backbone.
+donors_grocery.parquet,block_group_geoid,str,no,Geographic anchors recovered via point-in-polygon against the spatial backbone.
+donors_grocery.parquet,latitude,float,no,"WGS 84 decimal degrees, jittered ~150 m."
+donors_grocery.parquet,longitude,float,no,"WGS 84 decimal degrees, jittered ~150 m."
+donors_grocery.parquet,naics_category,str,no,"One of `supermarket`, `general_merchandise`, `warehouse_club`. Mapped from the source `Primary NAICS` code via the documented allowlist."
+donors_grocery.parquet,donation_frequency_class,str,no,Cadence class consumed by the donations event simulator; default `weekly` for grocery donors (mean ~52 events/year). Anchored on the Idaho Food Bank and Whole Foods rescue-program observations.
+donors_residential.parquet,donor_id,str,no,`RES_<NNNNN>` zero-padded sequential.
+donors_residential.parquet,county_fips,str,no,Geographic anchors returned by the spatial sampler.
+donors_residential.parquet,tract_geoid,str,no,Geographic anchors returned by the spatial sampler.
+donors_residential.parquet,block_group_geoid,str,no,Geographic anchors returned by the spatial sampler.
+donors_residential.parquet,latitude,float,no,WGS 84 decimal degrees of the synthetic residence.
+donors_residential.parquet,longitude,float,no,WGS 84 decimal degrees of the synthetic residence.
+donors_residential.parquet,donation_frequency_class,str,no,"One of `regular` (roughly monthly), `occasional` (roughly quarterly), `one_time` (single event in the year). Default mixture 0.20 / 0.30 / 0.50; the 23% one-time fraction is consistent with the Davis et al. 2016 FBCENC observation."
+donors_residential.parquet,location_origin,str,no,"`""corelogic_AL""` or `""acs_block_group_MS""`, matching the client schema."
+volunteers.parquet,volunteer_id,str,no,`VOL_<NNNNN>` zero-padded sequential.
+volunteers.parquet,assigned_pantry_id,str,no,FK to `pantries.pantry_id`. The primary affiliation.
+volunteers.parquet,county_fips,str,no,Geographic anchors of the residence.
+volunteers.parquet,tract_geoid,str,no,Geographic anchors of the residence.
+volunteers.parquet,block_group_geoid,str,no,Geographic anchors of the residence.
+volunteers.parquet,latitude,float,no,WGS 84 decimal degrees of the residence. Drawn from the spatial sampler with a 90/10 same-county-as-pantry bias (reflecting the church-congregation volunteer base typical of partner pantries).
+volunteers.parquet,longitude,float,no,WGS 84 decimal degrees of the residence. Drawn from the spatial sampler with a 90/10 same-county-as-pantry bias (reflecting the church-congregation volunteer base typical of partner pantries).
+volunteers.parquet,vehicle_class,str,no,"`""sedan""`, `""suv""`, or `""pickup""`. Sets the delivery capacity below."
+volunteers.parquet,max_delivery_pounds,int,no,"Per-route payload capacity in pounds, drawn by vehicle class."
+volunteers.parquet,max_stops_per_route,int,no,Maximum delivery stops the volunteer will accept on one route.
+volunteers.parquet,max_route_minutes,int,no,"Maximum route duration the volunteer will accept, in minutes."
+volunteers.parquet,role,str,no,"`""general""` for now. Future role differentiation (`driver`, `coordinator`) is a documented extension."
+volunteer_availability.parquet,volunteer_id,str,no,FK to `volunteers.volunteer_id`.
+volunteer_availability.parquet,day_of_week,str,no,"Three-letter day name, `Mon` through `Sun`."
+volunteer_availability.parquet,time_block,str,no,"`Morning`, `Afternoon`, or `Evening`. The food-delivery and shift simulators map these to concrete HH:MM ranges."
+donations.parquet,donation_id,str,no,`DON_<NNNNNNN>` zero-padded sequential. Multiple rows share a `donation_id` when a single physical donation event covers multiple food types.
+donations.parquet,donor_id,str,no,FK to the donor table indicated by `donor_kind`.
+donations.parquet,donor_kind,str,no,"`""grocery""` or `""residential""`. Disambiguates which donor table to join."
+donations.parquet,timestamp,datetime[ms],no,Day of the donation event. No intra-day granularity.
+donations.parquet,food_type,str,no,One of the eight project food categories. Joins to stage 2 fits and stage 3 optimizers on the shared vocabulary.
+donations.parquet,food_lbs,float,no,Pounds of this food type donated in this event. Non-negative; floor-rounded to a sensible smallest unit.
+inventory_catalog.parquet,sku_id,str,no,`SKU_<NNN>` zero-padded sequential. Stable across runs given a fixed input.
+inventory_catalog.parquet,upc,str,no,"UPC code as a string (preserves leading zeros). For ~20 SKUs without a real UPC, a synthetic `SYNTH_UPC_<NNN>` placeholder is assigned so the column is non-null and downstream consumers can distinguish via prefix."
+inventory_catalog.parquet,name,str,no,Item name from the TIDE Lab inventory file.
+inventory_catalog.parquet,category,str (nullable),yes,"High-level food category (`Snacks`, `Drink`, `Cleaning`, etc.). NULL when the source is blank (38 rows)."
+inventory_catalog.parquet,storage_category,str (nullable),yes,"One of `dry_goods`, `refrigerated`, `produce`, `frozen`, `non_food`. NULL when the source is blank (5 rows). Drives the perishable vs. non-perishable archetype branch in the donation-timing parameters."
+inventory_catalog.parquet,food_prep,str (nullable),yes,"One of `ready`, `prep`, `staple`, `non_food`. NULL when blank or `""0""` in source."
+inventory_catalog.parquet,brand,str (nullable),yes,From the UPC enrichment for real-UPC items; extracted from the leading words of the item name for `SYNTH_UPC` items where extractable.
+inventory_catalog.parquet,description,str (nullable),yes,Item description from UPC enrichment; falls back to the item name for `SYNTH_UPC` items.
+inventory_catalog.parquet,image_url,str (nullable),yes,URL of a product image from UPC enrichment. NULL for `SYNTH_UPC` items and unenriched real-UPC items.
+inventory_catalog.parquet,gluten_free,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,dairy_free,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,vegan,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,kosher,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,organic,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,low_fat,bool (nullable),yes,Dietary attribute flags derived from UPC enrichment fields. NULL when neither the enrichment nor the small `SYNTH_UPC` lookup table assigns a value. Drive the dietary-conflict map in the pre-order LP.
+inventory_catalog.parquet,tide_lab_provenance,str (nullable),yes,"From the TIDE Lab inventory's provenance column. Common values: `TIDE Lab`, `Picture only`, `Purchased`. Diagnostic, not used by stage 3."
+inventory_catalog.parquet,shelf_life_days,int (nullable),yes,"Days from receipt to expiration for perishable SKUs. NULL for non-perishable SKUs (which use the markdown horizon instead). 316 of 317 rows are NULL because the catalog has a single perishable SKU. Used by the donation-timing SDP when `effective_horizon_source == ""expiration""`."
+inventory_catalog.parquet,unit_sale_price,float,no,Retail unit sale price in USD. Per-archetype value with ±15% jitter (seed 7779311). Donation-timing SDP parameter `s`.
+inventory_catalog.parquet,unit_holding_cost_per_day,float,no,Per-unit-per-day inventory holding cost in USD. Jittered ±15%. SDP parameter `h`.
+inventory_catalog.parquet,unit_disposal_fee,float,no,Per-unit fee paid when a unit is disposed at expiration. Jittered ±15%. SDP parameter `c`.
+inventory_catalog.parquet,unit_tax_credit,float,no,Per-unit federal enhanced-deduction tax credit (IRC §170(e)(3)) realized when donated. Jittered ±15%. SDP parameter `r`.
+inventory_catalog.parquet,markdown_schedule_days,str,no,"JSON list of days-since-receipt at which retailer markdowns kick in for non-perishable SKUs (e.g., `""[60, 90, 150]""` for high-turnover Snacks). Empty list for perishables."
+inventory_catalog.parquet,markdown_levels,str,no,"JSON list of markdown multipliers parallel to `markdown_schedule_days` (e.g., `""[0.75, 0.50, 0.25]""` means 25%, 50%, then 75% off retail)."
+inventory_catalog.parquet,effective_horizon_source,str,no,One of `expiration` (perishables: shelf life drives the donation window) or `markdown` (non-perishables: longest markdown trigger drives the donation window). Drives which column the SDP picks as horizon `N`.
+inventory_catalog.parquet,demand_decay_rate,float,no,Exponential demand-decay rate per day; controls how the SDP's Poisson demand rate falls as the SKU ages.
+client_pickup_history.parquet,client_id,str,no,FK to `clients.client_id`.
+client_pickup_history.parquet,pantry_id,str,no,"FK to `pantries.pantry_id`. The pickup location, assigned by haversine nearest."
+client_pickup_history.parquet,pickup_date,date,no,Calendar date of the pickup event.
+client_pickup_history.parquet,sku_id,str,no,FK to `inventory_catalog.sku_id`. One row per SKU in the bag for this pickup.
+client_pickup_history.parquet,pounds,float,no,Pounds of this SKU in the bag. Bag total per pickup is `household_size × 8.4 lbs/person/week` (the Feeding America anchor); divided evenly across the dietary-filtered SKUs sampled for the bag.
+client_pickup_history.parquet,food_type,str,no,Food-type category of the SKU. Denormalized from the catalog for query convenience.
+client_delivery_history.parquet,client_id,str,no,FK to `clients.client_id`. Only clients with `delivery_request == True` appear.
+client_delivery_history.parquet,pantry_id,str,no,"FK to `pantries.pantry_id`. The dispatching pantry, haversine-nearest."
+client_delivery_history.parquet,delivery_date,date,no,Calendar date of the delivery event.
+client_delivery_history.parquet,distance_miles,float,no,Haversine distance from the client residence to the dispatching pantry. Distinct from the routed-driving distance stage 3's food-delivery routing module computes.
+volunteer_shift_history.parquet,volunteer_id,str,no,FK to `volunteers.volunteer_id`.
+volunteer_shift_history.parquet,pantry_id,str,no,FK to `pantries.pantry_id`. Equal to the volunteer's `assigned_pantry_id`.
+volunteer_shift_history.parquet,shift_date,date,no,Calendar date the shift was worked.
+volunteer_shift_history.parquet,day_of_week,str,no,Three-letter day name. Denormalized from `shift_date`.
+volunteer_shift_history.parquet,hours,float,no,"Length of the shift in hours, from the matching `pantry_hours` row or the fallback."
+base_utilities.parquet,item_id,str,no,Stable item identifier from `make_item_id`. Form `upc:<value>` for items with a UPC-column entry; `noupc:<specific_or_raw_name>` for the 139 non-food mock-store items without UPCs.
+base_utilities.parquet,utility,float,no,"Fitted log-utility, identified up to a near-zero-sum constraint (penalty `lambda = 1e-4`). Higher means more preferred. A one-unit difference corresponds to a roughly e:1 odds ratio in head-to-head choice."
+full_fit_utilities.parquet,item_id,str,no,Same convention as `base_utilities`.
+full_fit_betas.parquet,item_id,str,no,Same convention as `base_utilities`.
+full_fit_utilities.parquet,utility,float,no,Fitted per-item base utility intercept. The bottom cluster (~130 non-food items nobody placed in any basket) sits near -11.
+full_fit_betas.parquet,utility,float,no,Fitted per-item base utility intercept. The bottom cluster (~130 non-food items nobody placed in any basket) sits near -11.
+full_fit_utilities.parquet,category,str,no,One of the eight `Survey link for item` categories. The `Staple` rows carry `beta = 0` by construction as the reference category.
+full_fit_betas.parquet,category,str,no,One of the eight `Survey link for item` categories. The `Staple` rows carry `beta = 0` by construction as the reference category.
+full_fit_utilities.parquet,demographic,str,no,"One of the eight study covariates (`Q3_male`, `Q4_nonwhite`, `Q17_income`, `Q18_7_household_size`, `Q20_food_security`, `Q26_3_car`, `Q28_1_cook_nights`, `Q23_aggregate_utensils`)."
+full_fit_betas.parquet,demographic,str,no,"One of the eight study covariates (`Q3_male`, `Q4_nonwhite`, `Q17_income`, `Q18_7_household_size`, `Q20_food_security`, `Q26_3_car`, `Q28_1_cook_nights`, `Q23_aggregate_utensils`)."
+full_fit_utilities.parquet,beta,float,no,"Coefficient on the (category, demographic) interaction. Numeric covariates are standardized; binary covariates are not. A `beta = 0.5` on a numeric covariate means a one-standard-deviation increase raises that category's items' utility by 0.5 log-units relative to Staple."
+full_fit_betas.parquet,beta,float,no,"Coefficient on the (category, demographic) interaction. Numeric covariates are standardized; binary covariates are not. A `beta = 0.5` on a numeric covariate means a one-standard-deviation increase raises that category's items' utility by 0.5 log-units relative to Staple."
+regularized_utilities.parquet,item_id,str,no,"Mock-store item key, `upc:<digits>` or `noupc:<name>`."
+regularized_betas.parquet,item_id,str,no,"Mock-store item key, `upc:<digits>` or `noupc:<name>`."
+regularized_utilities.parquet,utility,float,no,"Shrunken per-item base utility on the Plackett-Luce scale. Relative, not absolute: differences are interpretable, the zero point is not."
+regularized_betas.parquet,utility,float,no,"Shrunken per-item base utility on the Plackett-Luce scale. Relative, not absolute: differences are interpretable, the zero point is not."
+regularized_utilities.parquet,category,str,no,One of the eight food-type categories.
+regularized_betas.parquet,category,str,no,One of the eight food-type categories.
+regularized_utilities.parquet,demographic,str,no,"Source-survey question key, e.g. `Q3_male`. See the covariate mapping in `02_preference_modeling/output/model_card.md`; three of the eight carry no inter-client variation in the synthetic population."
+regularized_betas.parquet,demographic,str,no,"Source-survey question key, e.g. `Q3_male`. See the covariate mapping in `02_preference_modeling/output/model_card.md`; three of the eight carry no inter-client variation in the synthetic population."
+regularized_utilities.parquet,beta,float,no,"Category-by-demographic interaction coefficient, added to the base utility during synthesis."
+regularized_betas.parquet,beta,float,no,"Category-by-demographic interaction coefficient, added to the base utility during synthesis."
+synthetic_preferences.parquet,client_id,str,no,FK to `clients.client_id`.
+synthetic_preferences.parquet,item_id,str,no,FK to the mock-store choice set.
+synthetic_preferences.parquet,utility,float32,no,"Synthetic utility for this (client, item) pair. Float32 (not float64) to keep the parquet under 10 MB compressed."
+catalog_preferences.parquet,client_id,str,no,FK to `clients.client_id`.
+catalog_preferences.parquet,sku_id,str,no,FK to `inventory_catalog.sku_id`.
+catalog_preferences.parquet,utility,float32,no,"Synthetic utility for this (client, SKU) pair. Same scale as `synthetic_preferences`."
+catalog_crosswalk.parquet,sku_id,str,no,Catalog SKU identifier.
+catalog_crosswalk.parquet,matched_item_id,str (nullable),yes,"Mock-store `item_id` the SKU resolved to. NULL only when `match_method == ""category_fallback""`."
+catalog_crosswalk.parquet,match_method,str,no,"One of `upc_match`, `name_match`, `name_match_disambiguated`, `category_fallback`."
+catalog_crosswalk.parquet,mock_category,str,no,"Mock-store `Survey link for item` category, inherited from the matched item or set by the catalog-to-mock-store category map for fallback rows."
+catalog_crosswalk.parquet,base_utility,float,no,"Effective per-SKU base utility used in the synthesis: the matched mock-store item's fitted utility for matched rows, or the within-category mean for fallback rows."
+stated_regularized_utilities.parquet,item_id,str,no,"Mock-store item key, `upc:<digits>` or `noupc:<name>`."
+stated_regularized_betas.parquet,item_id,str,no,"Mock-store item key, `upc:<digits>` or `noupc:<name>`."
+stated_regularized_utilities.parquet,utility,float,no,"Shrunken per-item stated utility. Relative, not absolute."
+stated_regularized_betas.parquet,utility,float,no,"Shrunken per-item stated utility. Relative, not absolute."
+stated_regularized_utilities.parquet,category,str,no,One of the eight food-type categories.
+stated_regularized_betas.parquet,category,str,no,One of the eight food-type categories.
+stated_regularized_utilities.parquet,demographic,str,no,"Source-survey question key, e.g. `Q3_male`."
+stated_regularized_betas.parquet,demographic,str,no,"Source-survey question key, e.g. `Q3_male`."
+stated_regularized_utilities.parquet,beta,float,no,Category-by-demographic interaction coefficient for the stated model.
+stated_regularized_betas.parquet,beta,float,no,Category-by-demographic interaction coefficient for the stated model.
+synthetic_stated_preferences.parquet,client_id,str,no,FK to `clients.client_id`.
+synthetic_stated_preferences.parquet,item_id,str,no,"Mock-store item key, `upc:<digits>` or `noupc:<name>`."
+synthetic_stated_preferences.parquet,stated_utility,float32,no,"Synthesized stated utility for this (client, item)."
+synthetic_stated_preferences.parquet,stated_rating,int8,no,The utility discretized back onto the survey's Likert scale.
+catalog_stated_preferences.parquet,client_id,str,no,FK to `clients.client_id`.
+catalog_stated_preferences.parquet,sku_id,str,no,FK to `inventory_catalog.sku_id`.
+catalog_stated_preferences.parquet,stated_utility,float32,no,"Synthesized stated utility for this (client, unit)."
+catalog_stated_preferences.parquet,stated_rating,int8,no,The utility discretized back onto the survey's Likert scale.
+catalog_stated_crosswalk.parquet,sku_id,str,no,FK to `inventory_catalog.sku_id`.
+catalog_stated_crosswalk.parquet,matched_item_id,str,no,The mock-store item the unit was matched to.
+catalog_stated_crosswalk.parquet,match_method,str,no,"How the match was made, e.g. `upc_match`."
+catalog_stated_crosswalk.parquet,mock_category,str,no,The matched item's food-type category.
+catalog_stated_crosswalk.parquet,base_utility,float,no,The matched item's base utility before demographic adjustment.
+locations.parquet,latLongKey,str,no,Compact string key of form `<lat>_<lon>` truncated to ten decimal places. The join key in every other OD matrix.
+locations.parquet,location_kind,str,no,"One of `pantry`, `grocery_donor`, `residential_donor`, `client`, `bg_centroid`. Drives which entity table the `entity_id` references."
+locations.parquet,entity_id,str,no,"The entity identifier: `pantry_id`, `donor_id`, `client_id`, or `block_group_geoid` depending on `location_kind`."
+locations.parquet,latitude,float,no,WGS 84 decimal degrees. Coordinates were not re-jittered during OD matrix construction; they match the source entity's coordinates exactly.
+locations.parquet,longitude,float,no,WGS 84 decimal degrees. Coordinates were not re-jittered during OD matrix construction; they match the source entity's coordinates exactly.
+od_<config>_<tod>.parquet,od_pantry_to_pantry_<tod>,"~17,900",pantries → pantries,"Redistribution LP, mobile-pantry inter-stop"
+od_<config>_<tod>.parquet,od_donor_to_pantry_<tod>,"~270,000",grocery + residential donors → pantries,Donor matching LP with real travel time
+od_<config>_<tod>.parquet,od_pantry_to_client_<tod>,"~2,386,000",pantries → clients,Food delivery routing pantry-to-home
+od_<config>_<tod>.parquet,od_client_to_pantry_<tod>,"~2,359,000",clients → pantries,Client travel-to-pantry analysis
+od_<config>_<tod>.parquet,od_bg_to_pantry_<tod>,"~144,000",BG centroids → pantries,E2SFCA accessibility analysis
+od_<config>_<tod>.parquet,od_bg_to_bg_<tod>,"~1,150,000",BG centroids → BG centroids,Stop-to-stop times for multi-stop tour routing
+od_<config>_<tod>.parquet,origin_latLongKey,str,no,FK to `locations.latLongKey` (origin).
+od_<config>_<tod>.parquet,destination_latLongKey,str,no,FK to `locations.latLongKey` (destination).
+od_<config>_<tod>.parquet,travel_minutes,float,no,Driving time in minutes along the StreetMap Premium 2026 routing network at the time-of-day window. Self-pairs (same key on both sides) carry `0.0`.
+od_<config>_<tod>.parquet,travel_miles,float,no,Network driving distance in miles.
+od_<config>_<tod>.parquet,time_of_day,str,no,"One of `weekday_am` (08:00), `weekday_pm` (14:00), `weekend` (10:00 Saturday). Constant within a file but useful for cross-window joins."
+od_<config>_<tod>.parquet,origin_bg_geoid,str,no,"12-digit origin block-group GEOID. Joins `wafb_block_groups.block_group_geoid` directly, with no location-key indirection."
+od_<config>_<tod>.parquet,destination_bg_geoid,str,no,12-digit destination block-group GEOID.
+requests_<date>.parquet,client_id,str,no,FK to `clients.client_id`.
+requests_<date>.parquet,assigned_pantry_id,str,no,FK to `pantries.pantry_id`. Nearest delivery-offering pantry by haversine.
+requests_<date>.parquet,request_probability,float,no,Probability that drove the synthetic request flag. Retained for diagnostic transparency.
+requests_<date>.parquet,client_latitude,float,no,"Coordinates of the client residence, denormalized so the routing solver does not re-read the client table."
+requests_<date>.parquet,client_longitude,float,no,"Coordinates of the client residence, denormalized so the routing solver does not re-read the client table."
+requests_<date>.parquet,distance_miles,float,no,Haversine distance from client to assigned pantry.
+batches_<date>.parquet,batch_id,str,no,Composite identifier `<pantry_id>_<day>_b<NN>`.
+batches_<date>.parquet,pantry_id,str,no,FK to `pantries.pantry_id`. The dispatching pantry.
+batches_<date>.parquet,volunteer_id,str,no,FK to `volunteers.volunteer_id`. The driver assigned to this batch.
+batches_<date>.parquet,batch_seq,int,no,Zero-indexed sequence of batches at this pantry.
+batches_<date>.parquet,client_id,str,no,FK to `clients.client_id`.
+batches_<date>.parquet,client_latitude,float,no,Denormalized client coordinates.
+batches_<date>.parquet,client_longitude,float,no,Denormalized client coordinates.
+batches_<date>.parquet,stop_index_in_batch,int,no,Zero-indexed position of this client within the batch's assembled list (before TSP optimization).
+routes_<date>.parquet,batch_id,str,no,FK to `batches.batch_id`.
+routes_<date>.parquet,stop_seq,int,no,Zero-indexed stop position along the route. Position 0 is the depot start; the last position is the depot return.
+routes_<date>.parquet,node_kind,str,no,"`""depot""` or `""client""`."
+routes_<date>.parquet,node_id,str,no,"`pantry_id` for depot rows, `client_id` for client rows."
+routes_<date>.parquet,latitude,float,no,Stop coordinates.
+routes_<date>.parquet,longitude,float,no,Stop coordinates.
+routes_<date>.parquet,arrival_minute,float,no,Minutes since route start at the stop. Depot start is 0.
+routes_<date>.parquet,departure_minute,float,no,Minutes since route start at the stop. Depot start is 0.
+routes_<date>.parquet,leg_distance_miles,float,no,Distance traveled from the previous stop to this one. 0 for the depot start.
+routes_<date>.parquet,leg_travel_minutes,float,no,Travel time of the incoming leg.
+routes_<date>.parquet,pantry_id,str,no,FK to `pantries.pantry_id`. The dispatching pantry. Denormalized across all rows of the route.
+routes_<date>.parquet,volunteer_id,str,no,FK to `volunteers.volunteer_id`. The driver. Denormalized across all rows of the route.
+bg_pantry_visit_probabilities.parquet,block_group_geoid,str,no,FK to `wafb_block_groups.block_group_geoid`.
+bg_pantry_visit_probabilities.parquet,pantry_id,str,no,FK to `pantries.pantry_id`.
+bg_pantry_visit_probabilities.parquet,n_visits,int,no,"Distinct pickup visits from this BG to this pantry over the simulated year. A visit is one (client, pantry, date) triple, not a line item."
+bg_pantry_visit_probabilities.parquet,mean_travel_minutes,float,17,Mean travel time over those visits. Null where no OD row is available.
+bg_pantry_visit_probabilities.parquet,probability,float,no,This pantry's share of the BG's visits. Sums to 1 within a BG.
+bg_pantry_visit_probabilities.parquet,n_clients_in_bg,float,no,Synthetic clients resident in the BG.
+bg_pantry_visit_probabilities.parquet,travel_minutes,float,no,"BG centroid to pantry travel time, from the OD matrix."
+bg_pantry_visit_probabilities.parquet,decay_weight,float,no,"Gaussian decay weight on travel time. Higher means more ""nearby""."
+bg_pantry_visit_probabilities.parquet,attractiveness,float,no,"Pantry attractiveness score (weekly hours, normalized)."
+bg_pantry_visit_probabilities.parquet,raw_score,float,no,"`attractiveness x decay_weight`, the pre-normalization Huff score."
+pantry_visit_counts.parquet,pantry_id,str,no,FK to `pantries.pantry_id`.
+pantry_visit_counts.parquet,expected_weekly_visits,float,no,Forecasted client visits per week. Drives the partner-pantry Need / Surplus tab via a 25 lbs/visit Feeding America anchor.
+pantry_visit_counts.parquet,n_source_bgs,int,no,Number of BGs contributing to this pantry's catchment.
+pantry_visit_counts.parquet,mean_travel_minutes,float (nullable),yes,Diagnostic averages across the contributing BGs. NULL for the small number of pantries with edge-case catchments.
+pantry_visit_counts.parquet,mean_probability,float (nullable),yes,Diagnostic averages across the contributing BGs. NULL for the small number of pantries with edge-case catchments.
+dominant_pantry_by_bg.parquet,block_group_geoid,str,no,FK to `wafb_block_groups`.
+dominant_pantry_by_bg.parquet,dominant_pantry_id,str,no,FK to `pantries.pantry_id`. The pantry with the highest probability for this BG.
+dominant_pantry_by_bg.parquet,dominant_probability,float,no,The dominant pantry's Huff probability for this BG.
+dominant_pantry_by_bg.parquet,n_clients_in_bg,float,no,Resident population.
+dominant_pantry_by_bg.parquet,has_choice_set,bool,no,True if the BG has at least two catchment pantries; false if the dominant pantry is the only option.
+policies.parquet,sku_id,str,no,FK to `inventory_catalog.sku_id`.
+policies.parquet,policy_type,str,no,"Realized policy structure: `all_or_nothing` (the donate-everything-or-nothing rule of Proposition 3 holds), `donate_down_to_level` (the LP keeps some inventory and donates the rest as the threshold is approached), or `degenerate` (`n_star == 0`, donation is never optimal)."
+policies.parquet,n_star,int,no,Closed-form Proposition 1 threshold: donate when `n` periods remain and `n <= n_star`. Computed alongside the numerical SDP solve.
+policies.parquet,is_all_or_nothing_proposition_3,bool,no,Whether Proposition 3's sufficient analytical condition holds for the SKU.
+policies.parquet,expected_profit,float,no,`V_N(M)`: the optimal expected profit-to-go from full initial inventory.
+policies.parquet,horizon_periods,int,no,"`N`: the SDP horizon. Equals `shelf_life_days` for perishables, `max(markdown_schedule_days)` for non-perishables, capped at 365."
+policies.parquet,initial_inventory,int,no,`M`: initial units. Demonstration default 50 in the V1 driver; future versions will source per-SKU inventory from grocer ingestion.
+policies.parquet,lambda_0,float,no,Demand-rate baseline at the freshest period. Per-archetype default.
+policies.parquet,decay_rate,float,no,"Exponential demand-decay rate, copied from `inventory_catalog.demand_decay_rate`."
+policies.parquet,unit_sale_price,float,no,"The four economic primitives, copied from `inventory_catalog` for self-contained reproducibility of the policy row."
+policies.parquet,unit_holding_cost_per_day,float,no,"The four economic primitives, copied from `inventory_catalog` for self-contained reproducibility of the policy row."
+policies.parquet,unit_tax_credit,float,no,"The four economic primitives, copied from `inventory_catalog` for self-contained reproducibility of the policy row."
+policies.parquet,unit_disposal_fee,float,no,"The four economic primitives, copied from `inventory_catalog` for self-contained reproducibility of the policy row."
+policies.parquet,value_function_json,str,no,"JSON-serialized 2D array `V_n(m)` over `(n, m)` of shape `(N+1, M+1)`. Drives the dashboard's value-function heatmap."
+policies.parquet,policy_function_json,str,no,"JSON-serialized 2D array `a*_n(m)` of optimal donation actions, same shape. Drives the policy heatmap."
+decay_fit_spatial.parquet,tract_geoid,str,no,11-digit tract GEOID.
+decay_fit_spatial.parquet,n_obs_self,int,no,Number of observations within the tract that drove the fit.
+decay_fit_spatial.parquet,n_obs_pool,int,no,Number of observations in the broader pool used when self counts are too low.
+decay_fit_spatial.parquet,tau,float,no,Fitted travel-time bandwidth (minutes) for the Gaussian decay kernel. Larger means slower decay.
+decay_fit_spatial.parquet,alpha,float,no,Fitted slope parameter (how strongly the decay tapers off).
+decay_fit_spatial.parquet,falls_back_to_global,bool,no,True if the tract's self counts were too low and the fit fell back to the global pool.
+tract_pantry_choice_probs.parquet,tract_geoid,str,no,11-digit origin tract GEOID.
+tract_pantry_choice_probs.parquet,pantry_id,str,no,FK to `pantries.pantry_id`.
+tract_pantry_choice_probs.parquet,travel_minutes,float,no,Tract centroid to pantry travel time.
+tract_pantry_choice_probs.parquet,attractiveness,float,no,Pantry attractiveness entering the utility as a log term.
+tract_pantry_choice_probs.parquet,choice_prob,float,no,Probability this tract's visit goes to this pantry. Sums to 1 within a tract.

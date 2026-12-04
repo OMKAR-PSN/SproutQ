@@ -38,5 +38,16 @@ Thumbs.db
 # Logs
 *.log
 
+# Virtual environments & caches
+research_revision/integration_env/
+research_revision/envs/qaoa_env/
+.pytest_cache/
+
+# Runtime SQLite & test DBs
+sproutq.db
+sproutq.db-wal
+sproutq.db-shm
+evidence/_test_dbs/
+
 .env
 

@@ -1,0 +1,1395 @@
+{
+  "results" :
+    [
+      {
+        "resource" :
+          {
+            "name" : "Feeding Mesa - United Food Bank Distribution",
+            "id" : "p4v3-2bab",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Information about meals distributed at food distribution events at the Mesa Convention Center in partnership with United Food Bank, as part of the Mesa Cares Feeding Mesa Program. More information about Feeding Mesa program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mesa. This dataset is used to source the Feeding Mesa - Pounds of Food Distributed dataset (https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-Pounds-of-Food-Distributed/dukk-kkwn). Information about meals distributed at food distribution events at the Mesa Convention Center in partnership with United Food Bank, as part of the Mesa Cares Feeding Mesa Program. More information about Feeding Mesa program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mes",
+            "attribution" : "Parks, Recreation and Community Facilities",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2024-04-16T16:49:53.000Z",
+            "createdAt" : "2020-07-08T22:48:36.000Z",
+            "metadata_updated_at" : "2024-04-16T16:49:53.000Z",
+            "data_updated_at" : "2021-07-14T15:44:12.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 3,
+                "page_views_last_month" : 10,
+                "page_views_total" : 434,
+                "page_views_last_week_log" : 2.0,
+                "page_views_last_month_log" : 3.4594316186372978,
+                "page_views_total_log" : 8.76487159073609
+              },
+            "columns_name" :
+              [
+                "Row ID",
+                "Meals",
+                "Total Households",
+                "Date",
+                "Week Beginning Date",
+                "Mesa Households",
+                "Pounds per Household",
+                "Pounds",
+                "Individuals",
+                "Month",
+                "Year",
+                "Week Beginning Month",
+                "Week Beginning Year"
+              ],
+            "columns_field_name" :
+              [
+                "row_id",
+                "meals",
+                "total_households",
+                "date",
+                "week_beginning_date",
+                "mesa_households",
+                "pounds_per_household",
+                "pounds",
+                "individuals",
+                "month",
+                "year",
+                "week_beginning_month",
+                "week_beginning_year"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Number",
+                "Number",
+                "Calendar date",
+                "Calendar date",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Unique row identifier",
+                "Number of meals distributed (1.2 lbs of food = 1 meal)",
+                "Number of households receiving food",
+                "Date of distribution",
+                "First Monday of the week of distribution",
+                "Number of households receiving food that are Mesa residents",
+                "Pounds of food distributed to each household in partnership with United Food Bank at the Mesa Convention Center",
+                "Pounds of food distributed in partnership with United Food Bank at the Mesa Convention Center",
+                "Number of individuals in each household receiving food",
+                "Month name of distribution",
+                "Year of distribution",
+                "Month name of the week of distribution",
+                "Year of the week of distribution"
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                { "view" : "date" },
+                { "view" : "date" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 115,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-08-26T22:43:04.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Mesa CARES",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Public-Access_Public-Access-Level",
+                  "value" : "Public"
+                },
+                {
+                  "key" : "Terms-of-Use_Terms-of-Use",
+                  "value" : "https://data.mesaaz.gov/stories/s/2dcd-j2nx/"
+                },
+                {
+                  "key" : "Data-Quality_Max-Expected-Data-Age",
+                  "value" : "0"
+                },
+                { "key" : "Frequency_Publishing", "value" : "Daily" },
+                { "key" : "Frequency_Data-Change", "value" : "Daily" },
+                {
+                  "key" : "Frequency_Scheduled-Data-Update",
+                  "value" : "Daily  at 8:44:00 AM on day(s): Every day"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "citydata.mesaaz.gov", "license" : "See Terms of Use" },
+        "permalink" : "https://citydata.mesaaz.gov/d/p4v3-2bab",
+        "link" : "https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-United-Food-Bank-Distribution/p4v3-2bab",
+        "owner" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          },
+        "creator" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Feeding Mesa - Pounds of Food Distributed",
+            "id" : "dukk-kkwn",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Information about the number of meals and lbs of food distributed by the Mesa CARES Feeding Mesa program and is an aggregation of United Food Bank and Waste Not agency distributions. More information about the Feeding Mesa Program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mesa \n\nAggregated dataset to be used for performance measures sourced by https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-United-Food-Bank-Distribution/p4v3-2bab and https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-Waste-Not/ihds-rh5e",
+            "attribution" : "Parks, Recreation and Community Facilities",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2024-04-16T16:45:02.000Z",
+            "createdAt" : "2020-07-09T20:34:45.000Z",
+            "metadata_updated_at" : "2024-04-16T16:45:02.000Z",
+            "data_updated_at" : "2021-07-14T15:56:11.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 0,
+                "page_views_last_month" : 5,
+                "page_views_total" : 321,
+                "page_views_last_week_log" : 0.0,
+                "page_views_last_month_log" : 2.584962500721156,
+                "page_views_total_log" : 8.330916878114618
+              },
+            "columns_name" :
+              [
+                "Total Pounds of Food Distributed",
+                "Row ID",
+                "Week Beginning Month",
+                "Pounds of Food Distributed by Waste Not",
+                "Week Beginning Year",
+                "Pounds of Food Distributed by United Food Bank",
+                "Week Beginning Date"
+              ],
+            "columns_field_name" :
+              [
+                "total_pounds_of_food",
+                "row_id",
+                "week_beginning_month",
+                "pounds_of_food_distributed_1",
+                "week_beginning_year",
+                "pounds_of_food_distributed",
+                "week_beginning_date"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Number",
+                "Calendar date"
+              ],
+            "columns_description" :
+              [
+                "Sum of UFB and Waste Not pounds of food distributed",
+                "",
+                "Month of distribution",
+                "Pounds of food distributed by Waste Not - see source dataset in dataset description",
+                "Year of distribution",
+                "Pounds of food distributed by United Food Bank (UFB) - see source dataset in dataset description",
+                "First Monday of the week when the distribution happened"
+              ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, { "view" : "date" } ],
+            "download_count" : 113,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-08-11T15:11:50.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Mesa CARES",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Dataset-Characteristics_Performance-Measure-Linked?",
+                  "value" : "No"
+                },
+                {
+                  "key" : "Public-Access_Public-Access-Level",
+                  "value" : "Public"
+                },
+                {
+                  "key" : "Terms-of-Use_Terms-of-Use",
+                  "value" : "https://data.mesaaz.gov/stories/s/2dcd-j2nx/"
+                },
+                {
+                  "key" : "Data-Quality_Max-Expected-Data-Age",
+                  "value" : "0"
+                },
+                { "key" : "Frequency_Publishing", "value" : "Daily" },
+                { "key" : "Frequency_Data-Change", "value" : "Daily" },
+                {
+                  "key" : "Frequency_Scheduled-Data-Update",
+                  "value" : "Daily  at 8:56:00 AM on day(s): Every day"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "citydata.mesaaz.gov", "license" : "See Terms of Use" },
+        "permalink" : "https://citydata.mesaaz.gov/d/dukk-kkwn",
+        "link" : "https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-Pounds-of-Food-Distributed/dukk-kkwn",
+        "owner" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          },
+        "creator" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Food Bank of Delaware Mobile Pantries",
+            "id" : "ykhe-m9et",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The Food Bank of Delaware offers mobile food pantries to those in need. This dataset shares how many families are served, the partner name, and the pounds/boxes distributed by quarter.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-08-26T16:08:43.000Z",
+            "createdAt" : "2025-08-26T16:08:40.000Z",
+            "metadata_updated_at" : "2025-08-26T16:08:42.000Z",
+            "data_updated_at" : "2025-08-26T16:08:43.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 19,
+                "page_views_last_month" : 54,
+                "page_views_total" : 496,
+                "page_views_last_week_log" : 4.321928094887363,
+                "page_views_last_month_log" : 5.78135971352466,
+                "page_views_total_log" : 8.957102041562287
+              },
+            "columns_name" :
+              [
+                "Address",
+                "State",
+                "Zip Code",
+                "OBJECTID",
+                "Families Served",
+                "Pounds/Boxes Distributed",
+                "Quarter",
+                "the_geom",
+                "Partner Name",
+                "City"
+              ],
+            "columns_field_name" :
+              [
+                "address",
+                "state",
+                "zip_code",
+                "objectid",
+                "families_served",
+                "pounds_boxes_distributed",
+                "quarter",
+                "the_geom",
+                "partner_name",
+                "city"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Text",
+                "Point",
+                "Text",
+                "Text"
+              ],
+            "columns_description" : [ "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 16,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-08-26T16:08:42.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.delaware.gov" },
+        "permalink" : "https://data.delaware.gov/d/ykhe-m9et",
+        "link" : "https://data.delaware.gov/dataset/Food-Bank-of-Delaware-Mobile-Pantries/ykhe-m9et",
+        "owner" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          },
+        "creator" :
+          {
+            "id" : "2cg8-ezyw",
+            "user_type" : "interactive",
+            "display_name" : "Delaware FirstMap"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Second Harvest Food Bank",
+            "id" : "2vt9-59wp",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Second Harvest Food Bank. HSAFB Measure K Performance.",
+            "attribution" : "County of San Mateo, Human Services Agency",
+            "attribution_link" : "http://hsa.smcgov.org/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2019-08-26T16:08:10.000Z",
+            "createdAt" : "2019-02-06T17:54:20.000Z",
+            "metadata_updated_at" : "2019-08-26T16:08:09.000Z",
+            "data_updated_at" : "2019-08-26T16:08:10.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 58,
+                "page_views_last_month" : 99,
+                "page_views_total" : 325,
+                "page_views_last_week_log" : 5.882643049361842,
+                "page_views_last_month_log" : 6.643856189774725,
+                "page_views_total_log" : 8.348728154231077
+              },
+            "columns_name" :
+              [
+                "Number of San Mateo County residents who receive food monthly via direct services programs",
+                "Total pounds of food distributed in San Mateo County annually (millions of pounds)",
+                "Number of San Mateo County residents who receive food monthly via indirect services/food assistance",
+                "Initiative Name",
+                "Fiscal Year"
+              ],
+            "columns_field_name" :
+              [
+                "number_of_san_mateo_county",
+                "total_pounds_of_food",
+                "number_of_san_mateo_county_1",
+                "initiative_name",
+                "fiscal_year"
+              ],
+            "columns_datatype" :
+              [ "Number", "Number", "Number", "Text", "Text" ],
+            "columns_description" : [ "", "", "", "", "" ],
+            "columns_format" : [ {}, {}, {}, {}, {} ],
+            "download_count" : 57,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2019-02-06T17:59:38.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [ "measure k", "hsafb" ],
+            "domain_metadata" :
+              [
+                { "key" : "Updates_Update-period", "value" : "Annually" },
+                {
+                  "key" : "Departments_Department",
+                  "value" : "Human Services"
+                },
+                {
+                  "key" : "Performance-Management_JL-code",
+                  "value" : "HSAFB"
+                },
+                {
+                  "key" : "Performance-Management_Measure-A-program-title",
+                  "value" : "Second Harvest Food Bank"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "datahub.smcgov.org", "license" : "Public Domain" },
+        "permalink" : "https://datahub.smcgov.org/d/2vt9-59wp",
+        "link" : "https://datahub.smcgov.org/dataset/Second-Harvest-Food-Bank/2vt9-59wp",
+        "owner" :
+          {
+            "id" : "eifz-dxx3",
+            "user_type" : "interactive",
+            "display_name" : "skilger"
+          },
+        "creator" :
+          {
+            "id" : "eifz-dxx3",
+            "user_type" : "interactive",
+            "display_name" : "skilger"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Feeding Mesa - City of Mesa Food Drive",
+            "id" : "ykrb-n55q",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "**This dataset is no longer updating** This dataset details the locations of, and pounds received at fourteen canned food drives throughout the City of Mesa as part of the Mesa Cares Feeding Mesa Program.  Food drives were conducted by City of Mesa Staff and volunteers.  Food received was distributed to United Food Bank and/or Midwest Food Bank for distribution to their constituent agencies. More information about Feeding Mesa program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mesa",
+            "attribution" : "Parks, Recreation and Community Facilities",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2023-06-14T14:25:23.000Z",
+            "createdAt" : "2020-07-08T23:08:27.000Z",
+            "metadata_updated_at" : "2023-06-14T14:25:23.000Z",
+            "data_updated_at" : "2021-07-14T15:32:22.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 0,
+                "page_views_last_month" : 0,
+                "page_views_total" : 220,
+                "page_views_last_week_log" : 0.0,
+                "page_views_last_month_log" : 0.0,
+                "page_views_total_log" : 7.787902559391432
+              },
+            "columns_name" :
+              [
+                "Recipient Agency",
+                "Month",
+                "Week Beginning Month",
+                "Week Beginning Year",
+                "Year",
+                "Week Beginning Date",
+                "Date",
+                "Amount Collected",
+                "Location"
+              ],
+            "columns_field_name" :
+              [
+                "recipient_agency",
+                "month",
+                "week_beginning_month",
+                "week_beginning_year",
+                "year",
+                "week_beginning_date",
+                "date",
+                "amount_collected",
+                "location"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Calendar date",
+                "Calendar date",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Food collected was delivered to United Food Bank and/or Midwest Food Bank for distribution to their constituents",
+                "Month of collection",
+                "Month name of first Monday of collection",
+                "Year of first Monday when collection occurred",
+                "Year of collection",
+                "Date of the first Monday of the week when the collection happened",
+                "Actual date of collection",
+                "Number of pounds collected at each location",
+                "Location where food collection drive took place at six (6) geographically distinct locations throughout City of Mesa"
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                {},
+                { "view" : "date" },
+                { "view" : "date" },
+                {},
+                {}
+              ],
+            "download_count" : 103,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-07-08T23:09:46.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Mesa CARES",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Public-Access_Public-Access-Level",
+                  "value" : "Public"
+                },
+                {
+                  "key" : "Terms-of-Use_Terms-of-Use",
+                  "value" : "https://data.mesaaz.gov/stories/s/2dcd-j2nx/"
+                },
+                {
+                  "key" : "Data-Quality_Max-Expected-Data-Age",
+                  "value" : "0"
+                },
+                { "key" : "Frequency_Publishing", "value" : "Daily" },
+                { "key" : "Frequency_Data-Change", "value" : "Daily" },
+                {
+                  "key" : "Frequency_Scheduled-Data-Update",
+                  "value" : "Manual Update"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "citydata.mesaaz.gov", "license" : "See Terms of Use" },
+        "permalink" : "https://citydata.mesaaz.gov/d/ykrb-n55q",
+        "link" : "https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-City-of-Mesa-Food-Drive/ykrb-n55q",
+        "owner" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          },
+        "creator" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Pounds of food distributed",
+            "id" : "a37a-3hgm",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "",
+            "attribution" : "Food Bank (Second Harvest)",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2014-05-09T17:59:14.000Z",
+            "createdAt" : "2014-04-09T04:43:59.000Z",
+            "metadata_updated_at" : "2014-05-09T17:59:14.000Z",
+            "data_updated_at" : "2014-05-09T17:59:13.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 61,
+                "page_views_last_month" : 93,
+                "page_views_total" : 525,
+                "page_views_last_week_log" : 5.954196310386876,
+                "page_views_last_month_log" : 6.554588851677638,
+                "page_views_total_log" : 9.038918989292304
+              },
+            "columns_name" :
+              [
+                "El Granada",
+                "Half Moon Bay",
+                "Menlo Park",
+                "South San Francisco",
+                "East Palo Alto",
+                "San Mateo",
+                "Millbrae",
+                "Belmont",
+                "YTD Total",
+                "Moss Beach",
+                "FY Year",
+                "Brisbane",
+                "Burlingame",
+                "San Bruno",
+                "Atherton",
+                "Daly City",
+                "Pacifica",
+                "San Carlos",
+                "Redwood City",
+                "Pescadero"
+              ],
+            "columns_field_name" :
+              [
+                "el_granada",
+                "half_moon_bay",
+                "menlo_park",
+                "south_san_francisco",
+                "east_palo_alto",
+                "san_mateo",
+                "millbrae",
+                "belmont",
+                "ytd_total",
+                "moss_beach",
+                "fy_year",
+                "brisbane",
+                "burlingame",
+                "san_bruno",
+                "atherton",
+                "daly_city",
+                "pacifica",
+                "san_carlos",
+                "redwood_city",
+                "pescadero"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Calendar date",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Total Food Distributed to Date",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                {},
+                { "align" : "left" },
+                { "view" : "date", "rdf" : "", "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" }
+              ],
+            "download_count" : 227,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2014-05-09T17:59:14.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                { "key" : "Redaction_Redaction-Complete", "value" : "" },
+                { "key" : "Dimensions_Spatial", "value" : "" },
+                { "key" : "Dimensions_Temporal", "value" : "" },
+                {
+                  "key" : "Departments_Department",
+                  "value" : "Human Services"
+                },
+                { "key" : "Shared-Vision-2025_Category", "value" : "" }
+              ]
+          },
+        "metadata" : { "domain" : "performance.smcgov.org" },
+        "permalink" : "https://performance.smcgov.org/d/a37a-3hgm",
+        "link" : "https://performance.smcgov.org/dataset/Pounds-of-food-distributed/a37a-3hgm",
+        "owner" :
+          {
+            "id" : "hcak-z2k5",
+            "user_type" : "interactive",
+            "display_name" : "maryclaire"
+          },
+        "creator" :
+          {
+            "id" : "hcak-z2k5",
+            "user_type" : "interactive",
+            "display_name" : "maryclaire"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "UFB Food Distribution 2021",
+            "id" : "mf65-6nx7",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "**Data is no longer updated - Program Ended** Information about United Food Bank (UFB) Food Distribution 2021 in partnership with the City of Mesa.",
+            "attribution" : "Parks, Recreation and Community Facilities",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2022-05-10T23:13:26.000Z",
+            "createdAt" : "2021-03-02T19:04:27.000Z",
+            "metadata_updated_at" : "2022-05-10T23:13:26.000Z",
+            "data_updated_at" : "2022-05-10T17:42:11.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 0,
+                "page_views_last_month" : 1,
+                "page_views_total" : 171,
+                "page_views_last_week_log" : 0.0,
+                "page_views_last_month_log" : 1.0,
+                "page_views_total_log" : 7.426264754702098
+              },
+            "columns_name" :
+              [
+                "%  Mesa Residents",
+                "Individuals Served",
+                "Pounds Distributed",
+                "Pounds Per Household",
+                "Meals per Household",
+                "Date",
+                "New Proxy",
+                "Notes",
+                "Meals Distributed",
+                "On File Proxy Pick-up (HH)",
+                "Total Proxies Picked Up (HH)",
+                "Households Served",
+                "Mesa Residents",
+                "Month",
+                "Year",
+                "New Customers",
+                "RowID"
+              ],
+            "columns_field_name" :
+              [
+                "mesa_residents_1",
+                "individuals_served",
+                "pounds_distributed",
+                "pounds_per_household",
+                "meals_per_household",
+                "date",
+                "new_proxy",
+                "notes",
+                "meals_distributed",
+                "on_file_proxy_pick_up_hh",
+                "total_proxies_picked_up_hh",
+                "households_served",
+                "mesa_residents",
+                "month",
+                "year",
+                "new_customers",
+                "rowid"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Calendar date",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                { "precisionStyle" : "percentage", "percentScale" : "1" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 59,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-03-02T19:07:18.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Mesa CARES",
+            "domain_tags" : [],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Public-Access_Public-Access-Level",
+                  "value" : "Public"
+                },
+                {
+                  "key" : "Terms-of-Use_Terms-of-Use",
+                  "value" : "https://data.mesaaz.gov/stories/s/2dcd-j2nx/"
+                },
+                {
+                  "key" : "Data-Quality_Max-Expected-Data-Age",
+                  "value" : "0"
+                },
+                { "key" : "Frequency_Publishing", "value" : "Daily" },
+                { "key" : "Frequency_Data-Change", "value" : "Weekly" },
+                {
+                  "key" : "Frequency_Scheduled-Data-Update",
+                  "value" : "10:42 AM Daily"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "citydata.mesaaz.gov", "license" : "See Terms of Use" },
+        "permalink" : "https://citydata.mesaaz.gov/d/mf65-6nx7",
+        "link" : "https://citydata.mesaaz.gov/Mesa-CARES/UFB-Food-Distribution-2021/mf65-6nx7",
+        "owner" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          },
+        "creator" :
+          {
+            "id" : "pxyu-mdaq",
+            "user_type" : "interactive",
+            "display_name" : "City of Mesa"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "WDFW-Hatchery Programs",
+            "id" : "8d7d-8in5",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "A list of hatchery programs presented in the Salmon Conservation Reporting Engine (SCoRE)",
+            "attribution" : "Washington Department of Fish and Wildlife",
+            "attribution_link" : "http://wdfw.wa.gov/score",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-11-09T08:03:35.000Z",
+            "createdAt" : "2013-07-29T21:58:43.000Z",
+            "metadata_updated_at" : "2025-03-19T01:28:59.000Z",
+            "data_updated_at" : "2026-11-09T08:03:35.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 18,
+                "page_views_last_month" : 99,
+                "page_views_total" : 3151,
+                "page_views_last_week_log" : 4.247927513443585,
+                "page_views_last_month_log" : 6.643856189774725,
+                "page_views_total_log" : 11.622051819456376
+              },
+            "columns_name" :
+              [
+                "Actual Adult Hatchery Produced",
+                "Salmon Recovery Region",
+                "Last Updated",
+                "Actual Adult Hatchery Produced Description",
+                "Integrated PNI Goal Description",
+                "Run",
+                "Integrated PNI Goal",
+                "Net Caught Adult Description",
+                "Life Stage",
+                "Juvenile Produced",
+                "Troll Caught Adult Description",
+                "Adult Where Returning Fish Go Spawning Grounds Percent",
+                "Segrated PHOS Rate ",
+                "Non WA Caught Adult Description",
+                "Cost Per Adult",
+                "Segrated PHOS Goal ",
+                "Segrated PHOS Goal Description",
+                "Adult Where Returning Fish Go Hatchery Description",
+                "Integrated PNI Rate",
+                "Juvenile To Smolt Survival Description",
+                "Adult Returns To Hatchery Broodstock Description",
+                "Adult Returns To Hatchery Broodstock Total",
+                "Adult Returns To Hatchery Wild Broodstock Percent",
+                "Sport Caught Adult",
+                "Adult Returns To Hatchery Wild Broodstock Description",
+                "Adult Returns To Hatchery Excess Description",
+                "Adult Where Returning Fish Go Hatchery Percent",
+                "Non WA Caught Adult",
+                "Sport Caught Adult Description",
+                "PNI Year",
+                "Integrated PNI Rate Description",
+                "Hatchery Program Type",
+                "Lead Entity",
+                "WRIA",
+                "Cost Per Adult Description",
+                "Troll Caught Adult",
+                "Net Caught Adult",
+                "Adult Where Returning Fish Go Harvested Percent",
+                "Adult Returns To Hatchery Excess",
+                "Species",
+                "Goal",
+                "Production Goal",
+                "Segrated PHOS Rate Description",
+                "Adult Where Returning Fish Go Harvested Description",
+                "Adult Where Returning Fish Go Spawning Grounds Description",
+                "County",
+                "Facility Name",
+                "Hatchery Program Name",
+                "Juvenile To Smolt Survival Percent"
+              ],
+            "columns_field_name" :
+              [
+                "actual_adult_hatchery_produced",
+                "salmon_recovery_region",
+                "last_updated",
+                "actual_adult_hatchery_produced_desc",
+                "integrated_pni_goal_desc",
+                "run",
+                "integrated_pni_goal",
+                "net_caught_adult_desc",
+                "life_stage",
+                "juvenile_produced",
+                "troll_caught_adult_desc",
+                "adult_where_returning_fish_go_spawning_grounds_pct",
+                "segrated_phos_rate",
+                "non_wa_caught_adult_desc",
+                "cost_per_adult",
+                "segrated_phos_goal",
+                "segrated_phos_goal_desc",
+                "adult_where_returning_fish_go_hatchery_desc",
+                "integrated_pni_rate",
+                "juvenile_to_smolt_survival_desc",
+                "adult_returns_to_hatchery_broodstock_desc",
+                "adult_returns_to_hatchery_broodstock_total",
+                "adult_returns_to_hatchery_wild_broodstock_pct",
+                "sport_caught_adult",
+                "adult_returns_to_hatchery_wild_broodstock_desc",
+                "adult_returns_to_hatchery_excess_desc",
+                "adult_where_returning_fish_go_hatchery_pct",
+                "non_wa_caught_adult",
+                "sport_caught_adult_desc",
+                "pni_year",
+                "integrated_pni_rate_desc",
+                "hatchery_program_type",
+                "lead_entity",
+                "wria",
+                "cost_per_adult_desc",
+                "troll_caught_adult",
+                "net_caught_adult",
+                "adult_where_returning_fish_go_harvested_pct",
+                "adult_returns_to_hatchery_excess",
+                "species",
+                "goal",
+                "production_goal",
+                "segrated_phos_rate_desc",
+                "adult_where_returning_fish_go_harvested_desc",
+                "adult_where_returning_fish_go_spawning_grounds_desc",
+                "county",
+                "facility_name",
+                "hatchery_program_name",
+                "juvenile_to_smolt_survival_pct"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Text",
+                "Calendar date",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "Total adults returning to Hatchery, Spawning grounds, and harvested in Sport, Commercial Troll and Net, and Non-WA fisheries.",
+                "See: http://www.rco.wa.gov/salmon_recovery/regions/regional_orgs.shtml",
+                "",
+                "",
+                "",
+                "Run timing of the fish.",
+                "Production goal the hatchery plans to produced from WDFW Hatchery Broodstock database. Based on Broodstock Production Goal for 2010-2011.",
+                "",
+                "Life stage of the hatchery release.",
+                "Data from WDFW Hatchery Plants database plant years from 2007-2009.",
+                "",
+                "Based on Coded Wire Tags (CWT), estimates are made of where returning hatchery adults go - back to hatchery, harvested or to the spawning grounds. Numbers here are the percentage of hatchery fish that go back to hatchery, spawning grounds and are harvested. Data source: CWT data for BY 96-01.",
+                "Proportion of natural spawners composed of HORs. Equals HOS/(NOS + HOS).",
+                "",
+                "1. Pro-rating the operating budget across all on-station and off-station production at the hatchery (pounds of production); then prorated by species (pounds of production) on station.\n2. Cost of mass marking was added to pro-rated cost.\n3. Then dividing cost by number of adults produced.\n4. Costs of CWT were not included.",
+                "Production goal the hatchery plans to produced from WDFW Hatchery Broodstock database. Based on Broodstock Production Goal for 2010-2011.",
+                "",
+                "",
+                "Proportionate natural influence on a composite hatchery/natural-origin population. Can also be thought of as the percentage of time the genes of a composite population spend in the natural environment. Equals pNOB/(pNOB + pHOS).",
+                "",
+                "",
+                "Total number of adult male and female fish that are needed to have enough fertilized eggs to meet the hatchery's production goal. (This may be more than needed for just the on-station release).",
+                "Reflects the percent of the fish spawned at the hatchery that are wild fish - unclipped adults that have been produced from the spanwing grounds, not the hatchery. In integrated hatchery programs, there is a goal for the percentage of wild fish that should make up the broodstock.",
+                "Based on Coded Wire Tags (CWT), this is the breakdown of the number of fish harvested by Non-Washington and Washington fisheries. Washington fisheries are further broken down into: Non-Washington Fisheries and Washington fisheries (Sport, Troll* and Net*) Troll and Net fisheries include both Treaty and Non-Treaty harvest.",
+                "",
+                "",
+                "Based on Coded Wire Tags (CWT), estimates are made of where returning hatchery adults go - back to hatchery, harvested or to the spawning grounds. Numbers here are the percentage of hatchery fish that go back to hatchery, spawning grounds and are harvested. Data source: CWT data for BY 96-01.",
+                "Based on Coded Wire Tags (CWT), this is the breakdown of the number of fish harvested by Non-Washington and Washington fisheries. Washington fisheries are further broken down into: Non-Washington Fisheries and Washington fisheries (Sport, Troll* and Net*) Troll and Net fisheries include both Treaty and Non-Treaty harvest.",
+                "",
+                "Year PNI/pHOS was calculated.",
+                "",
+                "Type of the program. Either integrated or segregated.",
+                "See: http://www.rco.wa.gov/salmon_recovery/lead_entities.shtml",
+                "See: http://www.ecy.wa.gov/apps/watersheds/wriapages/",
+                "",
+                "Based on Coded Wire Tags (CWT), this is the breakdown of the number of fish harvested by Non-Washington and Washington fisheries. Washington fisheries are further broken down into: Non-Washington Fisheries and Washington fisheries (Sport, Troll* and Net*) Troll and Net fisheries include both Treaty and Non-Treaty harvest.",
+                "Based on Coded Wire Tags (CWT), this is the breakdown of the number of fish harvested by Non-Washington and Washington fisheries. Washington fisheries are further broken down into: Non-Washington Fisheries and Washington fisheries (Sport, Troll* and Net*) Troll and Net fisheries include both Treaty and Non-Treaty harvest.",
+                "Based on Coded Wire Tags (CWT), estimates are made of where returning hatchery adults go - back to hatchery, harvested or to the spawning grounds. Numbers here are the percentage of hatchery fish that go back to hatchery, spawning grounds and are harvested. Data source: CWT data for BY 96-01.",
+                "Number of adults that returned to the hatchery, but were not needed to meet the hatchery's production goal. These fish are provided to food banks, used in nutrient enhancement programs or provided to the contracted buyer.",
+                "Common name for the species.",
+                "Goal of the hatchery program.",
+                "Production goal the hatchery plans to produced from WDFW Hatchery Broodstock database. Based on Broodstock Production Goal for 2010-2011.",
+                "",
+                "",
+                "",
+                "The county the hatchery is located in.",
+                "The name of the hatchery.",
+                "Name of the hatchery program at the hatchery.",
+                "The percentage of released juveniles that survive and become adults - (includes total harvest, return to the hatchery or the spawning grounds) is presented here."
+              ],
+            "columns_format" :
+              [
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {},
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                }
+              ],
+            "download_count" : 3350,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2019-05-13T23:16:27.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Natural Resources & Environment",
+            "domain_tags" : [ "hatcheries", "wdfw", "salmon" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Temporal_Period-of-Time",
+                  "value" : "Beginning of Data Collection"
+                },
+                { "key" : "Temporal_Posting-Frequency", "value" : "Nightly" }
+              ]
+          },
+        "metadata" : { "domain" : "data.wa.gov" },
+        "permalink" : "https://data.wa.gov/d/8d7d-8in5",
+        "link" : "https://data.wa.gov/Natural-Resources-Environment/WDFW-Hatchery-Programs/8d7d-8in5",
+        "owner" :
+          {
+            "id" : "msq3-adhc",
+            "user_type" : "team",
+            "display_name" : "Washington Department of Fish and Wildlife Data"
+          },
+        "creator" :
+          {
+            "id" : "msq3-adhc",
+            "user_type" : "team",
+            "display_name" : "Washington Department of Fish and Wildlife Data"
+          }
+      }
+    ],
+  "resultSetSize" : 8,
+  "timings" : { "serviceMillis" : 35, "searchMillis" : [ 5, 10 ] },
+  "warnings" : []
+}

@@ -1,0 +1,4980 @@
+{
+  "experiment": "qaoa_20seeds",
+  "timestamp_start_utc": "20261105T060212Z",
+  "timestamp_end_utc": "20261105T111128Z",
+  "versions": {
+    "python": "3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\Omkar\\Desktop\\Hack4Hummanity\\research_revision\\envs\\qaoa_env\\Scripts\\python.exe",
+    "qiskit": "0.45.3",
+    "qiskit_aer": "0.13.3",
+    "qiskit_algorithms": "0.2.2",
+    "qiskit_optimization": "0.6.1",
+    "numpy": "1.26.4"
+  },
+  "instance_sha256": "2ac1d47b6510a8e6300386120c9496d6e4337625dd3d5c6c4bf02232574b7bfc",
+  "exact_optimum": 100.97459492877417,
+  "qaoa_config": {
+    "reps": 2,
+    "maxiter_cobyla": 100,
+    "initial_point_strategy": "uniform random in [0, pi], rng seed=42",
+    "n_runs": 20,
+    "sampler": "qiskit.primitives.Sampler (statevector, no shot noise)"
+  },
+  "statistics": {
+    "n_runs": 20,
+    "n_successful": 20,
+    "n_feasible": 20,
+    "n_infeasible": 0,
+    "n_errors": 0,
+    "optimum_hit_count": 13,
+    "feasibility_rate_pct": 100.0,
+    "obj_min": 99.16170385799596,
+    "obj_max": 100.97459492877417,
+    "obj_mean": 100.64950829063342,
+    "gap_min_pct": 0.0,
+    "gap_max_pct": 1.7953932591232387,
+    "gap_mean_pct": 0.3219489400973255,
+    "runtime_min_sec": 87.375,
+    "runtime_max_sec": 15623.578000000009,
+    "runtime_mean_sec": 927.8108999999997,
+    "total_experiment_sec": 18556.217999999993
+  },
+  "runs": [
+    {
+      "run_index": 0,
+      "initial_point": [
+        2.4314546363447995,
+        1.378777282143998,
+        2.6973649175810768,
+        2.190846276941291
+      ],
+      "algorithm_globals_seed": 0,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 50,
+      "wall_sec": 113.76500000001397,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 60.365553900006844
+        },
+        {
+          "evaluation": 2,
+          "fval": -76.84287562621279
+        },
+        {
+          "evaluation": 3,
+          "fval": 424.78539563997606
+        },
+        {
+          "evaluation": 4,
+          "fval": -83.4447419206992
+        },
+        {
+          "evaluation": 5,
+          "fval": 4.8509259644793135
+        },
+        {
+          "evaluation": 6,
+          "fval": -35.32758920740165
+        },
+        {
+          "evaluation": 7,
+          "fval": -2.8585848791083475
+        },
+        {
+          "evaluation": 8,
+          "fval": 339.3331178707795
+        },
+        {
+          "evaluation": 9,
+          "fval": -11.609614215971144
+        },
+        {
+          "evaluation": 10,
+          "fval": -293.6626043047702
+        },
+        {
+          "evaluation": 11,
+          "fval": 236.69986061466912
+        },
+        {
+          "evaluation": 12,
+          "fval": -141.98321977282558
+        },
+        {
+          "evaluation": 13,
+          "fval": -106.0661439174471
+        },
+        {
+          "evaluation": 14,
+          "fval": 541.8228977150618
+        },
+        {
+          "evaluation": 15,
+          "fval": -142.25910950383255
+        },
+        {
+          "evaluation": 16,
+          "fval": 416.2657221382396
+        },
+        {
+          "evaluation": 17,
+          "fval": 864.884774475533
+        },
+        {
+          "evaluation": 18,
+          "fval": -358.06066060996824
+        },
+        {
+          "evaluation": 19,
+          "fval": -259.7491698335818
+        },
+        {
+          "evaluation": 20,
+          "fval": -124.42808022918008
+        },
+        {
+          "evaluation": 21,
+          "fval": -233.24863077056327
+        },
+        {
+          "evaluation": 22,
+          "fval": 518.5783872942226
+        },
+        {
+          "evaluation": 23,
+          "fval": -2.549435954179762
+        },
+        {
+          "evaluation": 24,
+          "fval": 668.0277494112245
+        },
+        {
+          "evaluation": 25,
+          "fval": -280.1063663669325
+        },
+        {
+          "evaluation": 26,
+          "fval": -64.06638721670954
+        },
+        {
+          "evaluation": 27,
+          "fval": 179.70064488629595
+        },
+        {
+          "evaluation": 28,
+          "fval": -353.3475197559468
+        },
+        {
+          "evaluation": 29,
+          "fval": -385.1874686015447
+        },
+        {
+          "evaluation": 30,
+          "fval": -374.7914928873488
+        },
+        {
+          "evaluation": 31,
+          "fval": -226.07200920826625
+        },
+        {
+          "evaluation": 32,
+          "fval": -395.5593194828908
+        },
+        {
+          "evaluation": 33,
+          "fval": -451.2473179972848
+        },
+        {
+          "evaluation": 34,
+          "fval": -319.8815304667743
+        },
+        {
+          "evaluation": 35,
+          "fval": -389.31710359406276
+        },
+        {
+          "evaluation": 36,
+          "fval": -496.2202031924844
+        },
+        {
+          "evaluation": 37,
+          "fval": -517.5251840659243
+        },
+        {
+          "evaluation": 38,
+          "fval": -531.778761551143
+        },
+        {
+          "evaluation": 39,
+          "fval": -488.93923790665275
+        },
+        {
+          "evaluation": 40,
+          "fval": -532.5450542661933
+        },
+        {
+          "evaluation": 41,
+          "fval": -522.9647760086712
+        },
+        {
+          "evaluation": 42,
+          "fval": -523.3479778604707
+        },
+        {
+          "evaluation": 43,
+          "fval": -530.3055770760647
+        },
+        {
+          "evaluation": 44,
+          "fval": -532.7007430797329
+        },
+        {
+          "evaluation": 45,
+          "fval": -535.2439373983038
+        },
+        {
+          "evaluation": 46,
+          "fval": -535.681707860134
+        },
+        {
+          "evaluation": 47,
+          "fval": -535.7175468044304
+        },
+        {
+          "evaluation": 48,
+          "fval": -534.9349654563348
+        },
+        {
+          "evaluation": 49,
+          "fval": -535.7129774571323
+        },
+        {
+          "evaluation": 50,
+          "fval": -535.3884524431706
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 1,
+      "initial_point": [
+        0.29586686425840997,
+        3.06500801258003,
+        2.391190896128417,
+        2.4694938467072425
+      ],
+      "algorithm_globals_seed": 1,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 53,
+      "wall_sec": 191.92199999999139,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 438.3108987351553
+        },
+        {
+          "evaluation": 2,
+          "fval": 333.6565850040585
+        },
+        {
+          "evaluation": 3,
+          "fval": 1745.9356058290962
+        },
+        {
+          "evaluation": 4,
+          "fval": 1.7398383231777965
+        },
+        {
+          "evaluation": 5,
+          "fval": 19.931766509766895
+        },
+        {
+          "evaluation": 6,
+          "fval": 960.6816876014511
+        },
+        {
+          "evaluation": 7,
+          "fval": 70.88415137264525
+        },
+        {
+          "evaluation": 8,
+          "fval": -107.42044321186275
+        },
+        {
+          "evaluation": 9,
+          "fval": 14.124994803725494
+        },
+        {
+          "evaluation": 10,
+          "fval": -102.6477366821485
+        },
+        {
+          "evaluation": 11,
+          "fval": 34.58102515777763
+        },
+        {
+          "evaluation": 12,
+          "fval": -12.045614075148995
+        },
+        {
+          "evaluation": 13,
+          "fval": 1.3850612423594952
+        },
+        {
+          "evaluation": 14,
+          "fval": 242.45190906475406
+        },
+        {
+          "evaluation": 15,
+          "fval": 198.2418900303006
+        },
+        {
+          "evaluation": 16,
+          "fval": 5.530826528422227
+        },
+        {
+          "evaluation": 17,
+          "fval": 86.56568286954442
+        },
+        {
+          "evaluation": 18,
+          "fval": -1.0854756690566267
+        },
+        {
+          "evaluation": 19,
+          "fval": 5.717406916279371
+        },
+        {
+          "evaluation": 20,
+          "fval": 230.57188833595424
+        },
+        {
+          "evaluation": 21,
+          "fval": 64.96795479500956
+        },
+        {
+          "evaluation": 22,
+          "fval": -68.77377783002758
+        },
+        {
+          "evaluation": 23,
+          "fval": 121.76025939457293
+        },
+        {
+          "evaluation": 24,
+          "fval": -172.04909717773822
+        },
+        {
+          "evaluation": 25,
+          "fval": -108.7632361091108
+        },
+        {
+          "evaluation": 26,
+          "fval": -140.15119434922875
+        },
+        {
+          "evaluation": 27,
+          "fval": -68.58753853985547
+        },
+        {
+          "evaluation": 28,
+          "fval": -78.1857708660742
+        },
+        {
+          "evaluation": 29,
+          "fval": 175.1975200170068
+        },
+        {
+          "evaluation": 30,
+          "fval": -90.73932472097445
+        },
+        {
+          "evaluation": 31,
+          "fval": -170.44746612132124
+        },
+        {
+          "evaluation": 32,
+          "fval": -158.26596020323518
+        },
+        {
+          "evaluation": 33,
+          "fval": -149.4289400701186
+        },
+        {
+          "evaluation": 34,
+          "fval": -176.7087415891998
+        },
+        {
+          "evaluation": 35,
+          "fval": -170.2074808663438
+        },
+        {
+          "evaluation": 36,
+          "fval": -182.0372240550337
+        },
+        {
+          "evaluation": 37,
+          "fval": -176.52082186422783
+        },
+        {
+          "evaluation": 38,
+          "fval": -181.9182744663954
+        },
+        {
+          "evaluation": 39,
+          "fval": -174.5121497069878
+        },
+        {
+          "evaluation": 40,
+          "fval": -176.05354669057004
+        },
+        {
+          "evaluation": 41,
+          "fval": -181.00551250819177
+        },
+        {
+          "evaluation": 42,
+          "fval": -181.770272360048
+        },
+        {
+          "evaluation": 43,
+          "fval": -181.88755298908362
+        },
+        {
+          "evaluation": 44,
+          "fval": -181.65975750141203
+        },
+        {
+          "evaluation": 45,
+          "fval": -182.08117530218834
+        },
+        {
+          "evaluation": 46,
+          "fval": -182.26282054199837
+        },
+        {
+          "evaluation": 47,
+          "fval": -182.50981416139555
+        },
+        {
+          "evaluation": 48,
+          "fval": -182.5918134737923
+        },
+        {
+          "evaluation": 49,
+          "fval": -182.61470437635887
+        },
+        {
+          "evaluation": 50,
+          "fval": -182.4132412136878
+        },
+        {
+          "evaluation": 51,
+          "fval": -182.42889661315917
+        },
+        {
+          "evaluation": 52,
+          "fval": -182.83260766929612
+        },
+        {
+          "evaluation": 53,
+          "fval": -182.68624329870963
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 2,
+      "initial_point": [
+        0.4024808472381962,
+        1.4149291537728625,
+        1.1648963488946873,
+        2.911518080570994
+      ],
+      "algorithm_globals_seed": 2,
+      "success": true,
+      "raw_fval": -100.36615826040983,
+      "sign_corrected_obj": 100.36615826040983,
+      "reeval_obj": 100.36615826040983,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 0,
+        "x_SRC_PUN_02_NGO_PUN_02": 1,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 0,
+        "x_SRC_PUN_03_NGO_PUN_02": 1,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.6025641091142927,
+      "cobyla_evaluations": 54,
+      "wall_sec": 167.75,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -156.63463232727852
+        },
+        {
+          "evaluation": 2,
+          "fval": -33.75820659370126
+        },
+        {
+          "evaluation": 3,
+          "fval": -564.8730176680066
+        },
+        {
+          "evaluation": 4,
+          "fval": 343.0039977462148
+        },
+        {
+          "evaluation": 5,
+          "fval": 813.3779646208916
+        },
+        {
+          "evaluation": 6,
+          "fval": 40.06207761583425
+        },
+        {
+          "evaluation": 7,
+          "fval": 224.07230109807355
+        },
+        {
+          "evaluation": 8,
+          "fval": -202.77743974052547
+        },
+        {
+          "evaluation": 9,
+          "fval": 191.10081063535566
+        },
+        {
+          "evaluation": 10,
+          "fval": -63.98495597265307
+        },
+        {
+          "evaluation": 11,
+          "fval": -399.9242511380766
+        },
+        {
+          "evaluation": 12,
+          "fval": 87.5771253628283
+        },
+        {
+          "evaluation": 13,
+          "fval": 116.22868731984191
+        },
+        {
+          "evaluation": 14,
+          "fval": 588.06151951124
+        },
+        {
+          "evaluation": 15,
+          "fval": 626.230317604433
+        },
+        {
+          "evaluation": 16,
+          "fval": -67.47035906600495
+        },
+        {
+          "evaluation": 17,
+          "fval": -268.3583841397831
+        },
+        {
+          "evaluation": 18,
+          "fval": 221.75581677997405
+        },
+        {
+          "evaluation": 19,
+          "fval": 417.81383070627936
+        },
+        {
+          "evaluation": 20,
+          "fval": 13.319443048521167
+        },
+        {
+          "evaluation": 21,
+          "fval": 2.428476447251506
+        },
+        {
+          "evaluation": 22,
+          "fval": 886.6078582763034
+        },
+        {
+          "evaluation": 23,
+          "fval": -154.1344648522822
+        },
+        {
+          "evaluation": 24,
+          "fval": -444.63672542129945
+        },
+        {
+          "evaluation": 25,
+          "fval": -340.99495597061565
+        },
+        {
+          "evaluation": 26,
+          "fval": 1050.7125104752427
+        },
+        {
+          "evaluation": 27,
+          "fval": -234.7151081175419
+        },
+        {
+          "evaluation": 28,
+          "fval": -233.02208264878135
+        },
+        {
+          "evaluation": 29,
+          "fval": -552.1211549881098
+        },
+        {
+          "evaluation": 30,
+          "fval": -465.16937599121826
+        },
+        {
+          "evaluation": 31,
+          "fval": -506.7089107955647
+        },
+        {
+          "evaluation": 32,
+          "fval": -574.693361265336
+        },
+        {
+          "evaluation": 33,
+          "fval": -536.2118742756751
+        },
+        {
+          "evaluation": 34,
+          "fval": -613.5415173625865
+        },
+        {
+          "evaluation": 35,
+          "fval": -619.622159803052
+        },
+        {
+          "evaluation": 36,
+          "fval": -602.8040628144502
+        },
+        {
+          "evaluation": 37,
+          "fval": -617.857864994632
+        },
+        {
+          "evaluation": 38,
+          "fval": -651.8954249828483
+        },
+        {
+          "evaluation": 39,
+          "fval": -681.3515409153819
+        },
+        {
+          "evaluation": 40,
+          "fval": -697.3109013513815
+        },
+        {
+          "evaluation": 41,
+          "fval": -719.210283636792
+        },
+        {
+          "evaluation": 42,
+          "fval": -732.468510242312
+        },
+        {
+          "evaluation": 43,
+          "fval": -737.5137249333628
+        },
+        {
+          "evaluation": 44,
+          "fval": -742.5118662852431
+        },
+        {
+          "evaluation": 45,
+          "fval": -753.5654449459121
+        },
+        {
+          "evaluation": 46,
+          "fval": -758.855010138641
+        },
+        {
+          "evaluation": 47,
+          "fval": -760.739084361005
+        },
+        {
+          "evaluation": 48,
+          "fval": -735.3041214999415
+        },
+        {
+          "evaluation": 49,
+          "fval": -761.3935047888226
+        },
+        {
+          "evaluation": 50,
+          "fval": -743.3480375065294
+        },
+        {
+          "evaluation": 51,
+          "fval": -760.1690058412502
+        },
+        {
+          "evaluation": 52,
+          "fval": -761.4841742424228
+        },
+        {
+          "evaluation": 53,
+          "fval": -758.7802793934809
+        },
+        {
+          "evaluation": 54,
+          "fval": -758.8780477462677
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 3,
+      "initial_point": [
+        2.0227619311481257,
+        2.584781839907326,
+        1.3930267895333472,
+        0.71389149897019
+      ],
+      "algorithm_globals_seed": 3,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 54,
+      "wall_sec": 173.23399999999674,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 23.878665773880535
+        },
+        {
+          "evaluation": 2,
+          "fval": 24.195484862403948
+        },
+        {
+          "evaluation": 3,
+          "fval": 66.47583349252358
+        },
+        {
+          "evaluation": 4,
+          "fval": 241.05082178098723
+        },
+        {
+          "evaluation": 5,
+          "fval": -57.858378017522135
+        },
+        {
+          "evaluation": 6,
+          "fval": 329.22988737669414
+        },
+        {
+          "evaluation": 7,
+          "fval": -156.72249750094383
+        },
+        {
+          "evaluation": 8,
+          "fval": -10.138023512048692
+        },
+        {
+          "evaluation": 9,
+          "fval": 90.62094366428883
+        },
+        {
+          "evaluation": 10,
+          "fval": 344.3854183111911
+        },
+        {
+          "evaluation": 11,
+          "fval": -415.0496318675309
+        },
+        {
+          "evaluation": 12,
+          "fval": 512.9593737414041
+        },
+        {
+          "evaluation": 13,
+          "fval": 431.16827193302026
+        },
+        {
+          "evaluation": 14,
+          "fval": 607.1259151113601
+        },
+        {
+          "evaluation": 15,
+          "fval": 700.3066800471206
+        },
+        {
+          "evaluation": 16,
+          "fval": 266.73943361243204
+        },
+        {
+          "evaluation": 17,
+          "fval": 733.4129615907935
+        },
+        {
+          "evaluation": 18,
+          "fval": 829.313575668433
+        },
+        {
+          "evaluation": 19,
+          "fval": 924.6489324905904
+        },
+        {
+          "evaluation": 20,
+          "fval": -805.4990326141875
+        },
+        {
+          "evaluation": 21,
+          "fval": 1978.6199621320925
+        },
+        {
+          "evaluation": 22,
+          "fval": 552.0935940807217
+        },
+        {
+          "evaluation": 23,
+          "fval": 647.17467517995
+        },
+        {
+          "evaluation": 24,
+          "fval": 1122.7051912029754
+        },
+        {
+          "evaluation": 25,
+          "fval": 601.465525025823
+        },
+        {
+          "evaluation": 26,
+          "fval": -303.2976483161482
+        },
+        {
+          "evaluation": 27,
+          "fval": -319.2281492434016
+        },
+        {
+          "evaluation": 28,
+          "fval": 494.55105596080284
+        },
+        {
+          "evaluation": 29,
+          "fval": 1885.6274893232544
+        },
+        {
+          "evaluation": 30,
+          "fval": 252.5418452131639
+        },
+        {
+          "evaluation": 31,
+          "fval": -131.92283778322565
+        },
+        {
+          "evaluation": 32,
+          "fval": -886.8487265423908
+        },
+        {
+          "evaluation": 33,
+          "fval": -873.9880031921259
+        },
+        {
+          "evaluation": 34,
+          "fval": -445.5606229545327
+        },
+        {
+          "evaluation": 35,
+          "fval": -725.3123307328093
+        },
+        {
+          "evaluation": 36,
+          "fval": -742.5883971841254
+        },
+        {
+          "evaluation": 37,
+          "fval": -836.5101103046987
+        },
+        {
+          "evaluation": 38,
+          "fval": -858.734434530169
+        },
+        {
+          "evaluation": 39,
+          "fval": -842.1014627143808
+        },
+        {
+          "evaluation": 40,
+          "fval": -873.6847503392515
+        },
+        {
+          "evaluation": 41,
+          "fval": -912.8463703346351
+        },
+        {
+          "evaluation": 42,
+          "fval": -933.7894320102278
+        },
+        {
+          "evaluation": 43,
+          "fval": -951.3171923165529
+        },
+        {
+          "evaluation": 44,
+          "fval": -937.2346427706811
+        },
+        {
+          "evaluation": 45,
+          "fval": -942.8878294737895
+        },
+        {
+          "evaluation": 46,
+          "fval": -959.1406744053295
+        },
+        {
+          "evaluation": 47,
+          "fval": -956.608750352745
+        },
+        {
+          "evaluation": 48,
+          "fval": -925.0769085750355
+        },
+        {
+          "evaluation": 49,
+          "fval": -964.2559974685933
+        },
+        {
+          "evaluation": 50,
+          "fval": -966.6966944962714
+        },
+        {
+          "evaluation": 51,
+          "fval": -966.8449811615538
+        },
+        {
+          "evaluation": 52,
+          "fval": -967.6236122377801
+        },
+        {
+          "evaluation": 53,
+          "fval": -966.5337319851076
+        },
+        {
+          "evaluation": 54,
+          "fval": -967.3799764342618
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 4,
+      "initial_point": [
+        1.7422794926816068,
+        0.20048782294913559,
+        2.6000800098138064,
+        1.98443223581609
+      ],
+      "algorithm_globals_seed": 4,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 43,
+      "wall_sec": 153.96900000001187,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 51.08234621485355
+        },
+        {
+          "evaluation": 2,
+          "fval": 98.80390379548568
+        },
+        {
+          "evaluation": 3,
+          "fval": -45.46419519846069
+        },
+        {
+          "evaluation": 4,
+          "fval": 152.4808607839239
+        },
+        {
+          "evaluation": 5,
+          "fval": -245.2312452628608
+        },
+        {
+          "evaluation": 6,
+          "fval": 8.282633030496987
+        },
+        {
+          "evaluation": 7,
+          "fval": 20.200448227683136
+        },
+        {
+          "evaluation": 8,
+          "fval": -48.77088411287667
+        },
+        {
+          "evaluation": 9,
+          "fval": -132.65611364075042
+        },
+        {
+          "evaluation": 10,
+          "fval": 52.28563132804351
+        },
+        {
+          "evaluation": 11,
+          "fval": 729.5869713643395
+        },
+        {
+          "evaluation": 12,
+          "fval": 472.96847267945657
+        },
+        {
+          "evaluation": 13,
+          "fval": -74.0995408415094
+        },
+        {
+          "evaluation": 14,
+          "fval": -69.67234636143219
+        },
+        {
+          "evaluation": 15,
+          "fval": 171.3069392069727
+        },
+        {
+          "evaluation": 16,
+          "fval": -47.21663143538833
+        },
+        {
+          "evaluation": 17,
+          "fval": 486.9868266181633
+        },
+        {
+          "evaluation": 18,
+          "fval": 363.73541410279574
+        },
+        {
+          "evaluation": 19,
+          "fval": -83.86260738532944
+        },
+        {
+          "evaluation": 20,
+          "fval": 223.99968796295346
+        },
+        {
+          "evaluation": 21,
+          "fval": 261.93982371411425
+        },
+        {
+          "evaluation": 22,
+          "fval": 43.46553599017555
+        },
+        {
+          "evaluation": 23,
+          "fval": -65.43968571477659
+        },
+        {
+          "evaluation": 24,
+          "fval": 351.72189381624
+        },
+        {
+          "evaluation": 25,
+          "fval": 720.4557911638086
+        },
+        {
+          "evaluation": 26,
+          "fval": 50.880080657022184
+        },
+        {
+          "evaluation": 27,
+          "fval": -280.8072854003238
+        },
+        {
+          "evaluation": 28,
+          "fval": -177.35421138841065
+        },
+        {
+          "evaluation": 29,
+          "fval": -206.4993791233654
+        },
+        {
+          "evaluation": 30,
+          "fval": -288.324991036418
+        },
+        {
+          "evaluation": 31,
+          "fval": -219.06001345080367
+        },
+        {
+          "evaluation": 32,
+          "fval": -291.77403920087704
+        },
+        {
+          "evaluation": 33,
+          "fval": -290.2277216022533
+        },
+        {
+          "evaluation": 34,
+          "fval": -295.4903297044629
+        },
+        {
+          "evaluation": 35,
+          "fval": -258.00935498784867
+        },
+        {
+          "evaluation": 36,
+          "fval": -293.0927287550699
+        },
+        {
+          "evaluation": 37,
+          "fval": -294.22017264098014
+        },
+        {
+          "evaluation": 38,
+          "fval": -297.1216142691308
+        },
+        {
+          "evaluation": 39,
+          "fval": -296.524056056772
+        },
+        {
+          "evaluation": 40,
+          "fval": -296.557015185537
+        },
+        {
+          "evaluation": 41,
+          "fval": -296.3388175590369
+        },
+        {
+          "evaluation": 42,
+          "fval": -297.15865045365996
+        },
+        {
+          "evaluation": 43,
+          "fval": -296.37326295178957
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 5,
+      "initial_point": [
+        2.381602875028699,
+        1.1137761769836036,
+        3.0495377822931538,
+        2.8058227535116944
+      ],
+      "algorithm_globals_seed": 5,
+      "success": true,
+      "raw_fval": -99.4698236200761,
+      "sign_corrected_obj": 99.4698236200761,
+      "reeval_obj": 99.4698236200761,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 0,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 1,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 1.4902474327918909,
+      "cobyla_evaluations": 43,
+      "wall_sec": 129.39099999997416,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -111.30914069636825
+        },
+        {
+          "evaluation": 2,
+          "fval": -178.85065585202165
+        },
+        {
+          "evaluation": 3,
+          "fval": 145.62789381043703
+        },
+        {
+          "evaluation": 4,
+          "fval": -122.318778755362
+        },
+        {
+          "evaluation": 5,
+          "fval": 350.33943842559256
+        },
+        {
+          "evaluation": 6,
+          "fval": 441.903494362888
+        },
+        {
+          "evaluation": 7,
+          "fval": -123.05445758745903
+        },
+        {
+          "evaluation": 8,
+          "fval": 3.8653564485103455
+        },
+        {
+          "evaluation": 9,
+          "fval": -340.1960715077505
+        },
+        {
+          "evaluation": 10,
+          "fval": 142.01823216757663
+        },
+        {
+          "evaluation": 11,
+          "fval": 141.1557427423473
+        },
+        {
+          "evaluation": 12,
+          "fval": -52.26915651486025
+        },
+        {
+          "evaluation": 13,
+          "fval": -14.87899312118866
+        },
+        {
+          "evaluation": 14,
+          "fval": -115.35661246054151
+        },
+        {
+          "evaluation": 15,
+          "fval": -110.83740225001199
+        },
+        {
+          "evaluation": 16,
+          "fval": 28.173513917125998
+        },
+        {
+          "evaluation": 17,
+          "fval": -114.26283436497265
+        },
+        {
+          "evaluation": 18,
+          "fval": -586.3290817219065
+        },
+        {
+          "evaluation": 19,
+          "fval": -154.1800312995523
+        },
+        {
+          "evaluation": 20,
+          "fval": -251.74535863788202
+        },
+        {
+          "evaluation": 21,
+          "fval": 284.9011486322993
+        },
+        {
+          "evaluation": 22,
+          "fval": -81.00080278345159
+        },
+        {
+          "evaluation": 23,
+          "fval": -352.5333018887419
+        },
+        {
+          "evaluation": 24,
+          "fval": -365.04660224022837
+        },
+        {
+          "evaluation": 25,
+          "fval": -640.5682957431815
+        },
+        {
+          "evaluation": 26,
+          "fval": -379.9654630512013
+        },
+        {
+          "evaluation": 27,
+          "fval": -671.8011743085872
+        },
+        {
+          "evaluation": 28,
+          "fval": -560.4131290639266
+        },
+        {
+          "evaluation": 29,
+          "fval": -758.7915570044128
+        },
+        {
+          "evaluation": 30,
+          "fval": -780.6355833993332
+        },
+        {
+          "evaluation": 31,
+          "fval": -752.7363818602429
+        },
+        {
+          "evaluation": 32,
+          "fval": -775.5567484222609
+        },
+        {
+          "evaluation": 33,
+          "fval": -756.0266398397875
+        },
+        {
+          "evaluation": 34,
+          "fval": -759.9879159373435
+        },
+        {
+          "evaluation": 35,
+          "fval": -781.2168655448575
+        },
+        {
+          "evaluation": 36,
+          "fval": -782.450189176537
+        },
+        {
+          "evaluation": 37,
+          "fval": -782.0221441115541
+        },
+        {
+          "evaluation": 38,
+          "fval": -777.3288377311814
+        },
+        {
+          "evaluation": 39,
+          "fval": -782.5330057147864
+        },
+        {
+          "evaluation": 40,
+          "fval": -780.142425629353
+        },
+        {
+          "evaluation": 41,
+          "fval": -781.568431247667
+        },
+        {
+          "evaluation": 42,
+          "fval": -782.1360083741178
+        },
+        {
+          "evaluation": 43,
+          "fval": -782.4608095474296
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 6,
+      "initial_point": [
+        2.4453638760824625,
+        0.6114755346919513,
+        1.466247276584905,
+        0.13761358879672583
+      ],
+      "algorithm_globals_seed": 6,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 47,
+      "wall_sec": 139.31200000000536,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -120.09138576281201
+        },
+        {
+          "evaluation": 2,
+          "fval": 100.99630225850667
+        },
+        {
+          "evaluation": 3,
+          "fval": 595.1408528315405
+        },
+        {
+          "evaluation": 4,
+          "fval": 21.67831349487957
+        },
+        {
+          "evaluation": 5,
+          "fval": -3.866870186187479
+        },
+        {
+          "evaluation": 6,
+          "fval": 403.1209962724675
+        },
+        {
+          "evaluation": 7,
+          "fval": 453.89527266704664
+        },
+        {
+          "evaluation": 8,
+          "fval": -296.59980331613036
+        },
+        {
+          "evaluation": 9,
+          "fval": -78.26648318279447
+        },
+        {
+          "evaluation": 10,
+          "fval": -43.277605865154975
+        },
+        {
+          "evaluation": 11,
+          "fval": 241.73697132850953
+        },
+        {
+          "evaluation": 12,
+          "fval": -45.31249832359825
+        },
+        {
+          "evaluation": 13,
+          "fval": 127.51841514635389
+        },
+        {
+          "evaluation": 14,
+          "fval": 272.6873646737202
+        },
+        {
+          "evaluation": 15,
+          "fval": -367.3164016262385
+        },
+        {
+          "evaluation": 16,
+          "fval": 27.2725936723032
+        },
+        {
+          "evaluation": 17,
+          "fval": 144.9156191995408
+        },
+        {
+          "evaluation": 18,
+          "fval": -257.0870716882004
+        },
+        {
+          "evaluation": 19,
+          "fval": 71.00779975586117
+        },
+        {
+          "evaluation": 20,
+          "fval": 159.40688642765977
+        },
+        {
+          "evaluation": 21,
+          "fval": 132.69557866622807
+        },
+        {
+          "evaluation": 22,
+          "fval": -277.74227775698745
+        },
+        {
+          "evaluation": 23,
+          "fval": -125.11442773112474
+        },
+        {
+          "evaluation": 24,
+          "fval": 141.3442533681979
+        },
+        {
+          "evaluation": 25,
+          "fval": 126.63475449755968
+        },
+        {
+          "evaluation": 26,
+          "fval": -486.5833587356416
+        },
+        {
+          "evaluation": 27,
+          "fval": -186.98382495070027
+        },
+        {
+          "evaluation": 28,
+          "fval": -480.2361791013286
+        },
+        {
+          "evaluation": 29,
+          "fval": -269.9425293321265
+        },
+        {
+          "evaluation": 30,
+          "fval": -128.21939852298362
+        },
+        {
+          "evaluation": 31,
+          "fval": -497.1732385692818
+        },
+        {
+          "evaluation": 32,
+          "fval": -429.5128675848517
+        },
+        {
+          "evaluation": 33,
+          "fval": -468.1645908611879
+        },
+        {
+          "evaluation": 34,
+          "fval": -508.514571887354
+        },
+        {
+          "evaluation": 35,
+          "fval": -471.1028741824448
+        },
+        {
+          "evaluation": 36,
+          "fval": -511.0443452020453
+        },
+        {
+          "evaluation": 37,
+          "fval": -506.80793860978537
+        },
+        {
+          "evaluation": 38,
+          "fval": -513.9391845983597
+        },
+        {
+          "evaluation": 39,
+          "fval": -458.2889547842986
+        },
+        {
+          "evaluation": 40,
+          "fval": -515.1035342280315
+        },
+        {
+          "evaluation": 41,
+          "fval": -514.1883219463676
+        },
+        {
+          "evaluation": 42,
+          "fval": -507.0600389577375
+        },
+        {
+          "evaluation": 43,
+          "fval": -514.8425228549179
+        },
+        {
+          "evaluation": 44,
+          "fval": -512.2568619196297
+        },
+        {
+          "evaluation": 45,
+          "fval": -517.9911805317447
+        },
+        {
+          "evaluation": 46,
+          "fval": -517.7141611424134
+        },
+        {
+          "evaluation": 47,
+          "fval": -517.5473159619182
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 7,
+      "initial_point": [
+        0.4847147348055089,
+        2.1458615735486934,
+        2.3397393176716945,
+        3.0395214676919404
+      ],
+      "algorithm_globals_seed": 7,
+      "success": true,
+      "raw_fval": -99.16170385799596,
+      "sign_corrected_obj": 99.16170385799596,
+      "reeval_obj": 99.16170385799596,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 0,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 1,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 0,
+        "x_SRC_PUN_03_NGO_PUN_02": 1,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 1.7953932591232387,
+      "cobyla_evaluations": 41,
+      "wall_sec": 119.5,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 64.54742419957374
+        },
+        {
+          "evaluation": 2,
+          "fval": -6.6681702060277885
+        },
+        {
+          "evaluation": 3,
+          "fval": 6.299545808419371
+        },
+        {
+          "evaluation": 4,
+          "fval": 320.19070660392606
+        },
+        {
+          "evaluation": 5,
+          "fval": 34.37422224618578
+        },
+        {
+          "evaluation": 6,
+          "fval": 193.14789619794846
+        },
+        {
+          "evaluation": 7,
+          "fval": 622.3023653382116
+        },
+        {
+          "evaluation": 8,
+          "fval": -93.34540789836693
+        },
+        {
+          "evaluation": 9,
+          "fval": 469.8728261791396
+        },
+        {
+          "evaluation": 10,
+          "fval": 99.13730895633928
+        },
+        {
+          "evaluation": 11,
+          "fval": 15.874588900883392
+        },
+        {
+          "evaluation": 12,
+          "fval": 121.82613838464803
+        },
+        {
+          "evaluation": 13,
+          "fval": 120.2800631836293
+        },
+        {
+          "evaluation": 14,
+          "fval": 572.7172800542287
+        },
+        {
+          "evaluation": 15,
+          "fval": 277.00573835550716
+        },
+        {
+          "evaluation": 16,
+          "fval": 438.6628694202849
+        },
+        {
+          "evaluation": 17,
+          "fval": 379.9347274507914
+        },
+        {
+          "evaluation": 18,
+          "fval": 117.96379982260375
+        },
+        {
+          "evaluation": 19,
+          "fval": 159.28869963330243
+        },
+        {
+          "evaluation": 20,
+          "fval": 1272.1316278398308
+        },
+        {
+          "evaluation": 21,
+          "fval": 394.66409072679295
+        },
+        {
+          "evaluation": 22,
+          "fval": 209.50567396869215
+        },
+        {
+          "evaluation": 23,
+          "fval": 60.60244169506636
+        },
+        {
+          "evaluation": 24,
+          "fval": 75.12048703205795
+        },
+        {
+          "evaluation": 25,
+          "fval": 216.30463992392876
+        },
+        {
+          "evaluation": 26,
+          "fval": 633.6304718988342
+        },
+        {
+          "evaluation": 27,
+          "fval": 161.17836169197665
+        },
+        {
+          "evaluation": 28,
+          "fval": -90.28755106711408
+        },
+        {
+          "evaluation": 29,
+          "fval": -49.264927045191456
+        },
+        {
+          "evaluation": 30,
+          "fval": 84.1499150693082
+        },
+        {
+          "evaluation": 31,
+          "fval": 48.72378107068724
+        },
+        {
+          "evaluation": 32,
+          "fval": -89.11883081880757
+        },
+        {
+          "evaluation": 33,
+          "fval": -79.47821026277603
+        },
+        {
+          "evaluation": 34,
+          "fval": -71.52801464029292
+        },
+        {
+          "evaluation": 35,
+          "fval": -93.64642481711745
+        },
+        {
+          "evaluation": 36,
+          "fval": -87.1431224105835
+        },
+        {
+          "evaluation": 37,
+          "fval": -94.8125246806145
+        },
+        {
+          "evaluation": 38,
+          "fval": -94.66455773774477
+        },
+        {
+          "evaluation": 39,
+          "fval": -89.30563254494425
+        },
+        {
+          "evaluation": 40,
+          "fval": -96.4895525111985
+        },
+        {
+          "evaluation": 41,
+          "fval": -94.59201203274178
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 8,
+      "initial_point": [
+        1.0236105514800815,
+        1.1638334909301784,
+        1.4751530871544736,
+        0.5952418297648656
+      ],
+      "algorithm_globals_seed": 8,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 41,
+      "wall_sec": 146.68799999999464,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -33.33393343408957
+        },
+        {
+          "evaluation": 2,
+          "fval": 154.48811156313732
+        },
+        {
+          "evaluation": 3,
+          "fval": 98.50705438507265
+        },
+        {
+          "evaluation": 4,
+          "fval": -222.003658602389
+        },
+        {
+          "evaluation": 5,
+          "fval": -211.4235386021464
+        },
+        {
+          "evaluation": 6,
+          "fval": 142.85269568585812
+        },
+        {
+          "evaluation": 7,
+          "fval": -131.72451387793132
+        },
+        {
+          "evaluation": 8,
+          "fval": 16.388033047785562
+        },
+        {
+          "evaluation": 9,
+          "fval": 198.40552505360282
+        },
+        {
+          "evaluation": 10,
+          "fval": -358.4868848509943
+        },
+        {
+          "evaluation": 11,
+          "fval": -199.64623370662343
+        },
+        {
+          "evaluation": 12,
+          "fval": -129.55145761178954
+        },
+        {
+          "evaluation": 13,
+          "fval": -40.98678171663734
+        },
+        {
+          "evaluation": 14,
+          "fval": -16.910106862693816
+        },
+        {
+          "evaluation": 15,
+          "fval": -261.5976328957911
+        },
+        {
+          "evaluation": 16,
+          "fval": -119.24595828837774
+        },
+        {
+          "evaluation": 17,
+          "fval": -343.70135239016054
+        },
+        {
+          "evaluation": 18,
+          "fval": -309.1835975424875
+        },
+        {
+          "evaluation": 19,
+          "fval": -6.812782196330715
+        },
+        {
+          "evaluation": 20,
+          "fval": 34.64249669234296
+        },
+        {
+          "evaluation": 21,
+          "fval": 4.777085957366965
+        },
+        {
+          "evaluation": 22,
+          "fval": -85.80406496825836
+        },
+        {
+          "evaluation": 23,
+          "fval": -19.227279075587113
+        },
+        {
+          "evaluation": 24,
+          "fval": -305.76354493078793
+        },
+        {
+          "evaluation": 25,
+          "fval": -331.0344832617551
+        },
+        {
+          "evaluation": 26,
+          "fval": -274.3557535890764
+        },
+        {
+          "evaluation": 27,
+          "fval": -80.86058677002818
+        },
+        {
+          "evaluation": 28,
+          "fval": -321.2162005639036
+        },
+        {
+          "evaluation": 29,
+          "fval": -348.7500928930101
+        },
+        {
+          "evaluation": 30,
+          "fval": -360.92537649388066
+        },
+        {
+          "evaluation": 31,
+          "fval": -343.83912551762813
+        },
+        {
+          "evaluation": 32,
+          "fval": -356.0195469138256
+        },
+        {
+          "evaluation": 33,
+          "fval": -354.5417755615543
+        },
+        {
+          "evaluation": 34,
+          "fval": -358.6096352856117
+        },
+        {
+          "evaluation": 35,
+          "fval": -359.1588123275195
+        },
+        {
+          "evaluation": 36,
+          "fval": -360.97288067951627
+        },
+        {
+          "evaluation": 37,
+          "fval": -352.7896718598193
+        },
+        {
+          "evaluation": 38,
+          "fval": -363.25268827478385
+        },
+        {
+          "evaluation": 39,
+          "fval": -363.509004748954
+        },
+        {
+          "evaluation": 40,
+          "fval": -363.2155976900937
+        },
+        {
+          "evaluation": 41,
+          "fval": -363.3859777389444
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 9,
+      "initial_point": [
+        0.4081604467052448,
+        1.494471101507868,
+        0.7128567440090996,
+        2.104282724966207
+      ],
+      "algorithm_globals_seed": 9,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 50,
+      "wall_sec": 174.03100000001723,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -33.2084811020799
+        },
+        {
+          "evaluation": 2,
+          "fval": -77.29182385149349
+        },
+        {
+          "evaluation": 3,
+          "fval": 428.0615126153608
+        },
+        {
+          "evaluation": 4,
+          "fval": -56.7510767138534
+        },
+        {
+          "evaluation": 5,
+          "fval": -87.3164374205337
+        },
+        {
+          "evaluation": 6,
+          "fval": -80.45633947692639
+        },
+        {
+          "evaluation": 7,
+          "fval": 49.44683898936841
+        },
+        {
+          "evaluation": 8,
+          "fval": -178.37149489096842
+        },
+        {
+          "evaluation": 9,
+          "fval": 732.4247610068392
+        },
+        {
+          "evaluation": 10,
+          "fval": -67.5587357626555
+        },
+        {
+          "evaluation": 11,
+          "fval": 109.00470524050253
+        },
+        {
+          "evaluation": 12,
+          "fval": -157.95203804391727
+        },
+        {
+          "evaluation": 13,
+          "fval": -92.44515533019157
+        },
+        {
+          "evaluation": 14,
+          "fval": 613.7370036000788
+        },
+        {
+          "evaluation": 15,
+          "fval": -181.99399827500721
+        },
+        {
+          "evaluation": 16,
+          "fval": 509.3303585368448
+        },
+        {
+          "evaluation": 17,
+          "fval": 277.81576353931024
+        },
+        {
+          "evaluation": 18,
+          "fval": -26.70291141824055
+        },
+        {
+          "evaluation": 19,
+          "fval": -256.78700717877786
+        },
+        {
+          "evaluation": 20,
+          "fval": -65.77869079086008
+        },
+        {
+          "evaluation": 21,
+          "fval": 102.87962195167917
+        },
+        {
+          "evaluation": 22,
+          "fval": -231.56727702770598
+        },
+        {
+          "evaluation": 23,
+          "fval": -59.27241497335159
+        },
+        {
+          "evaluation": 24,
+          "fval": 355.3796163155783
+        },
+        {
+          "evaluation": 25,
+          "fval": 102.47334362932553
+        },
+        {
+          "evaluation": 26,
+          "fval": -256.31090039919644
+        },
+        {
+          "evaluation": 27,
+          "fval": 112.69306267825166
+        },
+        {
+          "evaluation": 28,
+          "fval": 52.495369705481096
+        },
+        {
+          "evaluation": 29,
+          "fval": -252.5693149093986
+        },
+        {
+          "evaluation": 30,
+          "fval": -117.43128915843899
+        },
+        {
+          "evaluation": 31,
+          "fval": -183.5075727621568
+        },
+        {
+          "evaluation": 32,
+          "fval": -168.46086963451546
+        },
+        {
+          "evaluation": 33,
+          "fval": -256.7986426403001
+        },
+        {
+          "evaluation": 34,
+          "fval": -226.98408270632228
+        },
+        {
+          "evaluation": 35,
+          "fval": -303.52110952185836
+        },
+        {
+          "evaluation": 36,
+          "fval": -310.8712483510367
+        },
+        {
+          "evaluation": 37,
+          "fval": -309.4515690688089
+        },
+        {
+          "evaluation": 38,
+          "fval": -311.0751502340844
+        },
+        {
+          "evaluation": 39,
+          "fval": -307.2206027474751
+        },
+        {
+          "evaluation": 40,
+          "fval": -283.6381984079828
+        },
+        {
+          "evaluation": 41,
+          "fval": -311.0131737494193
+        },
+        {
+          "evaluation": 42,
+          "fval": -313.06093063995957
+        },
+        {
+          "evaluation": 43,
+          "fval": -306.1756226533052
+        },
+        {
+          "evaluation": 44,
+          "fval": -312.91202684173265
+        },
+        {
+          "evaluation": 45,
+          "fval": -310.5420416289626
+        },
+        {
+          "evaluation": 46,
+          "fval": -313.1699581515611
+        },
+        {
+          "evaluation": 47,
+          "fval": -313.74969736897435
+        },
+        {
+          "evaluation": 48,
+          "fval": -313.2222813396987
+        },
+        {
+          "evaluation": 49,
+          "fval": -313.72511446846653
+        },
+        {
+          "evaluation": 50,
+          "fval": -313.6891519478726
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 10,
+      "initial_point": [
+        1.3733532568319955,
+        2.6159357035397037,
+        2.199947700015573,
+        0.9813287457923376
+      ],
+      "algorithm_globals_seed": 10,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 55,
+      "wall_sec": 178.03099999998813,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -31.800034707602315
+        },
+        {
+          "evaluation": 2,
+          "fval": -138.22193248615818
+        },
+        {
+          "evaluation": 3,
+          "fval": 470.32659286454884
+        },
+        {
+          "evaluation": 4,
+          "fval": -496.7199500052092
+        },
+        {
+          "evaluation": 5,
+          "fval": 39.75482991350201
+        },
+        {
+          "evaluation": 6,
+          "fval": -59.14142613250908
+        },
+        {
+          "evaluation": 7,
+          "fval": 526.2870203572656
+        },
+        {
+          "evaluation": 8,
+          "fval": -479.56731009764445
+        },
+        {
+          "evaluation": 9,
+          "fval": 12.76458883678372
+        },
+        {
+          "evaluation": 10,
+          "fval": -302.4029441579161
+        },
+        {
+          "evaluation": 11,
+          "fval": -255.85373965343172
+        },
+        {
+          "evaluation": 12,
+          "fval": 38.687959126802184
+        },
+        {
+          "evaluation": 13,
+          "fval": -43.51121575202998
+        },
+        {
+          "evaluation": 14,
+          "fval": -455.2311082806154
+        },
+        {
+          "evaluation": 15,
+          "fval": 605.6234033047342
+        },
+        {
+          "evaluation": 16,
+          "fval": -343.440967554719
+        },
+        {
+          "evaluation": 17,
+          "fval": 978.0276868076618
+        },
+        {
+          "evaluation": 18,
+          "fval": -140.17553279579593
+        },
+        {
+          "evaluation": 19,
+          "fval": 345.40568530651063
+        },
+        {
+          "evaluation": 20,
+          "fval": -107.41886196718059
+        },
+        {
+          "evaluation": 21,
+          "fval": -48.570176080732196
+        },
+        {
+          "evaluation": 22,
+          "fval": -156.32256982694477
+        },
+        {
+          "evaluation": 23,
+          "fval": -301.0200031677092
+        },
+        {
+          "evaluation": 24,
+          "fval": 339.77051541922623
+        },
+        {
+          "evaluation": 25,
+          "fval": -28.207721754621648
+        },
+        {
+          "evaluation": 26,
+          "fval": -410.6475747416074
+        },
+        {
+          "evaluation": 27,
+          "fval": -505.548612156612
+        },
+        {
+          "evaluation": 28,
+          "fval": 65.88673115133734
+        },
+        {
+          "evaluation": 29,
+          "fval": -289.0255607285614
+        },
+        {
+          "evaluation": 30,
+          "fval": -490.5173170756284
+        },
+        {
+          "evaluation": 31,
+          "fval": -431.4773209756502
+        },
+        {
+          "evaluation": 32,
+          "fval": -466.3464906016554
+        },
+        {
+          "evaluation": 33,
+          "fval": -456.2660548889621
+        },
+        {
+          "evaluation": 34,
+          "fval": -509.17998910713925
+        },
+        {
+          "evaluation": 35,
+          "fval": -560.5389971431742
+        },
+        {
+          "evaluation": 36,
+          "fval": -613.7466113321461
+        },
+        {
+          "evaluation": 37,
+          "fval": -625.7442104400616
+        },
+        {
+          "evaluation": 38,
+          "fval": -657.9836435658058
+        },
+        {
+          "evaluation": 39,
+          "fval": -661.1127364239129
+        },
+        {
+          "evaluation": 40,
+          "fval": -656.6689227400502
+        },
+        {
+          "evaluation": 41,
+          "fval": -668.0064928338907
+        },
+        {
+          "evaluation": 42,
+          "fval": -601.4610737044007
+        },
+        {
+          "evaluation": 43,
+          "fval": -675.8713152747663
+        },
+        {
+          "evaluation": 44,
+          "fval": -669.5981007433764
+        },
+        {
+          "evaluation": 45,
+          "fval": -686.6206733266309
+        },
+        {
+          "evaluation": 46,
+          "fval": -684.1786177748829
+        },
+        {
+          "evaluation": 47,
+          "fval": -680.6050126981919
+        },
+        {
+          "evaluation": 48,
+          "fval": -679.3052160434786
+        },
+        {
+          "evaluation": 49,
+          "fval": -685.3421299471963
+        },
+        {
+          "evaluation": 50,
+          "fval": -682.9135124245967
+        },
+        {
+          "evaluation": 51,
+          "fval": -681.3334266933103
+        },
+        {
+          "evaluation": 52,
+          "fval": -685.4184033979825
+        },
+        {
+          "evaluation": 53,
+          "fval": -688.8854855427294
+        },
+        {
+          "evaluation": 54,
+          "fval": -688.8344182204186
+        },
+        {
+          "evaluation": 55,
+          "fval": -685.0996970160048
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 11,
+      "initial_point": [
+        2.614621277941264,
+        2.5282417933828625,
+        1.2172992289860773,
+        0.9058094531307292
+      ],
+      "algorithm_globals_seed": 11,
+      "success": true,
+      "raw_fval": -100.59141804560053,
+      "sign_corrected_obj": 100.59141804560053,
+      "reeval_obj": 100.59141804560053,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 0,
+        "x_SRC_PUN_03_NGO_PUN_02": 1,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 0,
+        "x_SRC_PUN_04_NGO_PUN_02": 1,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.3794785049090015,
+      "cobyla_evaluations": 52,
+      "wall_sec": 15623.578000000009,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -44.52979904457686
+        },
+        {
+          "evaluation": 2,
+          "fval": -309.6019901101796
+        },
+        {
+          "evaluation": 3,
+          "fval": 260.18558886088516
+        },
+        {
+          "evaluation": 4,
+          "fval": -160.04606421515993
+        },
+        {
+          "evaluation": 5,
+          "fval": -127.16204599913549
+        },
+        {
+          "evaluation": 6,
+          "fval": 1048.139785033435
+        },
+        {
+          "evaluation": 7,
+          "fval": 341.40714124268567
+        },
+        {
+          "evaluation": 8,
+          "fval": -62.254388905795146
+        },
+        {
+          "evaluation": 9,
+          "fval": -210.05436247194393
+        },
+        {
+          "evaluation": 10,
+          "fval": 523.1000505845058
+        },
+        {
+          "evaluation": 11,
+          "fval": -725.2754615403576
+        },
+        {
+          "evaluation": 12,
+          "fval": 235.77132717241602
+        },
+        {
+          "evaluation": 13,
+          "fval": -174.34257091163215
+        },
+        {
+          "evaluation": 14,
+          "fval": 307.32600520693865
+        },
+        {
+          "evaluation": 15,
+          "fval": -67.402972730596
+        },
+        {
+          "evaluation": 16,
+          "fval": 255.8243790263559
+        },
+        {
+          "evaluation": 17,
+          "fval": -524.9097269968256
+        },
+        {
+          "evaluation": 18,
+          "fval": -776.3650020806182
+        },
+        {
+          "evaluation": 19,
+          "fval": -27.743419269490236
+        },
+        {
+          "evaluation": 20,
+          "fval": 195.59788733184726
+        },
+        {
+          "evaluation": 21,
+          "fval": 182.61946373366712
+        },
+        {
+          "evaluation": 22,
+          "fval": 16.78271731398913
+        },
+        {
+          "evaluation": 23,
+          "fval": -671.3113146641012
+        },
+        {
+          "evaluation": 24,
+          "fval": 365.3744644139027
+        },
+        {
+          "evaluation": 25,
+          "fval": 370.862868114019
+        },
+        {
+          "evaluation": 26,
+          "fval": 182.21877834857267
+        },
+        {
+          "evaluation": 27,
+          "fval": -5.148855212221193
+        },
+        {
+          "evaluation": 28,
+          "fval": -43.65287970040988
+        },
+        {
+          "evaluation": 29,
+          "fval": -493.99020434455696
+        },
+        {
+          "evaluation": 30,
+          "fval": -854.2942825207019
+        },
+        {
+          "evaluation": 31,
+          "fval": -5.241933894495832
+        },
+        {
+          "evaluation": 32,
+          "fval": -709.4736739983133
+        },
+        {
+          "evaluation": 33,
+          "fval": -284.8849978815381
+        },
+        {
+          "evaluation": 34,
+          "fval": -1121.460414128454
+        },
+        {
+          "evaluation": 35,
+          "fval": -1114.0407401603418
+        },
+        {
+          "evaluation": 36,
+          "fval": -1080.3612000371293
+        },
+        {
+          "evaluation": 37,
+          "fval": -1042.1236221711174
+        },
+        {
+          "evaluation": 38,
+          "fval": -906.3864072135619
+        },
+        {
+          "evaluation": 39,
+          "fval": -1205.0272136157605
+        },
+        {
+          "evaluation": 40,
+          "fval": -1218.6858059242081
+        },
+        {
+          "evaluation": 41,
+          "fval": -1150.5783557725501
+        },
+        {
+          "evaluation": 42,
+          "fval": -1218.5529053234723
+        },
+        {
+          "evaluation": 43,
+          "fval": -1190.7258802034628
+        },
+        {
+          "evaluation": 44,
+          "fval": -1226.2246934542413
+        },
+        {
+          "evaluation": 45,
+          "fval": -1215.9740147706318
+        },
+        {
+          "evaluation": 46,
+          "fval": -1225.577489057952
+        },
+        {
+          "evaluation": 47,
+          "fval": -1216.599770861066
+        },
+        {
+          "evaluation": 48,
+          "fval": -1226.292335111935
+        },
+        {
+          "evaluation": 49,
+          "fval": -1216.7597301157127
+        },
+        {
+          "evaluation": 50,
+          "fval": -1226.1320064015465
+        },
+        {
+          "evaluation": 51,
+          "fval": -1225.3945086262765
+        },
+        {
+          "evaluation": 52,
+          "fval": -1224.7983385365571
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 12,
+      "initial_point": [
+        2.1441228613958465,
+        0.4390453758279357,
+        0.6280301402881412,
+        0.023129252563505273
+      ],
+      "algorithm_globals_seed": 12,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 65,
+      "wall_sec": 102.81299999999464,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -169.80128296252852
+        },
+        {
+          "evaluation": 2,
+          "fval": 66.58815173769867
+        },
+        {
+          "evaluation": 3,
+          "fval": -81.01706756911265
+        },
+        {
+          "evaluation": 4,
+          "fval": 69.5031479030999
+        },
+        {
+          "evaluation": 5,
+          "fval": 199.58278045966705
+        },
+        {
+          "evaluation": 6,
+          "fval": 187.4494751714187
+        },
+        {
+          "evaluation": 7,
+          "fval": -89.88710623623798
+        },
+        {
+          "evaluation": 8,
+          "fval": 127.83816645334927
+        },
+        {
+          "evaluation": 9,
+          "fval": 162.78420484163394
+        },
+        {
+          "evaluation": 10,
+          "fval": -15.476127027868378
+        },
+        {
+          "evaluation": 11,
+          "fval": 241.147220858114
+        },
+        {
+          "evaluation": 12,
+          "fval": 634.2705407320542
+        },
+        {
+          "evaluation": 13,
+          "fval": 219.09713368059076
+        },
+        {
+          "evaluation": 14,
+          "fval": -733.4606278056168
+        },
+        {
+          "evaluation": 15,
+          "fval": -197.49321397611104
+        },
+        {
+          "evaluation": 16,
+          "fval": -62.156628331053746
+        },
+        {
+          "evaluation": 17,
+          "fval": 290.72785129924455
+        },
+        {
+          "evaluation": 18,
+          "fval": -299.96547173633036
+        },
+        {
+          "evaluation": 19,
+          "fval": -134.42945128205298
+        },
+        {
+          "evaluation": 20,
+          "fval": -659.0987961596766
+        },
+        {
+          "evaluation": 21,
+          "fval": 363.76032699915095
+        },
+        {
+          "evaluation": 22,
+          "fval": -450.7052736795158
+        },
+        {
+          "evaluation": 23,
+          "fval": 601.8237903879691
+        },
+        {
+          "evaluation": 24,
+          "fval": 63.45260443518213
+        },
+        {
+          "evaluation": 25,
+          "fval": 395.1657911723469
+        },
+        {
+          "evaluation": 26,
+          "fval": -746.1845107723728
+        },
+        {
+          "evaluation": 27,
+          "fval": -106.2586037097038
+        },
+        {
+          "evaluation": 28,
+          "fval": -834.1638164770314
+        },
+        {
+          "evaluation": 29,
+          "fval": -620.93145970306
+        },
+        {
+          "evaluation": 30,
+          "fval": -62.85250653442214
+        },
+        {
+          "evaluation": 31,
+          "fval": -61.163756060010655
+        },
+        {
+          "evaluation": 32,
+          "fval": -205.44630134852832
+        },
+        {
+          "evaluation": 33,
+          "fval": -816.6112259608161
+        },
+        {
+          "evaluation": 34,
+          "fval": -783.728804692762
+        },
+        {
+          "evaluation": 35,
+          "fval": -860.5690746318274
+        },
+        {
+          "evaluation": 36,
+          "fval": -859.190563692084
+        },
+        {
+          "evaluation": 37,
+          "fval": -870.3101881583615
+        },
+        {
+          "evaluation": 38,
+          "fval": -774.9526042362145
+        },
+        {
+          "evaluation": 39,
+          "fval": -824.1269665989848
+        },
+        {
+          "evaluation": 40,
+          "fval": -842.5909409018492
+        },
+        {
+          "evaluation": 41,
+          "fval": -869.980660389302
+        },
+        {
+          "evaluation": 42,
+          "fval": -863.8737781555174
+        },
+        {
+          "evaluation": 43,
+          "fval": -865.9886449742598
+        },
+        {
+          "evaluation": 44,
+          "fval": -858.1054563984268
+        },
+        {
+          "evaluation": 45,
+          "fval": -870.7733358054302
+        },
+        {
+          "evaluation": 46,
+          "fval": -870.0438986570077
+        },
+        {
+          "evaluation": 47,
+          "fval": -871.8728035934953
+        },
+        {
+          "evaluation": 48,
+          "fval": -870.1786457866917
+        },
+        {
+          "evaluation": 49,
+          "fval": -872.0012450016717
+        },
+        {
+          "evaluation": 50,
+          "fval": -873.1325249195303
+        },
+        {
+          "evaluation": 51,
+          "fval": -873.8774555722848
+        },
+        {
+          "evaluation": 52,
+          "fval": -875.5090879872495
+        },
+        {
+          "evaluation": 53,
+          "fval": -877.0844163173632
+        },
+        {
+          "evaluation": 54,
+          "fval": -878.6016445972738
+        },
+        {
+          "evaluation": 55,
+          "fval": -879.9893338154998
+        },
+        {
+          "evaluation": 56,
+          "fval": -879.3876380854701
+        },
+        {
+          "evaluation": 57,
+          "fval": -878.756842084571
+        },
+        {
+          "evaluation": 58,
+          "fval": -880.651033140636
+        },
+        {
+          "evaluation": 59,
+          "fval": -879.1142400543964
+        },
+        {
+          "evaluation": 60,
+          "fval": -879.6763006595963
+        },
+        {
+          "evaluation": 61,
+          "fval": -881.7538861727726
+        },
+        {
+          "evaluation": 62,
+          "fval": -882.3988250903143
+        },
+        {
+          "evaluation": 63,
+          "fval": -881.3593185370378
+        },
+        {
+          "evaluation": 64,
+          "fval": -882.519732736487
+        },
+        {
+          "evaluation": 65,
+          "fval": -881.9166409548916
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 13,
+      "initial_point": [
+        2.472195843291439,
+        2.088690566802409,
+        2.2153423730583595,
+        2.452732588302892
+      ],
+      "algorithm_globals_seed": 13,
+      "success": true,
+      "raw_fval": -100.67427802248997,
+      "sign_corrected_obj": 100.67427802248997,
+      "reeval_obj": 100.67427802248997,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 0,
+        "x_SRC_PUN_02_NGO_PUN_02": 1,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.297418282782945,
+      "cobyla_evaluations": 54,
+      "wall_sec": 87.375,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 48.251032876444405
+        },
+        {
+          "evaluation": 2,
+          "fval": -7.760452593107882
+        },
+        {
+          "evaluation": 3,
+          "fval": 168.44392966222892
+        },
+        {
+          "evaluation": 4,
+          "fval": 313.67312859719067
+        },
+        {
+          "evaluation": 5,
+          "fval": 432.56103679054775
+        },
+        {
+          "evaluation": 6,
+          "fval": -89.74911425333676
+        },
+        {
+          "evaluation": 7,
+          "fval": -159.62794694800914
+        },
+        {
+          "evaluation": 8,
+          "fval": -303.3627698796188
+        },
+        {
+          "evaluation": 9,
+          "fval": 13.851675260977231
+        },
+        {
+          "evaluation": 10,
+          "fval": -115.48946918820167
+        },
+        {
+          "evaluation": 11,
+          "fval": -75.7195733065214
+        },
+        {
+          "evaluation": 12,
+          "fval": 1002.8566251643784
+        },
+        {
+          "evaluation": 13,
+          "fval": -18.300490079554784
+        },
+        {
+          "evaluation": 14,
+          "fval": 68.39162651647258
+        },
+        {
+          "evaluation": 15,
+          "fval": 229.37524690554832
+        },
+        {
+          "evaluation": 16,
+          "fval": -308.5264954317674
+        },
+        {
+          "evaluation": 17,
+          "fval": -37.4417384152643
+        },
+        {
+          "evaluation": 18,
+          "fval": 261.52587113600447
+        },
+        {
+          "evaluation": 19,
+          "fval": 336.6144478667155
+        },
+        {
+          "evaluation": 20,
+          "fval": 134.07955640909157
+        },
+        {
+          "evaluation": 21,
+          "fval": 98.47049318287871
+        },
+        {
+          "evaluation": 22,
+          "fval": 310.28939559257566
+        },
+        {
+          "evaluation": 23,
+          "fval": 84.79701295187601
+        },
+        {
+          "evaluation": 24,
+          "fval": 874.2598323025811
+        },
+        {
+          "evaluation": 25,
+          "fval": 185.3667998986698
+        },
+        {
+          "evaluation": 26,
+          "fval": -322.6951331941685
+        },
+        {
+          "evaluation": 27,
+          "fval": -681.1671239187863
+        },
+        {
+          "evaluation": 28,
+          "fval": 47.06478877248534
+        },
+        {
+          "evaluation": 29,
+          "fval": 221.38860959022492
+        },
+        {
+          "evaluation": 30,
+          "fval": -516.4026546747027
+        },
+        {
+          "evaluation": 31,
+          "fval": -42.07208368207516
+        },
+        {
+          "evaluation": 32,
+          "fval": 783.1989965628205
+        },
+        {
+          "evaluation": 33,
+          "fval": 243.71667580659002
+        },
+        {
+          "evaluation": 34,
+          "fval": 416.7792313287171
+        },
+        {
+          "evaluation": 35,
+          "fval": -707.6612934107195
+        },
+        {
+          "evaluation": 36,
+          "fval": -714.7388082744895
+        },
+        {
+          "evaluation": 37,
+          "fval": -281.9106585044671
+        },
+        {
+          "evaluation": 38,
+          "fval": -525.1918852390954
+        },
+        {
+          "evaluation": 39,
+          "fval": -17.716424483004232
+        },
+        {
+          "evaluation": 40,
+          "fval": -427.3623876961303
+        },
+        {
+          "evaluation": 41,
+          "fval": -652.397962908152
+        },
+        {
+          "evaluation": 42,
+          "fval": -678.1708943361217
+        },
+        {
+          "evaluation": 43,
+          "fval": -711.728717562937
+        },
+        {
+          "evaluation": 44,
+          "fval": -702.9063646068388
+        },
+        {
+          "evaluation": 45,
+          "fval": -712.0166234381683
+        },
+        {
+          "evaluation": 46,
+          "fval": -706.129725812864
+        },
+        {
+          "evaluation": 47,
+          "fval": -708.1240751039144
+        },
+        {
+          "evaluation": 48,
+          "fval": -711.6850806859358
+        },
+        {
+          "evaluation": 49,
+          "fval": -712.5781607682226
+        },
+        {
+          "evaluation": 50,
+          "fval": -716.9833033626602
+        },
+        {
+          "evaluation": 51,
+          "fval": -718.173783624345
+        },
+        {
+          "evaluation": 52,
+          "fval": -716.9587214021769
+        },
+        {
+          "evaluation": 53,
+          "fval": -718.2719268881395
+        },
+        {
+          "evaluation": 54,
+          "fval": -717.4229532988214
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 14,
+      "initial_point": [
+        1.4417264290477112,
+        1.786753162999484,
+        0.4391852223117547,
+        0.359806837635713
+      ],
+      "algorithm_globals_seed": 14,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 70,
+      "wall_sec": 189.71900000001187,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 321.3049359622532
+        },
+        {
+          "evaluation": 2,
+          "fval": 134.71845781157845
+        },
+        {
+          "evaluation": 3,
+          "fval": 479.18818740981357
+        },
+        {
+          "evaluation": 4,
+          "fval": 3.657812363814204
+        },
+        {
+          "evaluation": 5,
+          "fval": -98.10321958018385
+        },
+        {
+          "evaluation": 6,
+          "fval": 826.668340238231
+        },
+        {
+          "evaluation": 7,
+          "fval": 28.51724808938448
+        },
+        {
+          "evaluation": 8,
+          "fval": -273.22880145333846
+        },
+        {
+          "evaluation": 9,
+          "fval": 410.2674847019793
+        },
+        {
+          "evaluation": 10,
+          "fval": -2.5096834731881694
+        },
+        {
+          "evaluation": 11,
+          "fval": 307.44183943629923
+        },
+        {
+          "evaluation": 12,
+          "fval": 164.8682381043336
+        },
+        {
+          "evaluation": 13,
+          "fval": -989.0227433579335
+        },
+        {
+          "evaluation": 14,
+          "fval": -306.1993518768904
+        },
+        {
+          "evaluation": 15,
+          "fval": -612.9660920422374
+        },
+        {
+          "evaluation": 16,
+          "fval": 93.81994567081107
+        },
+        {
+          "evaluation": 17,
+          "fval": -137.44008644699196
+        },
+        {
+          "evaluation": 18,
+          "fval": -211.8712077320238
+        },
+        {
+          "evaluation": 19,
+          "fval": -180.9752296266945
+        },
+        {
+          "evaluation": 20,
+          "fval": -181.38028755805195
+        },
+        {
+          "evaluation": 21,
+          "fval": -38.67003578532093
+        },
+        {
+          "evaluation": 22,
+          "fval": -961.034681160296
+        },
+        {
+          "evaluation": 23,
+          "fval": -867.2110576184293
+        },
+        {
+          "evaluation": 24,
+          "fval": -18.41119465686573
+        },
+        {
+          "evaluation": 25,
+          "fval": -167.31120356237807
+        },
+        {
+          "evaluation": 26,
+          "fval": -17.37320117138045
+        },
+        {
+          "evaluation": 27,
+          "fval": -824.166879697117
+        },
+        {
+          "evaluation": 28,
+          "fval": -342.54026494840826
+        },
+        {
+          "evaluation": 29,
+          "fval": -311.953417907561
+        },
+        {
+          "evaluation": 30,
+          "fval": -990.5857085203428
+        },
+        {
+          "evaluation": 31,
+          "fval": -471.47967996181507
+        },
+        {
+          "evaluation": 32,
+          "fval": -887.942546020205
+        },
+        {
+          "evaluation": 33,
+          "fval": -814.0222339438404
+        },
+        {
+          "evaluation": 34,
+          "fval": -1015.2377999401426
+        },
+        {
+          "evaluation": 35,
+          "fval": -1000.9429559481084
+        },
+        {
+          "evaluation": 36,
+          "fval": -1013.8750634823471
+        },
+        {
+          "evaluation": 37,
+          "fval": -1006.9730081259185
+        },
+        {
+          "evaluation": 38,
+          "fval": -844.1061296183494
+        },
+        {
+          "evaluation": 39,
+          "fval": -1009.2989472079277
+        },
+        {
+          "evaluation": 40,
+          "fval": -1048.046111303893
+        },
+        {
+          "evaluation": 41,
+          "fval": -1056.3362215438376
+        },
+        {
+          "evaluation": 42,
+          "fval": -1054.3576129164428
+        },
+        {
+          "evaluation": 43,
+          "fval": -1054.4244401990939
+        },
+        {
+          "evaluation": 44,
+          "fval": -1050.814466463592
+        },
+        {
+          "evaluation": 45,
+          "fval": -1054.139928816426
+        },
+        {
+          "evaluation": 46,
+          "fval": -1056.9246290697213
+        },
+        {
+          "evaluation": 47,
+          "fval": -1056.4294042657978
+        },
+        {
+          "evaluation": 48,
+          "fval": -1057.044573174717
+        },
+        {
+          "evaluation": 49,
+          "fval": -1058.968591256081
+        },
+        {
+          "evaluation": 50,
+          "fval": -1060.8976504936088
+        },
+        {
+          "evaluation": 51,
+          "fval": -1063.0501692604628
+        },
+        {
+          "evaluation": 52,
+          "fval": -1065.3073208747228
+        },
+        {
+          "evaluation": 53,
+          "fval": -1068.1244849693744
+        },
+        {
+          "evaluation": 54,
+          "fval": -1070.4319534510728
+        },
+        {
+          "evaluation": 55,
+          "fval": -1072.4226738384846
+        },
+        {
+          "evaluation": 56,
+          "fval": -1074.7281592710574
+        },
+        {
+          "evaluation": 57,
+          "fval": -1077.5259549586276
+        },
+        {
+          "evaluation": 58,
+          "fval": -1075.9842656475794
+        },
+        {
+          "evaluation": 59,
+          "fval": -1078.5586992040642
+        },
+        {
+          "evaluation": 60,
+          "fval": -1081.990520761836
+        },
+        {
+          "evaluation": 61,
+          "fval": -1084.2335104611125
+        },
+        {
+          "evaluation": 62,
+          "fval": -1082.4616457097861
+        },
+        {
+          "evaluation": 63,
+          "fval": -1082.8929163756222
+        },
+        {
+          "evaluation": 64,
+          "fval": -1085.860957782542
+        },
+        {
+          "evaluation": 65,
+          "fval": -1088.493264859546
+        },
+        {
+          "evaluation": 66,
+          "fval": -1090.051905270253
+        },
+        {
+          "evaluation": 67,
+          "fval": -1089.7111348514966
+        },
+        {
+          "evaluation": 68,
+          "fval": -1091.0832872843807
+        },
+        {
+          "evaluation": 69,
+          "fval": -1089.2629424671998
+        },
+        {
+          "evaluation": 70,
+          "fval": -1090.320212628135
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 15,
+      "initial_point": [
+        2.0998498343986047,
+        1.479992380353288,
+        1.7757415996650008,
+        2.4033147904627716
+      ],
+      "algorithm_globals_seed": 15,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 47,
+      "wall_sec": 141.7029999999795,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -268.6477800651249
+        },
+        {
+          "evaluation": 2,
+          "fval": -65.86789637150207
+        },
+        {
+          "evaluation": 3,
+          "fval": 91.25390255069992
+        },
+        {
+          "evaluation": 4,
+          "fval": 129.32883140144938
+        },
+        {
+          "evaluation": 5,
+          "fval": -248.4264693249523
+        },
+        {
+          "evaluation": 6,
+          "fval": -106.05316730986652
+        },
+        {
+          "evaluation": 7,
+          "fval": -291.4925039178628
+        },
+        {
+          "evaluation": 8,
+          "fval": 271.2373357880553
+        },
+        {
+          "evaluation": 9,
+          "fval": -189.42802188855975
+        },
+        {
+          "evaluation": 10,
+          "fval": 3.595647927065994
+        },
+        {
+          "evaluation": 11,
+          "fval": -464.81180462404694
+        },
+        {
+          "evaluation": 12,
+          "fval": -162.07927407680083
+        },
+        {
+          "evaluation": 13,
+          "fval": 82.87280051316284
+        },
+        {
+          "evaluation": 14,
+          "fval": -298.91866164141595
+        },
+        {
+          "evaluation": 15,
+          "fval": -210.81910011933007
+        },
+        {
+          "evaluation": 16,
+          "fval": -40.3575990168005
+        },
+        {
+          "evaluation": 17,
+          "fval": -53.777718597543334
+        },
+        {
+          "evaluation": 18,
+          "fval": -634.642138547981
+        },
+        {
+          "evaluation": 19,
+          "fval": -671.2775903010515
+        },
+        {
+          "evaluation": 20,
+          "fval": -47.139330586908855
+        },
+        {
+          "evaluation": 21,
+          "fval": 85.25626352658367
+        },
+        {
+          "evaluation": 22,
+          "fval": 162.9506890047089
+        },
+        {
+          "evaluation": 23,
+          "fval": -189.2318077795457
+        },
+        {
+          "evaluation": 24,
+          "fval": -11.214787714205045
+        },
+        {
+          "evaluation": 25,
+          "fval": -113.53832651765855
+        },
+        {
+          "evaluation": 26,
+          "fval": 395.1062718642171
+        },
+        {
+          "evaluation": 27,
+          "fval": -180.9971644656056
+        },
+        {
+          "evaluation": 28,
+          "fval": -738.7333676492165
+        },
+        {
+          "evaluation": 29,
+          "fval": -66.04135396502303
+        },
+        {
+          "evaluation": 30,
+          "fval": -329.6262199608768
+        },
+        {
+          "evaluation": 31,
+          "fval": -730.4101787180388
+        },
+        {
+          "evaluation": 32,
+          "fval": -273.04504920321205
+        },
+        {
+          "evaluation": 33,
+          "fval": -763.9444416315991
+        },
+        {
+          "evaluation": 34,
+          "fval": -729.6593466975031
+        },
+        {
+          "evaluation": 35,
+          "fval": -841.300779931684
+        },
+        {
+          "evaluation": 36,
+          "fval": -784.9975814791363
+        },
+        {
+          "evaluation": 37,
+          "fval": -574.1283322692893
+        },
+        {
+          "evaluation": 38,
+          "fval": -839.0873619927619
+        },
+        {
+          "evaluation": 39,
+          "fval": -843.084904675135
+        },
+        {
+          "evaluation": 40,
+          "fval": -803.1390034149458
+        },
+        {
+          "evaluation": 41,
+          "fval": -824.3238317102501
+        },
+        {
+          "evaluation": 42,
+          "fval": -843.0973170099581
+        },
+        {
+          "evaluation": 43,
+          "fval": -840.9919987421752
+        },
+        {
+          "evaluation": 44,
+          "fval": -841.2701314471473
+        },
+        {
+          "evaluation": 45,
+          "fval": -843.0997698971568
+        },
+        {
+          "evaluation": 46,
+          "fval": -838.6773401932446
+        },
+        {
+          "evaluation": 47,
+          "fval": -843.0678759671284
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 16,
+      "initial_point": [
+        1.9940264112127115,
+        1.7391209782858004,
+        1.7568011080325978,
+        0.9548873951313996
+      ],
+      "algorithm_globals_seed": 16,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 48,
+      "wall_sec": 161.90600000001723,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 134.87523178879266
+        },
+        {
+          "evaluation": 2,
+          "fval": -74.6178966762285
+        },
+        {
+          "evaluation": 3,
+          "fval": -198.70816160883635
+        },
+        {
+          "evaluation": 4,
+          "fval": -4.864753901096883
+        },
+        {
+          "evaluation": 5,
+          "fval": -150.79594082593243
+        },
+        {
+          "evaluation": 6,
+          "fval": -165.93908989843666
+        },
+        {
+          "evaluation": 7,
+          "fval": 144.060579640173
+        },
+        {
+          "evaluation": 8,
+          "fval": 9.786427449386114
+        },
+        {
+          "evaluation": 9,
+          "fval": -208.48250548918605
+        },
+        {
+          "evaluation": 10,
+          "fval": -45.02970035337048
+        },
+        {
+          "evaluation": 11,
+          "fval": -161.00444869220976
+        },
+        {
+          "evaluation": 12,
+          "fval": 37.88382056844316
+        },
+        {
+          "evaluation": 13,
+          "fval": 158.42665865648334
+        },
+        {
+          "evaluation": 14,
+          "fval": 53.95870031007434
+        },
+        {
+          "evaluation": 15,
+          "fval": -36.40108060057202
+        },
+        {
+          "evaluation": 16,
+          "fval": -180.21693933526524
+        },
+        {
+          "evaluation": 17,
+          "fval": -3.6661265449310103
+        },
+        {
+          "evaluation": 18,
+          "fval": 291.68587720316555
+        },
+        {
+          "evaluation": 19,
+          "fval": -200.78486702350278
+        },
+        {
+          "evaluation": 20,
+          "fval": 47.61537841734163
+        },
+        {
+          "evaluation": 21,
+          "fval": 92.63810277213435
+        },
+        {
+          "evaluation": 22,
+          "fval": 128.0842076237368
+        },
+        {
+          "evaluation": 23,
+          "fval": 290.02586166299074
+        },
+        {
+          "evaluation": 24,
+          "fval": -31.053660849551747
+        },
+        {
+          "evaluation": 25,
+          "fval": -342.4833937819522
+        },
+        {
+          "evaluation": 26,
+          "fval": -279.6186322023374
+        },
+        {
+          "evaluation": 27,
+          "fval": 308.2758714071494
+        },
+        {
+          "evaluation": 28,
+          "fval": 25.079061274554316
+        },
+        {
+          "evaluation": 29,
+          "fval": -318.4514816388215
+        },
+        {
+          "evaluation": 30,
+          "fval": 9.45526015275788
+        },
+        {
+          "evaluation": 31,
+          "fval": -282.74645394119665
+        },
+        {
+          "evaluation": 32,
+          "fval": -275.8438123928977
+        },
+        {
+          "evaluation": 33,
+          "fval": -111.7392951523884
+        },
+        {
+          "evaluation": 34,
+          "fval": -334.7764581987193
+        },
+        {
+          "evaluation": 35,
+          "fval": -298.6297678378446
+        },
+        {
+          "evaluation": 36,
+          "fval": -347.2558934386294
+        },
+        {
+          "evaluation": 37,
+          "fval": -315.0596835204607
+        },
+        {
+          "evaluation": 38,
+          "fval": -344.7612340079017
+        },
+        {
+          "evaluation": 39,
+          "fval": -356.1774861186509
+        },
+        {
+          "evaluation": 40,
+          "fval": -355.5915697200209
+        },
+        {
+          "evaluation": 41,
+          "fval": -355.20164392555455
+        },
+        {
+          "evaluation": 42,
+          "fval": -344.7248173951041
+        },
+        {
+          "evaluation": 43,
+          "fval": -356.2101351979525
+        },
+        {
+          "evaluation": 44,
+          "fval": -356.9472174957221
+        },
+        {
+          "evaluation": 45,
+          "fval": -355.42585687154144
+        },
+        {
+          "evaluation": 46,
+          "fval": -356.9063497252161
+        },
+        {
+          "evaluation": 47,
+          "fval": -356.66598308285836
+        },
+        {
+          "evaluation": 48,
+          "fval": -355.27228163200414
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 17,
+      "initial_point": [
+        0.09681708267818401,
+        1.3719881417073039,
+        0.6741376317028023,
+        1.2834305859063189
+      ],
+      "algorithm_globals_seed": 17,
+      "success": true,
+      "raw_fval": -100.58722631195555,
+      "sign_corrected_obj": 100.58722631195555,
+      "reeval_obj": 100.58722631195555,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 0,
+        "x_SRC_PUN_01_NGO_PUN_02": 1,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 0,
+        "x_SRC_PUN_03_NGO_PUN_02": 1,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.38362978043324975,
+      "cobyla_evaluations": 59,
+      "wall_sec": 168.65599999998813,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -7.905742405888025
+        },
+        {
+          "evaluation": 2,
+          "fval": 656.2805011900691
+        },
+        {
+          "evaluation": 3,
+          "fval": -93.65977931092583
+        },
+        {
+          "evaluation": 4,
+          "fval": -287.98747335027105
+        },
+        {
+          "evaluation": 5,
+          "fval": 1039.6799745737303
+        },
+        {
+          "evaluation": 6,
+          "fval": 659.73972917159
+        },
+        {
+          "evaluation": 7,
+          "fval": 220.9687287821211
+        },
+        {
+          "evaluation": 8,
+          "fval": -290.6355753848924
+        },
+        {
+          "evaluation": 9,
+          "fval": 819.7219179044948
+        },
+        {
+          "evaluation": 10,
+          "fval": -224.21550687624696
+        },
+        {
+          "evaluation": 11,
+          "fval": -44.92327748764305
+        },
+        {
+          "evaluation": 12,
+          "fval": 275.52114528091005
+        },
+        {
+          "evaluation": 13,
+          "fval": 12.538100168102252
+        },
+        {
+          "evaluation": 14,
+          "fval": -46.598324284165834
+        },
+        {
+          "evaluation": 15,
+          "fval": -251.77966165102615
+        },
+        {
+          "evaluation": 16,
+          "fval": 6.416085522079026
+        },
+        {
+          "evaluation": 17,
+          "fval": -196.05102428501198
+        },
+        {
+          "evaluation": 18,
+          "fval": -99.47078582814713
+        },
+        {
+          "evaluation": 19,
+          "fval": -205.63176437501792
+        },
+        {
+          "evaluation": 20,
+          "fval": 116.30920491191021
+        },
+        {
+          "evaluation": 21,
+          "fval": -91.34984120620359
+        },
+        {
+          "evaluation": 22,
+          "fval": 101.17948047981432
+        },
+        {
+          "evaluation": 23,
+          "fval": -175.34771740641602
+        },
+        {
+          "evaluation": 24,
+          "fval": -233.93378057616323
+        },
+        {
+          "evaluation": 25,
+          "fval": 87.19261987432917
+        },
+        {
+          "evaluation": 26,
+          "fval": -300.2701650975307
+        },
+        {
+          "evaluation": 27,
+          "fval": -124.56003178442344
+        },
+        {
+          "evaluation": 28,
+          "fval": -347.55453253084914
+        },
+        {
+          "evaluation": 29,
+          "fval": 34.75220439747523
+        },
+        {
+          "evaluation": 30,
+          "fval": -275.1713099197023
+        },
+        {
+          "evaluation": 31,
+          "fval": -313.8111489667244
+        },
+        {
+          "evaluation": 32,
+          "fval": -345.9005359880282
+        },
+        {
+          "evaluation": 33,
+          "fval": -251.4416893738831
+        },
+        {
+          "evaluation": 34,
+          "fval": -331.5449325583498
+        },
+        {
+          "evaluation": 35,
+          "fval": -336.5961842119942
+        },
+        {
+          "evaluation": 36,
+          "fval": -333.8987917982216
+        },
+        {
+          "evaluation": 37,
+          "fval": -366.99987895342156
+        },
+        {
+          "evaluation": 38,
+          "fval": -365.64334714239567
+        },
+        {
+          "evaluation": 39,
+          "fval": -366.43234959978287
+        },
+        {
+          "evaluation": 40,
+          "fval": -360.9217432431802
+        },
+        {
+          "evaluation": 41,
+          "fval": -381.61882706027245
+        },
+        {
+          "evaluation": 42,
+          "fval": -393.6698120985096
+        },
+        {
+          "evaluation": 43,
+          "fval": -392.31601804499456
+        },
+        {
+          "evaluation": 44,
+          "fval": -393.263374144379
+        },
+        {
+          "evaluation": 45,
+          "fval": -398.4435000107127
+        },
+        {
+          "evaluation": 46,
+          "fval": -404.58163633757715
+        },
+        {
+          "evaluation": 47,
+          "fval": -405.6084243181659
+        },
+        {
+          "evaluation": 48,
+          "fval": -400.4639199648643
+        },
+        {
+          "evaluation": 49,
+          "fval": -409.77378370526554
+        },
+        {
+          "evaluation": 50,
+          "fval": -414.2247371187713
+        },
+        {
+          "evaluation": 51,
+          "fval": -416.4685197842288
+        },
+        {
+          "evaluation": 52,
+          "fval": -410.8848780729268
+        },
+        {
+          "evaluation": 53,
+          "fval": -418.5856583618908
+        },
+        {
+          "evaluation": 54,
+          "fval": -418.0851937468945
+        },
+        {
+          "evaluation": 55,
+          "fval": -418.85674633006374
+        },
+        {
+          "evaluation": 56,
+          "fval": -419.178495425702
+        },
+        {
+          "evaluation": 57,
+          "fval": -419.0039417535853
+        },
+        {
+          "evaluation": 58,
+          "fval": -419.57964450509417
+        },
+        {
+          "evaluation": 59,
+          "fval": -419.40327096996253
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 18,
+      "initial_point": [
+        2.681044825530223,
+        0.7349425701791278,
+        0.18316346497451316,
+        0.8839935680148079
+      ],
+      "algorithm_globals_seed": 18,
+      "success": true,
+      "raw_fval": -100.97459492877417,
+      "sign_corrected_obj": 100.97459492877417,
+      "reeval_obj": 100.97459492877417,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 1,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 0,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 0.0,
+      "cobyla_evaluations": 69,
+      "wall_sec": 260.7970000000205,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": 253.28594683758757
+        },
+        {
+          "evaluation": 2,
+          "fval": 124.04139847379233
+        },
+        {
+          "evaluation": 3,
+          "fval": -872.2239138264104
+        },
+        {
+          "evaluation": 4,
+          "fval": -88.26647479055563
+        },
+        {
+          "evaluation": 5,
+          "fval": -838.1074860944658
+        },
+        {
+          "evaluation": 6,
+          "fval": 14.482050165972653
+        },
+        {
+          "evaluation": 7,
+          "fval": 339.5340839937449
+        },
+        {
+          "evaluation": 8,
+          "fval": -598.490196281555
+        },
+        {
+          "evaluation": 9,
+          "fval": 1127.679474945566
+        },
+        {
+          "evaluation": 10,
+          "fval": 327.6646343146785
+        },
+        {
+          "evaluation": 11,
+          "fval": 20.880245931833215
+        },
+        {
+          "evaluation": 12,
+          "fval": 886.6158353698388
+        },
+        {
+          "evaluation": 13,
+          "fval": 787.7632351858874
+        },
+        {
+          "evaluation": 14,
+          "fval": 38.740608657652736
+        },
+        {
+          "evaluation": 15,
+          "fval": 966.3218107781474
+        },
+        {
+          "evaluation": 16,
+          "fval": 1076.0147162071264
+        },
+        {
+          "evaluation": 17,
+          "fval": 411.77121780241384
+        },
+        {
+          "evaluation": 18,
+          "fval": 552.0937960186006
+        },
+        {
+          "evaluation": 19,
+          "fval": 702.6898304615074
+        },
+        {
+          "evaluation": 20,
+          "fval": -1034.6173306102878
+        },
+        {
+          "evaluation": 21,
+          "fval": -899.9041479447966
+        },
+        {
+          "evaluation": 22,
+          "fval": 1330.1897030797486
+        },
+        {
+          "evaluation": 23,
+          "fval": -1236.2871942877364
+        },
+        {
+          "evaluation": 24,
+          "fval": 359.2739172076534
+        },
+        {
+          "evaluation": 25,
+          "fval": 567.8983923529131
+        },
+        {
+          "evaluation": 26,
+          "fval": 945.6546403764798
+        },
+        {
+          "evaluation": 27,
+          "fval": -1157.0408264576918
+        },
+        {
+          "evaluation": 28,
+          "fval": 616.6149374010314
+        },
+        {
+          "evaluation": 29,
+          "fval": 96.40064191618467
+        },
+        {
+          "evaluation": 30,
+          "fval": -1198.6928227598705
+        },
+        {
+          "evaluation": 31,
+          "fval": 706.5856161825886
+        },
+        {
+          "evaluation": 32,
+          "fval": -678.4066548619437
+        },
+        {
+          "evaluation": 33,
+          "fval": -969.4054038474591
+        },
+        {
+          "evaluation": 34,
+          "fval": -1251.6676485107328
+        },
+        {
+          "evaluation": 35,
+          "fval": -1329.583892868119
+        },
+        {
+          "evaluation": 36,
+          "fval": -1308.9291154740326
+        },
+        {
+          "evaluation": 37,
+          "fval": -1332.4930133768028
+        },
+        {
+          "evaluation": 38,
+          "fval": -1040.6319243885573
+        },
+        {
+          "evaluation": 39,
+          "fval": -1328.744557786294
+        },
+        {
+          "evaluation": 40,
+          "fval": -1318.7247125833503
+        },
+        {
+          "evaluation": 41,
+          "fval": -1359.1514251404471
+        },
+        {
+          "evaluation": 42,
+          "fval": -1272.6175803887709
+        },
+        {
+          "evaluation": 43,
+          "fval": -1373.9501648752937
+        },
+        {
+          "evaluation": 44,
+          "fval": -1380.555420955259
+        },
+        {
+          "evaluation": 45,
+          "fval": -1391.2446226767995
+        },
+        {
+          "evaluation": 46,
+          "fval": -1399.8114512253642
+        },
+        {
+          "evaluation": 47,
+          "fval": -1402.4639533428276
+        },
+        {
+          "evaluation": 48,
+          "fval": -1412.0410088864846
+        },
+        {
+          "evaluation": 49,
+          "fval": -1400.4163372180567
+        },
+        {
+          "evaluation": 50,
+          "fval": -1412.8735447207578
+        },
+        {
+          "evaluation": 51,
+          "fval": -1428.066014195564
+        },
+        {
+          "evaluation": 52,
+          "fval": -1432.2143729992806
+        },
+        {
+          "evaluation": 53,
+          "fval": -1437.1273087777477
+        },
+        {
+          "evaluation": 54,
+          "fval": -1445.8324907465478
+        },
+        {
+          "evaluation": 55,
+          "fval": -1442.1118002691585
+        },
+        {
+          "evaluation": 56,
+          "fval": -1448.3196740448666
+        },
+        {
+          "evaluation": 57,
+          "fval": -1424.5406960192465
+        },
+        {
+          "evaluation": 58,
+          "fval": -1447.7279044754089
+        },
+        {
+          "evaluation": 59,
+          "fval": -1456.6961137104768
+        },
+        {
+          "evaluation": 60,
+          "fval": -1453.0321970309133
+        },
+        {
+          "evaluation": 61,
+          "fval": -1453.8082261018733
+        },
+        {
+          "evaluation": 62,
+          "fval": -1457.1700562197964
+        },
+        {
+          "evaluation": 63,
+          "fval": -1458.8533350481478
+        },
+        {
+          "evaluation": 64,
+          "fval": -1459.6334747819449
+        },
+        {
+          "evaluation": 65,
+          "fval": -1459.7191577599383
+        },
+        {
+          "evaluation": 66,
+          "fval": -1460.0789231323004
+        },
+        {
+          "evaluation": 67,
+          "fval": -1460.0966930034333
+        },
+        {
+          "evaluation": 68,
+          "fval": -1459.235304421603
+        },
+        {
+          "evaluation": 69,
+          "fval": -1458.8304336607691
+        }
+      ],
+      "error": null
+    },
+    {
+      "run_index": 19,
+      "initial_point": [
+        0.9223519925396345,
+        2.0794720599557737,
+        1.7499681176086705,
+        2.4626888548909043
+      ],
+      "algorithm_globals_seed": 19,
+      "success": true,
+      "raw_fval": -99.4698236200761,
+      "sign_corrected_obj": 99.4698236200761,
+      "reeval_obj": 99.4698236200761,
+      "assignment": {
+        "x_SRC_PUN_01_NGO_PUN_01": 0,
+        "x_SRC_PUN_01_NGO_PUN_02": 0,
+        "x_SRC_PUN_01_NGO_PUN_03": 0,
+        "x_SRC_PUN_01_NGO_PUN_04": 1,
+        "x_SRC_PUN_02_NGO_PUN_01": 1,
+        "x_SRC_PUN_02_NGO_PUN_02": 0,
+        "x_SRC_PUN_02_NGO_PUN_03": 0,
+        "x_SRC_PUN_02_NGO_PUN_04": 0,
+        "x_SRC_PUN_03_NGO_PUN_01": 1,
+        "x_SRC_PUN_03_NGO_PUN_02": 0,
+        "x_SRC_PUN_03_NGO_PUN_03": 0,
+        "x_SRC_PUN_03_NGO_PUN_04": 0,
+        "x_SRC_PUN_04_NGO_PUN_01": 1,
+        "x_SRC_PUN_04_NGO_PUN_02": 0,
+        "x_SRC_PUN_04_NGO_PUN_03": 0
+      },
+      "feasible": true,
+      "optimality_gap_pct": 1.4902474327918909,
+      "cobyla_evaluations": 49,
+      "wall_sec": 132.0779999999795,
+      "optimizer_trace": [
+        {
+          "evaluation": 1,
+          "fval": -548.0028979682811
+        },
+        {
+          "evaluation": 2,
+          "fval": 270.8860506602556
+        },
+        {
+          "evaluation": 3,
+          "fval": 1039.2944313441653
+        },
+        {
+          "evaluation": 4,
+          "fval": -123.95535467967623
+        },
+        {
+          "evaluation": 5,
+          "fval": -875.4868506409999
+        },
+        {
+          "evaluation": 6,
+          "fval": 514.7552697344723
+        },
+        {
+          "evaluation": 7,
+          "fval": -113.68080406480979
+        },
+        {
+          "evaluation": 8,
+          "fval": -16.478656647208567
+        },
+        {
+          "evaluation": 9,
+          "fval": -78.64127635252778
+        },
+        {
+          "evaluation": 10,
+          "fval": 73.6326325635905
+        },
+        {
+          "evaluation": 11,
+          "fval": -101.6313485195595
+        },
+        {
+          "evaluation": 12,
+          "fval": -71.49856708906805
+        },
+        {
+          "evaluation": 13,
+          "fval": 443.3167943036001
+        },
+        {
+          "evaluation": 14,
+          "fval": 16.45987259003865
+        },
+        {
+          "evaluation": 15,
+          "fval": -132.66893789863013
+        },
+        {
+          "evaluation": 16,
+          "fval": 53.39265756207603
+        },
+        {
+          "evaluation": 17,
+          "fval": 286.2396666719926
+        },
+        {
+          "evaluation": 18,
+          "fval": 417.83004642401505
+        },
+        {
+          "evaluation": 19,
+          "fval": -848.0541063696596
+        },
+        {
+          "evaluation": 20,
+          "fval": 6.540846849539103
+        },
+        {
+          "evaluation": 21,
+          "fval": -6.062362899052168
+        },
+        {
+          "evaluation": 22,
+          "fval": 499.97465985740297
+        },
+        {
+          "evaluation": 23,
+          "fval": 504.6455701360313
+        },
+        {
+          "evaluation": 24,
+          "fval": 204.1780197793468
+        },
+        {
+          "evaluation": 25,
+          "fval": -470.72590359659273
+        },
+        {
+          "evaluation": 26,
+          "fval": -854.0045807475157
+        },
+        {
+          "evaluation": 27,
+          "fval": 124.30992340634994
+        },
+        {
+          "evaluation": 28,
+          "fval": -1162.2768212051024
+        },
+        {
+          "evaluation": 29,
+          "fval": -762.1779567706199
+        },
+        {
+          "evaluation": 30,
+          "fval": -1168.782695604302
+        },
+        {
+          "evaluation": 31,
+          "fval": -318.28847155150874
+        },
+        {
+          "evaluation": 32,
+          "fval": -1125.9759419529782
+        },
+        {
+          "evaluation": 33,
+          "fval": -1163.6355439093447
+        },
+        {
+          "evaluation": 34,
+          "fval": -1072.796099654388
+        },
+        {
+          "evaluation": 35,
+          "fval": -1069.2537154727631
+        },
+        {
+          "evaluation": 36,
+          "fval": -1153.8563927751966
+        },
+        {
+          "evaluation": 37,
+          "fval": -1173.5370686155052
+        },
+        {
+          "evaluation": 38,
+          "fval": -1217.0865916972818
+        },
+        {
+          "evaluation": 39,
+          "fval": -1226.8277953835475
+        },
+        {
+          "evaluation": 40,
+          "fval": -1233.4643385783427
+        },
+        {
+          "evaluation": 41,
+          "fval": -1232.4688034322257
+        },
+        {
+          "evaluation": 42,
+          "fval": -1207.9690461692924
+        },
+        {
+          "evaluation": 43,
+          "fval": -1236.0344700794483
+        },
+        {
+          "evaluation": 44,
+          "fval": -1232.3999078477607
+        },
+        {
+          "evaluation": 45,
+          "fval": -1235.8245845320812
+        },
+        {
+          "evaluation": 46,
+          "fval": -1232.4319179927274
+        },
+        {
+          "evaluation": 47,
+          "fval": -1235.910753362235
+        },
+        {
+          "evaluation": 48,
+          "fval": -1232.3454573660683
+        },
+        {
+          "evaluation": 49,
+          "fval": -1237.1164792863963
+        }
+      ],
+      "error": null
+    }
+  ]
+}

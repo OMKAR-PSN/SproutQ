@@ -1,0 +1,7 @@
+study,method,contribution,relevance_scope
+Farhi et al. [3],QAOA,Alternating cost/mixer layers,Binary ansatz; no food study
+Lucas [4],Ising / QUBO,Constraint penalties,Encoding foundation
+PuLP [5],LP/MILP toolkit,Objectives and constraints,Continuous allocation
+Clarke–Wright [6],Routing heuristic,Capacity-aware depot routes,Routing context; not implemented
+Zhou et al. [7],QAOA study,Initialization and optimization,Settings; different structure
+Blackburn–Scudder [8],Perishable logistics,Marginal value of time,Urgency motivation

@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-11-10T04:56:49.471535+00:00",
+  "queries": {
+    "datacite": {
+      "ok": true,
+      "count": 25,
+      "error": null
+    },
+    "zenodo": {
+      "ok": true,
+      "count": 16,
+      "error": null
+    },
+    "github": {
+      "unival_ok": false,
+      "mdrplib_ok": true
+    },
+    "socrata_catalog": {
+      "ok": true,
+      "count": 30,
+      "error": null
+    },
+    "nyc_specific": {
+      "4kc9_zrs2": true,
+      "wxyq_u5nd": false
+    },
+    "mendeley_pdz4cys2r7": {
+      "ok": true,
+      "error": null
+    },
+    "harvard_dataverse": {
+      "ok": true,
+      "count": 20,
+      "error": null
+    },
+    "open_meteo": {
+      "ok": true,
+      "error": null
+    }
+  }
+}

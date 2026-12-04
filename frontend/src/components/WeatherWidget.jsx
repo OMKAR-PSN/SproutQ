@@ -28,7 +28,7 @@ export default function WeatherWidget({ onClose, onNavigate }) {
         setCustomTemp(res.weather.temperature_c);
         setCustomRain(res.weather.rainfall_mm);
         setCustomHumidity(res.weather.humidity_pct);
-        setFeedback('Reset to real-time live Pune diurnal sensor feed.');
+        setFeedback('Weather reset; check source label for observed or synthetic fallback data.');
       } else {
         const res = await api.simulateWeather({ preset: presetKey });
         setWeather(res.weather);

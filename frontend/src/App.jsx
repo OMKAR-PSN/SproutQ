@@ -35,10 +35,7 @@ function Shell() {
     classicalResult, quantumResult, resetAll,
   } = useApp();
 
-  const [tab, setTab] = useState(
-    user?.role === 'vendor' ? 'supplier_portal' :
-    user?.role === 'user' ? 'user_portal' : 'admin_portal'
-  );
+  const [tab, setTab] = useState('setup');
   const [demoRunning, setDemoRunning] = useState(false);
 
   // Sync default tab if user role changes
@@ -309,7 +306,7 @@ function BackendPing() {
   useEffect(() => {
     let cancelled = false;
     function ping() {
-      fetch('http://localhost:8000/health')
+      fetch(`${(import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/$/, '')}/health`)
         .then(r => { if (!cancelled) setStatus(r.ok ? 'ok' : 'error'); })
         .catch(() => { if (!cancelled) setStatus('error'); });
     }

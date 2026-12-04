@@ -90,6 +90,9 @@ export function AppProvider({ children }) {
 
   // ---- Weather Intelligence State ----
   const [weather, setWeather] = useState({
+    source_label: "Demo defaults — weather unavailable",
+    source: "demo_defaults",
+    observed_at: null,
     temperature_c: 27.5,
     humidity_pct: 55,
     rainfall_mm: 0.0,
@@ -109,7 +112,7 @@ export function AppProvider({ children }) {
       try {
         const fallback = await api.getCurrentWeather('pune');
         setWeather(fallback);
-      } catch { /* fallback to current */ }
+      } catch { setWeather(previous => ({ ...previous, source_label: "Weather unavailable — retained scenario, not current observation", stale: true })); }
     }
   }, []);
 

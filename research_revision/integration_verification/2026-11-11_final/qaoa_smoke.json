@@ -1,0 +1,51 @@
+{
+  "instance_id": "460f1853-e416-4ecb-88f5-ef2ea2465081",
+  "solver": "qaoa",
+  "reps": 1,
+  "weather": {
+    "spoilage_multiplier": 1,
+    "transit_delay_multiplier": 1
+  },
+  "objective_value": 31.109193251244946,
+  "allocation_utility": 31.109193251244946,
+  "penalized_objective": 31.109193251244946,
+  "runtime_sec": 0.7836205959320068,
+  "assignments": [
+    {
+      "source": "SRC_PUN_01",
+      "ngo": "NGO_PUN_01",
+      "kg": 180.0
+    }
+  ],
+  "is_qaoa": true,
+  "error": null,
+  "model_type": "binary_baseline",
+  "execution": "classical_statevector_simulator",
+  "n_qubits": 1,
+  "status": "SUCCESS",
+  "solver_reported_objective": -31.109193251244946,
+  "total_shipped_kg": 180.0,
+  "validation": {
+    "is_valid": true,
+    "feasibility_status": "FEASIBLE",
+    "model_type": "binary_baseline",
+    "violations": [],
+    "warnings": [],
+    "safety_flags": [],
+    "metrics": {
+      "total_allocated_kg": 180.0,
+      "total_available_supply_kg": 180.0,
+      "total_ngo_demand_kg": 120.0,
+      "total_ngo_capacity_kg": 220.0,
+      "supply_utilization_pct": 100.0,
+      "demand_satisfaction_pct": 150.0,
+      "num_shipments": 1,
+      "ngo_load_kg": {
+        "NGO_PUN_01": 180.0
+      },
+      "ngo_capacity_utilization_pct": {
+        "NGO_PUN_01": 81.82
+      }
+    }
+  }
+}

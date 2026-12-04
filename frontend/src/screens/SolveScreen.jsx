@@ -1,43 +1,35 @@
-import { useState } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useApp } from '../context/AppContext';
 import { api } from '../utils/api';
 import {
   Cpu, Atom, GitCompare, Loader2, ChevronRight,
   CheckCircle, AlertCircle, Info, RotateCcw, HelpCircle,
   ChevronDown, ChevronUp, Lightbulb, TrendingUp, Clock, Target,
-  Thermometer, Sun, CloudRain, Flame,
+  Thermometer, Sun, CloudRain, Flame, Box, ShieldCheck, FileText, CheckCircle2
 } from 'lucide-react';
 import MapView from '../components/MapView';
 import MetricsSidebar from '../components/MetricsSidebar';
 import ComparisonTable from '../components/ComparisonTable';
 
-/* ── QAOA animated loading status ─────────────────────────────────── */
-const QAOA_PHASES = [
-  { text: 'Building Weather-Aware QUBO formulation…', ms: 0 },
-  { text: 'Encoding into quantum circuit Hamiltonian…', ms: 1200 },
-  { text: 'Running QAOA parameter optimisation loop…', ms: 2400 },
-  { text: 'Sampling optimal redistribution state…', ms: 3800 },
-  { text: 'Decoding quantum measurement…', ms: 5200 },
-];
-
-function QAOALoadingCard({ phase }) {
+/* ── Live Quantum Status Card ─────────────────────────────────────── */
+function QAOALiveProgressCard({ elapsedSec }) {
   return (
-    <div className="p-4 bg-orange-50 border border-orange-200 rounded-xl space-y-2">
-      {QAOA_PHASES.map((p, i) => {
-        const current = QAOA_PHASES.findIndex(x => x.text === phase);
-        const done    = i < current;
-        const active  = i === current;
-        return (
-          <div key={i} className={`flex items-center gap-3 text-sm font-medium transition-all duration-300 ${
-            active ? 'opacity-100' : done ? 'opacity-60' : 'opacity-25'
-          }`}>
-            {done   && <CheckCircle size={16} className="text-forest-500 shrink-0" />}
-            {active && <Loader2     size={16} className="text-brand-600 animate-spin shrink-0" />}
-            {!done && !active && <ChevronRight size={16} className="text-gray-300 shrink-0" />}
-            <span className={active ? 'text-brand-700 font-semibold' : 'text-gray-600'}>{p.text}</span>
-          </div>
-        );
-      })}
+    <div className="p-4 bg-orange-50 border border-orange-200 rounded-xl space-y-3">
+      <div className="flex items-center justify-between">
+        <span className="font-bold text-sm text-brand-800 flex items-center gap-2">
+          <Loader2 size={16} className="text-brand-600 animate-spin" />
+          Simulating QAOA Circuit...
+        </span>
+        <span className="text-xs font-mono font-bold text-brand-700 bg-orange-100 px-2 py-0.5 rounded">
+          {elapsedSec.toFixed(1)}s elapsed
+        </span>
+      </div>
+      <p className="text-xs text-gray-600">
+        Running baseline QAOA on a classical simulator; qubit count depends on eligible pairs.
+      </p>
+      <div className="w-full bg-orange-200 h-1.5 rounded-full overflow-hidden">
+        <div className="bg-brand-600 h-full w-2/3 animate-pulse rounded-full" />
+      </div>
     </div>
   );
 }
@@ -54,14 +46,14 @@ function QuantumInfoPopover({ onClose }) {
       <p>
         Each source–NGO pair maps to <strong>one qubit</strong>. Classical
         computers can simulate up to ~20 qubits before exponential scaling limits memory.
-        On actual quantum QPUs (like IBM Quantum Heron), the same QAOA formulation scales polynomially to city-wide food redistribution grids.
+        This local simulation does not establish quantum speedup or city-scale performance.
       </p>
     </div>
   );
 }
 
-/* ── Why Two Solvers? collapsible panel ───────────────────────────── */
-function WhyTwoSolvers() {
+/* ── Model Formulations collapsible panel ───────────────────────────── */
+function ModelFormulationsExplainer() {
   const [open, setOpen] = useState(false);
   return (
     <div className="rounded-xl border-2 border-indigo-100 bg-indigo-50 overflow-hidden">
@@ -71,7 +63,7 @@ function WhyTwoSolvers() {
       >
         <span className="flex items-center gap-2">
           <Lightbulb size={16} className="text-indigo-500" />
-          Why Hybrid Classical + Quantum?
+          Formulation Differences (LP vs Binary vs QAOA)
         </span>
         {open ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
       </button>
@@ -80,18 +72,27 @@ function WhyTwoSolvers() {
           <div className="flex gap-3 p-3 bg-green-50 rounded-lg border border-green-200">
             <span className="text-xl shrink-0">🟢</span>
             <div>
-              <p className="font-bold text-green-800">Classical Mixed-Integer LP (MILP)</p>
-              <p className="text-green-700 mt-0.5">
-                Evaluates fractional continuous splits, vehicle constraints, and weather urgency factors across hundreds of food nodes.
+              <p className="font-bold text-green-800">Continuous LP (Mass Flow in kg)</p>
+              <p className="text-green-700 mt-0.5 text-xs">
+                Fractional splits across transport routes. Directly models vehicle capacities, road transit times, and thermal spoilage mitigation.
+              </p>
+            </div>
+          </div>
+          <div className="flex gap-3 p-3 bg-blue-50 rounded-lg border border-blue-200">
+            <span className="text-xl shrink-0">📦</span>
+            <div>
+              <p className="font-bold text-blue-800">Capacity-Constrained Binary (Whole Batches)</p>
+              <p className="text-blue-700 mt-0.5 text-xs">
+                Indivisible batch routing with strict recipient storage capacity limits (sum of x_ij * s_i &le; C_j). Recipient demand and per-transfer vehicle limits are not enforced in this binary model.
               </p>
             </div>
           </div>
           <div className="flex gap-3 p-3 bg-purple-50 rounded-lg border border-purple-200">
             <span className="text-xl shrink-0">⚛️</span>
             <div>
-              <p className="font-bold text-purple-800">Quantum QAOA Formulation</p>
-              <p className="text-purple-700 mt-0.5">
-                Solves the combinatorial NP-hard matching problem via Ising Hamiltonians and thermal decay penalties, exploring all assignment superpositions simultaneously.
+              <p className="font-bold text-purple-800">Baseline QAOA QUBO (no recipient capacities)</p>
+              <p className="text-purple-700 mt-0.5 text-xs">
+                Maps each source-NGO edge to a binary qubit variable x_ij in [0, 1]. Enforces source exclusivity via quadratic penalty P * sum over unordered conflicting pairs x_ij x_ik.
               </p>
             </div>
           </div>
@@ -105,22 +106,27 @@ function WhyTwoSolvers() {
 function MetricCards({ classicalResult, quantumResult, compareResult }) {
   if (!classicalResult && !quantumResult) return null;
 
-  const gap = compareResult?.optimality_gap_pct ?? null;
+  const gap = compareResult?.comparison?.optimality_gap_pct ?? null;
+  const qaoaUnavailable = quantumResult?.status === 'UNAVAILABLE_NO_QISKIT';
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
       {/* Classical card */}
       <div className="bg-white rounded-2xl border-2 border-green-200 p-4 space-y-1 shadow-sm">
-        <p className="text-xs font-bold text-green-600 uppercase tracking-wider">🟢 Classical ILP</p>
+        <p className="text-xs font-bold text-green-600 uppercase tracking-wider">
+          🟢 Classical ({classicalResult?.solver === 'classical_binary_capacity' ? 'Capacity Binary' : classicalResult?.solver === 'classical_binary_baseline' ? 'Baseline Binary' : 'Continuous LP'})
+        </p>
         {classicalResult ? (
           <>
             <p className="text-3xl font-extrabold text-gray-900 tabular-nums">
-              {classicalResult.objective_value?.toFixed(0) ?? '—'}
+              {classicalResult.objective_value?.toFixed(2) ?? '—'}
             </p>
-            <p className="text-xs text-gray-500">objective efficiency score</p>
+            <p className="text-xs text-gray-500">
+              {!classicalResult.solver || classicalResult.solver === 'classical_continuous' ? 'mass flow score (kg basis)' : 'discrete QUBO score'}
+            </p>
             <div className="flex items-center gap-1 text-xs text-gray-500 pt-1">
               <Clock size={12} />
-              {classicalResult.runtime_s?.toFixed(3)}s runtime
+              {classicalResult.runtime_sec?.toFixed(4) ?? classicalResult.runtime_s?.toFixed(3)}s runtime
             </div>
           </>
         ) : <p className="text-gray-400 text-sm">Not run yet</p>}
@@ -130,16 +136,24 @@ function MetricCards({ classicalResult, quantumResult, compareResult }) {
       <div className="bg-white rounded-2xl border-2 border-purple-200 p-4 space-y-1 shadow-sm">
         <p className="text-xs font-bold text-purple-600 uppercase tracking-wider">⚛️ QAOA Quantum</p>
         {quantumResult ? (
-          <>
-            <p className="text-3xl font-extrabold text-gray-900 tabular-nums">
-              {quantumResult.objective_value?.toFixed(0) ?? '—'}
-            </p>
-            <p className="text-xs text-gray-500">QUBO objective score</p>
-            <div className="flex items-center gap-1 text-xs text-gray-500 pt-1">
-              <Clock size={12} />
-              {quantumResult.runtime_s?.toFixed(2)}s runtime
-            </div>
-          </>
+          qaoaUnavailable ? (
+            <>
+              <p className="text-lg font-bold text-amber-700 mt-1">QAOA unavailable</p>
+              <p className="text-xs text-gray-500">Qiskit unavailable in the running API environment</p>
+              <p className="text-xs text-blue-600 pt-1">No live quantum result</p>
+            </>
+          ) : (
+            <>
+              <p className="text-3xl font-extrabold text-gray-900 tabular-nums">
+                {quantumResult.objective_value?.toFixed(2) ?? '—'}
+              </p>
+              <p className="text-xs text-gray-500">QUBO objective score</p>
+              <div className="flex items-center gap-1 text-xs text-gray-500 pt-1">
+                <Clock size={12} />
+                {quantumResult.runtime_sec?.toFixed(2)}s runtime
+              </div>
+            </>
+          )
         ) : <p className="text-gray-400 text-sm">Not run yet</p>}
       </div>
 
@@ -153,16 +167,25 @@ function MetricCards({ classicalResult, quantumResult, compareResult }) {
             <p className={`text-3xl font-extrabold tabular-nums ${
               gap < 5 ? 'text-green-600' : 'text-amber-600'
             }`}>
-              {gap.toFixed(1)}%
+              {gap.toFixed(2)}%
             </p>
-            <p className="text-xs text-gray-500">QAOA vs Exact Brute-Force</p>
+            <p className="text-xs text-gray-500">QAOA vs same-model baseline exact</p>
             <p className={`text-xs font-semibold pt-1 ${
-              gap < 5 ? 'text-green-600' : 'text-amber-600'
+              gap < 2 ? 'text-green-600' : gap < 5 ? 'text-green-600' : 'text-amber-600'
             }`}>
-              {gap < 2 ? '✅ Near-optimal — quantum verified!' : gap < 5 ? '✅ Strong convergence' : '⚠️ Suboptimal'}
+              {gap < 0.01 ? '✅ Global optimum reached (0.00% gap)' : gap < 5 ? '✅ Strong convergence' : '⚠️ Suboptimal'}
             </p>
           </>
-        ) : <p className="text-gray-400 text-sm">Run comparison to evaluate gap</p>}
+        ) : (
+          <>
+            <p className="text-xl font-bold text-gray-400 tabular-nums mt-1">
+              {qaoaUnavailable ? 'Unavailable' : '—'}
+            </p>
+            <p className="text-xs text-gray-500">
+              {qaoaUnavailable ? 'No live optimality gap' : 'Run comparison to evaluate'}
+            </p>
+          </>
+        )}
       </div>
     </div>
   );
@@ -188,26 +211,43 @@ export default function SolveScreen() {
     loadingClassical, setLoadingClassical,
     loadingQuantum,   setLoadingQuantum,
     loadingCompare,   setLoadingCompare,
-    quantumPhase,     setQuantumPhase,
     error, setError, clearError,
     resetAll,
   } = useApp();
 
+  const [classicalModel, setClassicalModel] = useState('continuous');
   const [showQInfo, setShowQInfo] = useState(false);
+  const [elapsedSec, setElapsedSec] = useState(0);
+  const timerRef = useRef(null);
 
-  async function runQuantumPhases() {
-    for (const p of QAOA_PHASES) {
-      await new Promise(r => setTimeout(r, p.ms));
-      setQuantumPhase(p.text);
+  // Timer tracking for real elapsed duration
+  const startTimer = () => {
+    setElapsedSec(0);
+    const start = performance.now();
+    timerRef.current = setInterval(() => {
+      setElapsedSec((performance.now() - start) / 1000);
+    }, 100);
+  };
+
+  const stopTimer = () => {
+    if (timerRef.current) {
+      clearInterval(timerRef.current);
+      timerRef.current = null;
     }
-  }
+  };
+
+  useEffect(() => {
+    return () => stopTimer();
+  }, []);
 
   async function handleClassical() {
-    if (!instanceId) return;
+    if (!instanceId || loadingClassical || loadingQuantum || loadingCompare) return;
     setLoadingClassical(true);
     clearError();
+    setClassicalResult(null);
+    setCompareResult(null);
     try {
-      const res = await api.solveClassical(instanceId, weather);
+      const res = await api.solveClassical(instanceId, weather, classicalModel);
       setClassicalResult(res);
     } catch (e) {
       setError(friendlyError(e.message));
@@ -217,40 +257,41 @@ export default function SolveScreen() {
   }
 
   async function handleQuantum() {
-    if (!instanceId) return;
+    if (!instanceId || loadingClassical || loadingQuantum || loadingCompare) return;
     setLoadingQuantum(true);
     clearError();
-    setQuantumPhase(QAOA_PHASES[0].text);
-    const phasePromise = runQuantumPhases();
+    setQuantumResult(null);
+    setCompareResult(null);
+    startTimer();
     try {
       const res = await api.solveQuantum(instanceId, 2, weather);
-      await phasePromise;
       setQuantumResult(res);
     } catch (e) {
       setError(friendlyError(e.message));
     } finally {
+      stopTimer();
       setLoadingQuantum(false);
-      setQuantumPhase('');
     }
   }
 
   async function handleCompare() {
-    if (!instanceId) return;
+    if (!instanceId || loadingClassical || loadingQuantum || loadingCompare) return;
+    setClassicalResult(null);
     setLoadingCompare(true);
     clearError();
-    setQuantumPhase(QAOA_PHASES[0].text);
-    const phasePromise = runQuantumPhases();
+    setQuantumResult(null);
+    setCompareResult(null);
+    startTimer();
     try {
       const res = await api.solveCompare(instanceId, weather);
-      await phasePromise;
       setCompareResult(res);
       setClassicalResult(res.classical_ilp);
       setQuantumResult(res.qaoa);
     } catch (e) {
       setError(friendlyError(e.message));
     } finally {
+      stopTimer();
       setLoadingCompare(false);
-      setQuantumPhase('');
     }
   }
 
@@ -273,10 +314,10 @@ export default function SolveScreen() {
         <div>
           <h2 className="text-3xl font-bold text-gray-900 flex items-center gap-3">
             <Cpu size={32} className="text-brand-600" />
-            Quantum & ILP Redistribution Solvers
+            Redistribution Solvers & Comparison
           </h2>
           <p className="text-gray-500 mt-1">
-            Execute classical Mixed-Integer Linear Programming and Quantum Approximate Optimization Algorithm (QAOA) with weather penalties.
+            Execute classical Continuous LP, Capacity-Constrained Binary MILP, and simulated Quantum QAOA with weather awareness.
           </p>
         </div>
 
@@ -323,7 +364,7 @@ export default function SolveScreen() {
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-sm text-slate-900">
-                  Pune Weather Intelligence Active: {weather.temperature_c}°C &bull; {weather.condition || 'Clear'}
+                  Weather ({weather.source_label || 'Scenario / provenance unspecified'}; {weather.observed_at ? new Date(weather.observed_at * 1000).toISOString() : 'no observation timestamp'}; age {weather.age_seconds != null ? Math.round(weather.age_seconds) + 's' : 'N/A'}{weather.stale ? '; stale' : ''}): {weather.temperature_c}°C &bull; {weather.condition || 'Clear'}
                 </span>
                 <span style={{
                   fontSize: 10, fontWeight: 700,
@@ -334,7 +375,7 @@ export default function SolveScreen() {
                 </span>
               </div>
               <p className="text-xs text-slate-600 mt-0.5">
-                Arrhenius decay acceleration: <strong>{weather.spoilage_multiplier}x</strong> &bull; Rain road transit friction: <strong>+{Math.round(((weather.transit_delay_multiplier || 1.0) - 1.0) * 100)}%</strong> &bull; QAOA Hamiltonian urgency weight calibrated to <strong>{(5.0 * (weather.spoilage_multiplier || 1.15)).toFixed(2)}</strong>.
+                Thermal Spoilage Acceleration: <strong>{weather.spoilage_multiplier}x</strong> &bull; Rain Road Friction: <strong>+{Math.round(((weather.transit_delay_multiplier || 1.0) - 1.0) * 100)}%</strong> &bull; Urgency Priority Weight: <strong>{(5.0 * (weather.spoilage_multiplier || 1.15)).toFixed(2)}</strong>.
               </p>
             </div>
           </div>
@@ -342,27 +383,41 @@ export default function SolveScreen() {
       )}
 
       <div className="flex flex-col xl:flex-row gap-6 flex-1 min-h-0">
-        {/* ── Left: buttons + explainer + metrics ── */}
+        {/* ── Left: controls + formulations + metrics ── */}
         <div className="flex flex-col gap-4 w-full xl:w-80 shrink-0">
-          <WhyTwoSolvers />
+          <ModelFormulationsExplainer />
 
           {/* Action buttons */}
-          <div className="card space-y-3">
-            <h3 className="font-bold text-gray-800 text-lg">Run Solvers</h3>
+          <div className="card space-y-4">
+            <div>
+              <label className="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-1.5">
+                Classical Solver Formulation
+              </label>
+              <select
+                value={classicalModel}
+                onChange={(e) => setClassicalModel(e.target.value)}
+                disabled={anyLoading}
+                className="w-full text-sm font-semibold rounded-xl border border-gray-300 p-2.5 bg-white text-gray-800 focus:ring-2 focus:ring-emerald-500 focus:outline-none"
+              >
+                <option value="continuous">Continuous LP (Mass Flow kg)</option>
+                <option value="binary_capacity">Capacity-Constrained Binary</option>
+                <option value="binary_baseline">Research Baseline (Separable)</option>
+              </select>
+            </div>
 
-            {/* Classical */}
+            {/* Classical Button */}
             <button
               onClick={handleClassical}
               disabled={anyLoading}
               className="btn-secondary w-full justify-center"
             >
               {loadingClassical
-                ? <><Loader2 size={20} className="animate-spin" /> Solving…</>
-                : <><Cpu size={20} /> Run Classical ILP</>
+                ? <><Loader2 size={18} className="animate-spin" /> Solving Classical...</>
+                : <><Cpu size={18} /> Solve with Classical</>
               }
             </button>
 
-            {/* Quantum */}
+            {/* Quantum Button */}
             <div className="relative">
               <button
                 onClick={handleQuantum}
@@ -370,8 +425,8 @@ export default function SolveScreen() {
                 className="btn-primary w-full justify-center"
               >
                 {loadingQuantum
-                  ? <><Loader2 size={20} className="animate-spin" /> Quantum Running…</>
-                  : <><Atom size={20} /> Run Quantum (QAOA)</>
+                  ? <><Loader2 size={18} className="animate-spin" /> Running QAOA...</>
+                  : <><Atom size={18} /> Run Quantum QAOA (Simulated)</>
                 }
               </button>
 
@@ -392,27 +447,22 @@ export default function SolveScreen() {
               <button
                 onClick={handleCompare}
                 disabled={anyLoading}
-                className="btn-outline w-full justify-center"
+                className="btn-outline w-full justify-center text-sm"
               >
                 {loadingCompare
-                  ? <><Loader2 size={20} className="animate-spin" /> Comparing…</>
-                  : <><GitCompare size={20} /> Run Full Comparison</>
+                  ? <><Loader2 size={18} className="animate-spin" /> Running Comparison...</>
+                  : <><GitCompare size={18} /> Run Full Solver Comparison</>
                 }
               </button>
               <p className="text-xs text-gray-400 mt-2 text-center">
-                Runs all solvers + evaluates exact optimality gap in Pune grid
+                Solves continuous LP, capacity-constrained binary, and baseline QUBO
               </p>
             </div>
           </div>
 
-          {/* QAOA phase progress */}
-          {(loadingQuantum || loadingCompare) && quantumPhase && (
-            <div className="card p-4">
-              <p className="font-bold text-brand-700 mb-2 flex items-center gap-2">
-                <Atom size={18} className="animate-pulse" /> Quantum Progress
-              </p>
-              <QAOALoadingCard phase={quantumPhase} />
-            </div>
+          {/* Real-time QAOA progress card */}
+          {(loadingQuantum || loadingCompare) && (
+            <QAOALiveProgressCard elapsedSec={elapsedSec} />
           )}
 
           {/* Metrics sidebar */}
@@ -454,9 +504,9 @@ export default function SolveScreen() {
           </div>
 
           {/* Comparison table */}
-          {(classicalResult || quantumResult) && (
+          {(classicalResult || quantumResult || compareResult) && (
             <div className="card">
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Side-by-Side Optimization Comparison</h3>
+              <h3 className="text-xl font-bold text-gray-900 mb-4">Optimization Comparison & Formulation Audit</h3>
               <ComparisonTable
                 classicalResult={classicalResult}
                 quantumResult={quantumResult}

@@ -1,0 +1,21 @@
+Donation_ID,Donor_ID,Food_Type,Weight_kg,Pickup_Location,Pickup_Time,Status
+1,1022,Non-Vegetarian,2.78,Suburb,1/1/2025,Approved
+2,1036,Non-Vegetarian,0.96,City Center,2/1/2025,Approved
+3,1785,Non-Vegetarian,4.25,Suburb,3/1/2025,Delivered
+4,1626,Non-Vegetarian,3.58,Suburb,4/1/2025,Delivered
+5,1018,Vegetarian,4.69,Suburb,5/1/2025,Pending
+6,1431,Vegetarian,4.22,Industrial Area,6/1/2025,Delivered
+7,1654,Non-Vegetarian,3.14,Suburb,7/1/2025,Approved
+8,1419,Non-Vegetarian,2.02,Downtown,8/1/2025,Pending
+9,1572,Vegetarian,1.9,City Center,9/1/2025,Delivered
+10,1259,Vegetarian,4.04,Suburb,10/1/2025,Pending
+11,1334,Non-Vegetarian,1.11,Suburb,11/1/2025,Pending
+12,1678,Vegetarian,4.64,Suburb,12/1/2025,Delivered
+13,1191,Non-Vegetarian,1.6,Suburb,13/1/2025,Delivered
+14,1219,Vegetarian,4.79,City Center,14/1/2025,Pending
+15,1794,Vegetarian,1.02,Suburb,15/1/2025,Pending
+16,1479,Non-Vegetarian,0.75,Suburb,16/1/2025,Delivered
+17,1254,Non-Vegetarian,1.63,Industrial Area,17/1/2025,Approved
+18,1202,Vegetarian,0.77,Suburb,18/1/2025,Pending
+19,1491,Non-Vegetarian,3.98,Suburb,19/1/2025,Delivered
+20,1099,Vegetarian,4.91,Suburb,20/1/2025,Pending

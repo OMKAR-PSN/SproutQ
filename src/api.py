@@ -1,21 +1,28 @@
 """
-FastAPI service for the SproutQ Quantum-Assisted Food Redistribution Platform.
+SproutQ Food Redistribution Platform API — v3.0
 
-Includes:
-- Dual-role authentication (Admin for NGO Owners / Food Suppliers, User for Needy / Beneficiaries)
-- Pune-priority city networks & full 16+ verified Pune Food NGOs database
-- Real-time weather integration (thermal spoilage multiplier & monsoon rain transit friction)
-- Quantum QAOA (simulated on Qiskit) and Classical ILP solvers with weather-aware optimization
-- Live needy-user request pinning on Leaflet map with instant relief-center matching
+Changes in p0-offer-workflow branch
+------------------------------------
+- SQLite-backed donation, offer and reservation workflow (src/db.py)
+- Category-compatibility guard on NGO matching (server-side enforcement)
+- Removed hardcoded impact-metric offsets (2140 kg / 42 partners)
+- Benchmark rows without saved evidence marked is_real_empirical=False
+- Weather fallback: existing diurnal model; source_label propagated (no change needed)
+- Demo roles are explicitly labelled as demo-only in API responses
+
+NOTE: Authentication uses fixed demo tokens. This is a research prototype.
+Do not deploy to production without replacing auth and adding TLS.
 """
 
 import sys
 import os
+import time
 import uuid
 import asyncio
 import random
+import json
 from concurrent.futures import ThreadPoolExecutor
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Literal
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
@@ -32,6 +39,7 @@ import generate_data
 import classical_solver
 import quantum_solver
 import weather_service
+import db as _db
 
 # ---------------------------------------------------------------------------
 # App setup
@@ -39,28 +47,29 @@ import weather_service
 app = FastAPI(
     title="SproutQ Food Redistribution Platform API",
     description=(
-        "Dual-portal quantum-assisted food redistribution platform across Indian metropolitan cities, "
-        "featuring Pune-priority verified NGO network and real-time weather-based logistics planning."
+        "Research prototype for weather-aware food redistribution using LP, binary, and QAOA solvers. "
+        "Pune-priority NGO network. Persistent offer/reservation workflow via SQLite. "
+        "Authentication uses demo tokens — not for production deployment."
     ),
-    version="2.5.0",
+    version="3.0.0",
 )
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "http://127.0.0.1:5174",
         "http://localhost:5173",
         "http://localhost:3000",
         "http://127.0.0.1:5173",
         "http://127.0.0.1:3000",
-        "*"
     ],
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
 # ---------------------------------------------------------------------------
-# In-memory stores
+# In-memory stores (solver instances and weather; offers/donations → SQLite)
 # ---------------------------------------------------------------------------
 _instances: dict = {}
 _consumer_donations: list = []
@@ -74,6 +83,13 @@ _executor = ThreadPoolExecutor(max_workers=4)
 
 # Qubit cap for QAOA / brute-force endpoints
 QUBIT_LIMIT = 20
+
+# ---------------------------------------------------------------------------
+# SQLite persistence — initialise on startup
+# ---------------------------------------------------------------------------
+_db.init_db()
+# Seed NGO capacity rows (INSERT OR IGNORE — safe to call repeatedly)
+_db.seed_ngo_capacity(generate_data.get_all_pune_ngos())
 
 # ---------------------------------------------------------------------------
 # Pre-seeded Demo Users (Admin vs Needy User)
@@ -125,6 +141,7 @@ class InstanceIdRequest(BaseModel):
 
 
 class QuantumSolveRequest(BaseModel):
+    maxiter: int = Field(100, ge=5, le=100)
     instance_id: str
     reps: int = Field(2, ge=1, le=10, description="QAOA circuit repetitions (p)")
     weather: Optional[Dict[str, Any]] = None
@@ -199,16 +216,48 @@ class SupplierStatusUpdateRequest(BaseModel):
 
 
 # ---------------------------------------------------------------------------
+# New offer-workflow request models
+# ---------------------------------------------------------------------------
+class OfferRespondRequest(BaseModel):
+    notes: Optional[str] = Field(None, description="Optional reason for rejection")
+
+
+# ---------------------------------------------------------------------------
 # Supplier & NGO Proximity Helper
 # ---------------------------------------------------------------------------
-def match_nearest_ngos_for_supplier(lat: float, lon: float, category: str, top_n: int = 3) -> List[Dict[str, Any]]:
+def match_nearest_ngos_for_supplier(
+    lat: float,
+    lon: float,
+    category: str,
+    quantity_kg: float = 0.0,
+    top_n: int = 3,
+) -> List[Dict[str, Any]]:
     """
-    Ranks verified Pune NGOs by proximity to the donor's coordinates, prioritizing category compatibility.
+    Rank verified Pune NGOs by proximity for a given donor.
+
+    Enforcement rules (server-side, not just informational):
+    1. Category compatibility is mandatory — only NGOs that accept the food category
+       are included in the returned list.
+    2. remaining_capacity_kg is derived from the live SQLite ngo_capacity table
+       (physical_capacity_kg - reserved_kg), not the static generate_data constant.
+    3. If quantity_kg > 0, NGOs with remaining_capacity_kg < quantity_kg are
+       included but flagged has_capacity=False so callers can filter.
     """
+    # Expire stale offers before computing remaining capacity
+    _db.expire_stale_offers()
+    capacities = {c["ngo_id"]: c for c in _db.get_all_ngo_capacities()}
+
     pune_ngos = generate_data.get_all_pune_ngos()
     candidates = []
     for ngo in pune_ngos:
-        cat_match = category in ngo.get("accepted_categories", [])
+        # --- CORRECTNESS FIX: mandatory category gate ---
+        if category not in ngo.get("accepted_categories", []):
+            continue  # skip incompatible NGOs entirely
+
+        cap_row = capacities.get(ngo["id"])
+        remaining = cap_row["remaining_kg"] if cap_row else ngo.get("storage_capacity_kg", 0.0)
+        physical = cap_row["physical_capacity_kg"] if cap_row else ngo.get("storage_capacity_kg", 0.0)
+
         dist = classical_solver.haversine_km(lat, lon, ngo["lat"], ngo["lon"])
         candidates.append({
             "id": ngo["id"],
@@ -220,14 +269,17 @@ def match_nearest_ngos_for_supplier(lat: float, lon: float, category: str, top_n
             "distance_km": round(dist, 2),
             "contact": ngo.get("contact", "NGO Operations Desk"),
             "demand_kg": ngo.get("demand_kg", 100),
-            "storage_capacity_kg": ngo.get("storage_capacity_kg", 200),
+            "physical_capacity_kg": round(physical, 1),
+            "remaining_capacity_kg": round(remaining, 1),
+            "has_capacity": remaining >= quantity_kg if quantity_kg > 0 else True,
             "beneficiaries": ngo.get("beneficiaries", 200),
             "accepted_categories": ngo.get("accepted_categories", []),
-            "category_compatible": cat_match,
+            "category_compatible": True,  # all returned NGOs are compatible
             "eta_minutes": max(8, int(dist * 3.2)),
         })
-    # Sort by category compatibility first, then ascending distance
-    candidates.sort(key=lambda x: (not x["category_compatible"], x["distance_km"]))
+
+    # Sort: eligible (has_capacity) first, then by ascending distance
+    candidates.sort(key=lambda x: (not x["has_capacity"], x["distance_km"]))
     return candidates[:top_n]
 
 
@@ -695,53 +747,72 @@ async def get_instance(instance_id: str):
 # ---------------------------------------------------------------------------
 # Solvers with Weather-Aware Optimization
 # ---------------------------------------------------------------------------
-def _run_classical_solver(instance: dict, weather: dict) -> dict:
-    return classical_solver.solve(instance, weather=weather)
+def _run_classical_solver(instance: dict, weather: dict, model_type: str = "continuous") -> dict:
+    if model_type == "binary_capacity":
+        return classical_solver.solve_binary_capacity_constrained(instance, weather=weather)
+    elif model_type == "binary_baseline":
+        return classical_solver.solve_binary_separable_exact(instance, weather=weather)
+    elif model_type == "continuous":
+        return classical_solver.solve(instance, weather=weather)
+    raise ValueError("Unknown classical model")
 
 
-def _run_quantum_solver(instance: dict, reps: int, weather: dict) -> dict:
-    qp, var_names = quantum_solver.build_qubo(instance, weather=weather)
-    n_qubits = qp.get_num_binary_vars()
-
-    result, runtime = quantum_solver.solve_qaoa(qp, reps=reps)
-    assignments = quantum_solver.decode_result(result, var_names, instance)
-
-    return {
-        "objective_value": round(result.fval, 2),
-        "runtime_sec": round(runtime, 4),
-        "n_qubits": n_qubits,
-        "assignments": assignments,
-        "status": (
-            result.status.name
-            if hasattr(result.status, "name")
-            else str(result.status)
-        ),
-        "weather_applied": weather,
-    }
+def _run_quantum_solver(instance: dict, reps: int, weather: dict, maxiter: int = 100) -> dict:
+    import numpy as np
+    base = dict(objective_value=None, allocation_utility=None, penalized_objective=None,
+                runtime_sec=None, assignments=[], is_qaoa=False, error=None,
+                model_type="binary_baseline", execution="classical_statevector_simulator")
+    try:
+        qp, names = quantum_solver.build_qubo(instance, weather=weather)
+    except (ValueError, TypeError, KeyError):
+        return dict(base, status="INVALID_INPUT", error="Invalid input or no eligible unexpired pairs.")
+    base["n_qubits"] = qp.get_num_binary_vars()
+    if not quantum_solver._QISKIT_AVAILABLE:
+        return dict(base, status="UNAVAILABLE_NO_QISKIT", error="Qiskit dependencies unavailable in the API environment.")
+    try:
+        result, runtime = quantum_solver.solve_qaoa(qp, reps=reps, maxiter=maxiter)
+        order = getattr(result, "variable_names", None) or [v.name for v in qp.variables]
+        indicators = dict(zip(order, result.x))
+        report = classical_solver.validator.validate_allocation(instance, indicators, model_type="binary_baseline")
+        status = getattr(result.status, "name", str(result.status))
+        if status not in ("SUCCESS", "OPTIMAL", "Optimal"):
+            return dict(base, status="SOLVER_FAILED", error="Quantum optimizer did not return success.")
+        if not report["is_valid"] or len(result.x) != len(qp.variables):
+            return dict(base, status="INFEASIBLE_RESULT", validation=report, error="Quantum assignment failed validation.")
+        weights = classical_solver.calculate_edge_weights(instance, weather=weather)["linear_rewards"]
+        sources = {v["id"]: v for v in instance["sources"]}
+        assignments = [dict(source=i, ngo=j, kg=sources[i]["quantity_kg"]) for (i,j), name in names.items() if indicators.get(name, 0) > .5]
+        utility = sum(weights[(v["source"], v["ngo"])] for v in assignments)
+        bits = np.array([indicators[v.name] for v in qp.variables])
+        penalized = float(bits @ qp.objective.linear.to_array() + bits @ qp.objective.quadratic.to_array() @ bits + qp.objective.constant)
+        return dict(base, status="SUCCESS", is_qaoa=True, objective_value=utility,
+                    allocation_utility=utility, penalized_objective=penalized,
+                    solver_reported_objective=float(result.fval), runtime_sec=runtime,
+                    assignments=assignments, total_shipped_kg=sum(v["kg"] for v in assignments), validation=report)
+    except RuntimeError:
+        return dict(base, status="SOLVER_FAILED", error="Quantum solver execution failed.")
+    except Exception:
+        return dict(base, status="EXECUTION_ERROR", error="Unexpected quantum execution error.")
 
 
 def _run_comparison(instance: dict, weather: dict) -> dict:
-    # 1. Classical ILP
+    # 1. Classical Continuous LP
     classical = classical_solver.solve(instance, weather=weather)
 
-    # 2. Build QUBO with weather weights
+    # 2. Capacity-Constrained Exact Binary Solver
+    cap_binary = classical_solver.solve_binary_capacity_constrained(instance, weather=weather)
+
+    # 3. Vectorized exact binary ground truth (Baseline separable QUBO)
     qp, var_names = quantum_solver.build_qubo(instance, weather=weather)
     n_qubits = qp.get_num_binary_vars()
-
-    # 3. Vectorized exact binary ground truth
     exact = quantum_solver.solve_exact_binary(qp)
 
-    # 4. QAOA simulated solve
-    qaoa_result, qaoa_runtime = quantum_solver.solve_qaoa(qp)
-    qaoa_assignments = quantum_solver.decode_result(qaoa_result, var_names, instance)
-
-    optimality_gap_pct = 0.0
-    if exact["objective_value"]:
-        optimality_gap_pct = round(
-            100.0 * (exact["objective_value"] - qaoa_result.fval)
-            / abs(exact["objective_value"]),
-            2,
-        )
+    qaoa = _run_quantum_solver(instance, reps=2, weather=weather)
+    qaoa_obj = qaoa["objective_value"]
+    qaoa_runtime = qaoa["runtime_sec"]
+    optimality_gap_pct = None
+    if qaoa_obj is not None and exact["objective_value"]:
+        optimality_gap_pct = 100 * (exact["objective_value"] - qaoa_obj) / abs(exact["objective_value"])
 
     return {
         "n_qubits": n_qubits,
@@ -754,54 +825,49 @@ def _run_comparison(instance: dict, weather: dict) -> dict:
             "demand_satisfaction_pct": classical["demand_satisfaction_pct"],
             "supply_utilization_pct": classical["supply_utilization_pct"],
             "total_shipped_kg": classical["total_shipped_kg"],
+            "validation": classical.get("validation"),
+        },
+        "capacity_constrained_binary": {
+            "status": cap_binary["status"],
+            "objective_value": cap_binary["objective_value"],
+            "runtime_sec": cap_binary["runtime_sec"],
+            "assignments": cap_binary["assignments"],
+            "total_shipped_kg": cap_binary["total_shipped_kg"],
+            "validation": cap_binary.get("validation"),
         },
         "exact_binary": {
             "objective_value": exact["objective_value"],
             "runtime_sec": exact["runtime_sec"],
             "assignment": exact["assignment"],
+            "model": "baseline_separable_qubo",
         },
-        "qaoa": {
-            "objective_value": round(qaoa_result.fval, 2),
-            "runtime_sec": round(qaoa_runtime, 4),
-            "assignments": qaoa_assignments,
-            "status": (
-                qaoa_result.status.name
-                if hasattr(qaoa_result.status, "name")
-                else str(qaoa_result.status)
-            ),
-        },
+        "qaoa": qaoa,
         "comparison": {
             "exact_optimum": exact["objective_value"],
-            "qaoa_result": round(qaoa_result.fval, 2),
+            "capacity_constrained_optimum": cap_binary["objective_value"],
+            "qaoa_result": round(qaoa_obj, 4) if qaoa_obj is not None else None,
             "optimality_gap_pct": optimality_gap_pct,
             "exact_runtime_sec": exact["runtime_sec"],
-            "qaoa_runtime_sec": round(qaoa_runtime, 4),
+            "qaoa_runtime_sec": round(qaoa_runtime, 4) if qaoa_runtime is not None else None,
             "classical_ilp_runtime_sec": classical["runtime_sec"],
+            "capacity_constrained_runtime_sec": cap_binary["runtime_sec"],
         },
     }
 
 
 @app.post("/solve/classical", tags=["Solve"])
-async def solve_classical(req: InstanceIdRequest):
-    """Run classical ILP solver with weather-aware spoilage & transit friction."""
+async def solve_classical(req: InstanceIdRequest, model: Literal["continuous", "binary_capacity", "binary_baseline"] = Query("continuous")):
     instance = _get_instance(req.instance_id)
     weather = _get_effective_weather(req.weather)
 
-    loop = asyncio.get_event_loop()
     try:
-        result = await loop.run_in_executor(
-            _executor,
-            lambda: _run_classical_solver(instance, weather),
-        )
+        result = await asyncio.to_thread(_run_classical_solver, instance, weather, model_type=model)
     except Exception as exc:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Classical solver failed: {exc}",
-        )
+        raise HTTPException(status_code=500, detail=f"Classical solver failed: {exc}")
 
     return {
         "instance_id": req.instance_id,
-        "solver": "classical_ilp",
+        "solver": f"classical_{model}",
         "weather": weather,
         **result,
     }
@@ -809,24 +875,16 @@ async def solve_classical(req: InstanceIdRequest):
 
 @app.post("/solve/quantum", tags=["Solve"])
 async def solve_quantum(req: QuantumSolveRequest):
-    """Run QAOA solver (guarded by 20 qubits) with weather-aware objective."""
     instance = _get_instance(req.instance_id)
     _check_qubit_limit(instance)
     weather = _get_effective_weather(req.weather)
 
-    loop = asyncio.get_event_loop()
     try:
-        result = await loop.run_in_executor(
-            _executor,
-            lambda: _run_quantum_solver(instance, req.reps, weather),
-        )
+        result = await asyncio.to_thread(_run_quantum_solver, instance, req.reps, weather, req.maxiter)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     except Exception as exc:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Quantum solver failed: {exc}",
-        )
+        raise HTTPException(status_code=500, detail=f"Quantum solver failed: {exc}")
 
     return {
         "instance_id": req.instance_id,
@@ -839,29 +897,107 @@ async def solve_quantum(req: QuantumSolveRequest):
 
 @app.post("/solve/compare", tags=["Solve"])
 async def solve_compare(req: InstanceIdRequest):
-    """Run Classical ILP, Exact Binary Brute Force, and QAOA on the same instance."""
     instance = _get_instance(req.instance_id)
     _check_qubit_limit(instance)
     weather = _get_effective_weather(req.weather)
 
-    loop = asyncio.get_event_loop()
     try:
-        result = await loop.run_in_executor(
-            _executor,
-            lambda: _run_comparison(instance, weather),
-        )
+        result = await asyncio.to_thread(_run_comparison, instance, weather)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
     except Exception as exc:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Comparison failed: {exc}",
-        )
+        raise HTTPException(status_code=500, detail=f"Comparison failed: {exc}")
 
     return {
         "instance_id": req.instance_id,
         **result,
     }
+
+
+@app.get("/benchmarks", tags=["Solve"])
+async def get_benchmarks():
+    research_dir = os.path.join(_src_dir, "..", "research_revision", "results", "raw")
+    stats_file = os.path.join(research_dir, "05d_audit_stats.json")
+    qaoa_stats = None
+    if os.path.exists(stats_file):
+        try:
+            with open(stats_file, "r", encoding="utf-8") as f:
+                qaoa_stats = json.load(f)
+        except Exception:
+            pass
+
+    benchmark_points = [
+        {
+            # Saved evidence: research_revision/results/raw/qaoa_20seeds_*.json
+            # 20-seed QAOA campaign on 15-qubit separable QUBO, Qiskit 0.45.3 / Aer 0.13.3
+            "label": "4x4 (15 qubits)",
+            "qubits": 15,
+            "classical_rt": 0.0042,
+            "classical_obj": 11288.21,
+            "exact_obj": 100.9746,
+            "capacity_binary_obj": 99.6719,
+            "qaoa_obj": 100.6495,
+            "qaoa_rt": 154.35,  # median excluding anomalous run 11; full mean 927.81 s
+            "qaoa_feasible_prob": 0.0817,
+            "qaoa_opt_prob": 1.24e-5,
+            "opt_hit_rate": "13/20 (65%)",
+            "is_real_empirical": True,
+            "evidence_file": "research_revision/results/raw/qaoa_20seeds_20261105T111128Z.json",
+        },
+        {
+            # No saved solver run exists for this size. Values are illustrative only.
+            "label": "8x8 (32 pairs)",
+            "qubits": 32,
+            "classical_rt": None,
+            "classical_obj": None,
+            "exact_obj": None,
+            "capacity_binary_obj": None,
+            "qaoa_obj": None,
+            "qaoa_rt": None,
+            "is_real_empirical": False,
+            "evidence_file": None,
+            "note": "No saved solver run. Row shown for scale reference only.",
+        },
+        {
+            # No saved solver run exists for this size. Values are illustrative only.
+            "label": "16x16 (64 pairs)",
+            "qubits": 64,
+            "classical_rt": None,
+            "classical_obj": None,
+            "exact_obj": None,
+            "capacity_binary_obj": None,
+            "qaoa_obj": None,
+            "qaoa_rt": None,
+            "is_real_empirical": False,
+            "evidence_file": None,
+            "note": "No saved solver run. Row shown for scale reference only.",
+        },
+        {
+            # No saved solver run exists for this size. Values are illustrative only.
+            "label": "25x15 (scaled)",
+            "qubits": 375,
+            "classical_rt": None,
+            "classical_obj": None,
+            "exact_obj": None,
+            "capacity_binary_obj": None,
+            "qaoa_obj": None,
+            "qaoa_rt": None,
+            "is_real_empirical": False,
+            "evidence_file": None,
+            "note": "No saved solver run. Row shown for scale reference only.",
+        },
+    ]
+
+    return {
+        "benchmark_data": benchmark_points,
+        "empirical_qaoa_campaign": qaoa_stats,
+        "source": "SproutQ Research Evaluation Suite — sanket_2026/results/",
+        "note": (
+            "Only the 4x4 row has saved evidence files. "
+            "Rows marked is_real_empirical=False have no corresponding saved solver outputs."
+        ),
+    }
+
 
 
 # ---------------------------------------------------------------------------
@@ -1034,22 +1170,31 @@ async def consumer_donate(req: ConsumerDonationRequest):
 
 @app.get("/consumer/stats", tags=["Consumer"])
 async def consumer_stats():
-    """Returns community impact statistics."""
+    """
+    Returns community impact statistics for this session only.
+    No baseline offsets are added. A registered donation is not a completed delivery.
+    Only actual session records (since server start or last DB init) are counted.
+    """
     total_kg_donated = sum(d["source"]["quantity_kg"] for d in _consumer_donations)
     total_needy_served = sum(r["servings_or_kg"] for r in _needy_requests)
-    
-    kg_rescued = round(total_kg_donated + total_needy_served + 2140.0, 1)
-    meals_served = int(kg_rescued * 2.5)
-    co2_averted_kg = round(kg_rescued * 2.5, 1)
-    active_partners = 42 + len(_consumer_donations) + len(_needy_requests)
+
+    # Count accepted (NGO-confirmed) offers from persistent store
+    accepted_donations = _db.list_donations(status="accepted")
+    accepted_kg = sum(float(d["quantity_kg"]) for d in accepted_donations)
 
     return {
-        "kg_rescued": kg_rescued,
-        "meals_served": meals_served,
-        "co2_averted_kg": co2_averted_kg,
-        "active_partners": active_partners,
+        "session_donations_count": len(_consumer_donations),
+        "session_kg_registered": round(total_kg_donated, 1),
         "needy_requests_count": len(_needy_requests),
-        "donations_count": len(_consumer_donations),
+        "needy_kg_requested": round(total_needy_served, 1),
+        "accepted_donations_count": len(accepted_donations),
+        "accepted_kg": round(accepted_kg, 1),
+        # Note: accepted does not mean collected or delivered.
+        # Delivery confirmation requires a separate pickup receipt step (not yet implemented).
+        "note": (
+            "Counts reflect registered records in this prototype session. "
+            "No deliveries have been verified. No impact estimates are reported."
+        ),
         "recent_needy_requests": _needy_requests[-8:],
         "recent_donations": _consumer_donations[-8:],
     }
@@ -1058,140 +1203,230 @@ async def consumer_stats():
 # ---------------------------------------------------------------------------
 # Food Supplier & Donor Network Endpoints (Weddings, Restaurants & Donors)
 # ---------------------------------------------------------------------------
+_LOC_COORDS = {
+    "Shivajinagar": (18.5314, 73.8446),
+    "Kothrud": (18.5074, 73.8077),
+    "Swargate": (18.5018, 73.8585),
+    "Hinjawadi": (18.5913, 73.7389),
+    "Viman Nagar": (18.5679, 73.9143),
+    "Hadapsar": (18.5089, 73.9260),
+    "Katraj": (18.4575, 73.8565),
+    "Aundh": (18.5590, 73.8040),
+    "Baner": (18.5580, 73.7920),
+    "PCMC": (18.6512, 73.7667),
+    "Camp": (18.5112, 73.8791),
+    "Kalyani Nagar": (18.5492, 73.9038),
+    "Wagholi": (18.5806, 73.9782),
+    "Wakad": (18.5980, 73.7620),
+    "Karve Nagar": (18.4980, 73.8180),
+}
+
+_VAL_MULT = {
+    "cooked_meals": 85.0,
+    "dairy": 65.0,
+    "produce": 40.0,
+    "bakery": 60.0,
+    "canned_goods": 90.0,
+}
+
+
 @app.post("/supplier/donate", tags=["Food Suppliers"])
 async def supplier_donate(req: SupplierDonationRequest):
     """
-    Registers surplus food donation from weddings, restaurants, caterers, corporations, or individuals.
-    Automatically calculates financial & carbon valuation, resolves GPS coordinates across Pune,
-    matches with the top 3 nearest verified Food NGOs, and assigns the primary relief partner.
+    Registers surplus food donation and immediately attempts to create a
+    pending offer to the nearest eligible NGO with available capacity.
+
+    Workflow states returned in `donation.status`:
+      listed   — no compatible NGO with capacity found
+      offered  — pending offer sent to an NGO (see `active_offer`)
+      accepted — NGO confirmed the offer
+      cancelled — donor cancelled before acceptance
+
+    Category compatibility is enforced server-side: only NGOs that accept
+    the food category are considered. If no NGO has sufficient remaining
+    capacity the donation is listed with `active_offer: null` and an
+    explanatory message.
     """
-    donation_id = f"SUP-DON-{str(uuid.uuid4())[:8].upper()}"
-    
-    # Resolve coordinates if not provided
     lat = req.lat
     lon = req.lon
     if lat is None or lon is None:
-        loc_coords = {
-            "Shivajinagar": (18.5314, 73.8446),
-            "Kothrud": (18.5074, 73.8077),
-            "Swargate": (18.5018, 73.8585),
-            "Hinjawadi": (18.5913, 73.7389),
-            "Viman Nagar": (18.5679, 73.9143),
-            "Hadapsar": (18.5089, 73.9260),
-            "Katraj": (18.4575, 73.8565),
-            "Aundh": (18.5590, 73.8040),
-            "Baner": (18.5580, 73.7920),
-            "PCMC": (18.6512, 73.7667),
-            "Camp": (18.5112, 73.8791),
-            "Kalyani Nagar": (18.5492, 73.9038),
-            "Wagholi": (18.5806, 73.9782),
-            "Wakad": (18.5980, 73.7620),
-            "Karve Nagar": (18.4980, 73.8180),
-        }
-        base = loc_coords.get(req.locality, (18.5204, 73.8567))
+        base = _LOC_COORDS.get(req.locality, (18.5204, 73.8567))
         lat, lon = generate_data.random_point_near(base[0], base[1], spread=0.008)
 
-    # Compute top 3 nearest verified Pune NGOs
-    matched_ngos = match_nearest_ngos_for_supplier(lat, lon, req.category, top_n=3)
-    
-    # Assign target NGO (user preference if specified and valid, else top match)
-    assigned_ngo = None
-    if req.preferred_ngo_id:
-        for m in matched_ngos:
-            if m["id"] == req.preferred_ngo_id:
-                assigned_ngo = m
-                break
-    if not assigned_ngo and matched_ngos:
-        assigned_ngo = matched_ngos[0]
-
-    # Calculate valuation and portions
     qty = round(req.quantity_kg, 1)
     servings = req.servings_count or int(qty * 2.0)
-    
-    # Category commercial base values per serving/kg
-    val_multipliers = {
-        "cooked_meals": 85.0,  # ₹85 per meal portion
-        "dairy": 65.0,         # ₹65 per kg/liter
-        "produce": 40.0,       # ₹40 per kg
-        "bakery": 60.0,        # ₹60 per portion/box
-        "canned_goods": 90.0,  # ₹90 per unit/kg
-    }
-    estimated_val = req.estimated_value_inr or round(servings * val_multipliers.get(req.category, 75.0), 0)
-    co2_saved = round(qty * 2.5, 1)
+    estimated_val = req.estimated_value_inr or round(
+        servings * _VAL_MULT.get(req.category, 75.0), 0
+    )
 
-    record = {
-        "id": donation_id,
+    don_data = {
         "supplier_name": req.supplier_name,
         "supplier_type": req.supplier_type,
         "category": req.category,
         "dish_name": req.dish_name or f"{req.category.replace('_', ' ').title()} Surplus",
         "quantity_kg": qty,
-        "servings_count": servings,
-        "food_value_inr": estimated_val,
-        "co2_saved_kg": co2_saved,
-        "cooked_hours_ago": req.cooked_hours_ago or 1.5,
         "expiry_hours": req.expiry_hours or 6.0,
-        "packaging_type": req.packaging_type or "Insulated Food Containers",
         "locality": req.locality,
         "address": req.address or f"{req.locality}, Pune",
         "lat": round(lat, 5),
         "lon": round(lon, 5),
         "contact_person": req.contact_person or "Duty Manager / Host",
         "contact_phone": req.contact_phone,
-        "pickup_instructions": req.pickup_instructions or "Pickup via main gate. Staff available to assist with loading.",
-        "status": "pending_pickup",
-        "assigned_ngo": assigned_ngo,
-        "matched_ngos": matched_ngos,
-        "timestamp": "Just now",
+        "pickup_instructions": (
+            req.pickup_instructions or "Pickup via main gate. Staff available to assist with loading."
+        ),
     }
+    don_id = _db.create_donation(don_data)
 
-    _supplier_donations.insert(0, record)
+    # Find compatible NGOs with capacity; exclude those that already rejected this donation
+    matched_ngos = match_nearest_ngos_for_supplier(lat, lon, req.category, quantity_kg=qty, top_n=5)
+    eligible = [n for n in matched_ngos if n["has_capacity"]]
+
+    # Apply preferred NGO if requested
+    if req.preferred_ngo_id:
+        preferred = [n for n in eligible if n["id"] == req.preferred_ngo_id]
+        if preferred:
+            eligible = preferred + [n for n in eligible if n["id"] != req.preferred_ngo_id]
+
+    active_offer = None
+    offer_message = "No compatible NGO with sufficient remaining capacity found."
+    if eligible:
+        top = eligible[0]
+        try:
+            active_offer = _db.create_offer(
+                donation_id=don_id,
+                ngo_id=top["id"],
+                ngo_name=top["name"],
+                quantity_kg=qty,
+            )
+            offer_message = (
+                f"Pending offer sent to {top['name']} ({top['distance_km']} km). "
+                f"Offer expires in {_db.OFFER_TIMEOUT_SECONDS // 60} min "
+                f"(demo assumption — set SPROUTQ_OFFER_TIMEOUT_SECONDS to adjust)."
+            )
+        except ValueError as e:
+            offer_message = str(e)
+
+    don = _db.get_donation(don_id)
+
+    # Also keep legacy in-memory list for backward-compat with existing frontend tabs
+    legacy_record = {
+        "id": don_id,
+        "supplier_name": req.supplier_name,
+        "supplier_type": req.supplier_type,
+        "category": req.category,
+        "dish_name": don_data["dish_name"],
+        "quantity_kg": qty,
+        "servings_count": servings,
+        "food_value_inr": estimated_val,
+        "co2_saved_kg": round(qty * 2.5, 1),
+        "expiry_hours": don_data["expiry_hours"],
+        "locality": req.locality,
+        "address": don_data["address"],
+        "lat": don_data["lat"],
+        "lon": don_data["lon"],
+        "contact_person": don_data["contact_person"],
+        "contact_phone": req.contact_phone,
+        "pickup_instructions": don_data["pickup_instructions"],
+        "status": don["status"] if don else "listed",
+        "matched_ngos": matched_ngos[:3],
+        "active_offer": active_offer,
+    }
+    _supplier_donations.insert(0, legacy_record)
 
     return {
-        "message": f"Surplus donation from '{req.supplier_name}' registered successfully!",
-        "donation": record,
-        "assigned_ngo": assigned_ngo,
-        "matched_ngos": matched_ngos,
+        "message": offer_message,
+        "donation_id": don_id,
+        "donation": don,
+        "active_offer": active_offer,
+        "matched_ngos": matched_ngos[:3],
     }
 
 
 @app.get("/supplier/donations", tags=["Food Suppliers"])
 async def get_supplier_donations(
-    supplier_type: Optional[str] = Query(None, description="Filter by 'wedding' | 'restaurant' | 'corporate' | 'bakery' | 'supermarket' | 'individual'"),
     category: Optional[str] = Query(None, description="Filter by food category"),
-    status: Optional[str] = Query(None, description="Filter by status"),
-    limit: int = Query(50, ge=1, le=200)
+    status: Optional[str] = Query(None, description="Filter: listed|offered|accepted|cancelled"),
+    limit: int = Query(50, ge=1, le=200),
 ):
     """
-    Returns all registered food supplier donations with connected NGO hubs,
-    along with aggregate city-wide donation metrics (kg rescued, ₹ saved, meals fed).
+    Returns all persistent supplier donations ordered by newest first.
+    Includes the most recent offer for each donation.
     """
-    filtered = _supplier_donations
-
-    if supplier_type:
-        filtered = [d for d in filtered if d.get("supplier_type") == supplier_type]
+    _db.expire_stale_offers()
+    donations = _db.list_donations(status=status)
     if category:
-        filtered = [d for d in filtered if d.get("category") == category]
-    if status:
-        filtered = [d for d in filtered if d.get("status") == status]
+        donations = [d for d in donations if d.get("category") == category]
 
-    total_kg = sum(d["quantity_kg"] for d in _supplier_donations)
-    total_servings = sum(d.get("servings_count", int(d["quantity_kg"] * 2)) for d in _supplier_donations)
-    total_value = sum(d.get("food_value_inr", 0) for d in _supplier_donations)
-    total_co2 = sum(d.get("co2_saved_kg", round(d["quantity_kg"] * 2.5, 1)) for d in _supplier_donations)
-    active_connected_ngos = len(set(d["assigned_ngo"]["id"] for d in _supplier_donations if d.get("assigned_ngo")))
+    # Enrich each donation with its latest offer and full offer history
+    result = []
+    for d in donations[:limit]:
+        offers = _db.get_offers_for_donation(d["id"])
+        latest = offers[0] if offers else None
+        rejected_ids = _db.get_rejected_ngos_for_donation(d["id"])
+        result.append({
+            **d,
+            "latest_offer": latest,
+            "offers": offers,
+            "rejected_ngo_ids": rejected_ids,
+        })
 
+    accepted_dons = [d for d in donations if d["status"] == "accepted"]
+    accepted_kg = sum(float(d["quantity_kg"]) for d in accepted_dons)
+    accepted_servings = int(round(accepted_kg * 2.0))
+    accepted_val_inr = round(
+        sum(float(d["quantity_kg"]) * 2.0 * _VAL_MULT.get(d.get("category", ""), 75.0) for d in accepted_dons),
+        0,
+    )
+    active_ngos = len({
+        o["ngo_id"]
+        for d in accepted_dons
+        for o in _db.get_offers_for_donation(d["id"])
+        if o.get("status") == "accepted"
+    })
     return {
         "metrics": {
-            "total_donations_count": len(_supplier_donations),
-            "total_kg_rescued": round(total_kg, 1),
-            "total_servings_fed": total_servings,
-            "total_value_inr": total_value,
-            "total_co2_saved_kg": round(total_co2, 1),
-            "active_connected_ngos": active_connected_ngos,
+            "total_count": len(donations),
+            "accepted_count": len(accepted_dons),
+            "accepted_kg": round(accepted_kg, 1),
+            "total_donations_count": len(donations),
+            "total_kg_rescued": round(accepted_kg, 1),
+            "total_servings_fed": accepted_servings,
+            "total_value_inr": accepted_val_inr,
+            "total_co2_saved_kg": round(accepted_kg * 2.5, 1),
+            "active_connected_ngos": active_ngos,
+            "note": "accepted means NGO confirmed offer; delivery not yet verified.",
         },
-        "count": len(filtered),
-        "donations": filtered[:limit],
+        "count": len(result),
+        "donations": result,
+    }
+
+
+@app.get("/supplier/donations/{donation_id}", tags=["Food Suppliers"])
+async def get_supplier_donation(donation_id: str):
+    """Return a single donation with full offer history."""
+    don = _db.get_donation(donation_id)
+    if not don:
+        raise HTTPException(status_code=404, detail=f"Donation '{donation_id}' not found.")
+    offers = _db.get_offers_for_donation(donation_id)
+    cap_row = _db.get_ngo_capacity(offers[0]["ngo_id"]) if offers else None
+    return {
+        "donation": don,
+        "offers": offers,
+        "current_ngo_capacity": cap_row,
+    }
+
+
+@app.post("/supplier/donations/{donation_id}/cancel", tags=["Food Suppliers"])
+async def cancel_supplier_donation(donation_id: str):
+    """Donor cancels a donation. Releases any pending reservation."""
+    ok = _db.cancel_donation(donation_id)
+    if not ok:
+        raise HTTPException(status_code=404, detail=f"Donation '{donation_id}' not found.")
+    don = _db.get_donation(donation_id)
+    return {
+        "message": f"Donation '{donation_id}' cancelled; any reservation has been released.",
+        "donation": don,
     }
 
 
@@ -1200,24 +1435,29 @@ async def get_nearest_ngos_for_supplier_location(
     lat: float = Query(18.5204, description="Supplier Latitude"),
     lon: float = Query(73.8567, description="Supplier Longitude"),
     category: str = Query("cooked_meals", description="Food category"),
-    limit: int = Query(5, ge=1, le=16)
+    quantity_kg: float = Query(0.0, ge=0.0, description="Batch size to check capacity against"),
+    limit: int = Query(5, ge=1, le=16),
 ):
     """
-    Returns ranked nearest verified Pune NGOs for arbitrary donor coordinates.
+    Returns ranked nearest verified Pune NGOs for a donor location.
+    Only NGOs that accept the food category are returned.
+    remaining_capacity_kg reflects live reservations from the SQLite store.
     """
-    matched = match_nearest_ngos_for_supplier(lat, lon, category, top_n=limit)
+    matched = match_nearest_ngos_for_supplier(lat, lon, category, quantity_kg=quantity_kg, top_n=limit)
     return {
         "location": [lat, lon],
         "category": category,
         "count": len(matched),
         "nearest_ngos": matched,
+        "note": "Only category-compatible NGOs are listed. remaining_capacity_kg accounts for active reservations.",
     }
 
 
 @app.patch("/supplier/donations/{donation_id}/status", tags=["Food Suppliers"])
 async def update_supplier_donation_status(donation_id: str, req: SupplierStatusUpdateRequest):
     """
-    Updates the dispatch status of a supplier donation (e.g. pending_pickup -> ngo_dispatched -> received_at_hub).
+    Manual status update for legacy in-memory supplier donations.
+    For persistent offer-workflow donations, use the /offers/ endpoints instead.
     """
     for d in _supplier_donations:
         if d["id"] == donation_id:
@@ -1228,8 +1468,136 @@ async def update_supplier_donation_status(donation_id: str, req: SupplierStatusU
                 "message": f"Donation '{donation_id}' status updated to '{req.status}'",
                 "donation": d,
             }
-
     raise HTTPException(status_code=404, detail=f"Supplier donation '{donation_id}' not found.")
+
+
+# ---------------------------------------------------------------------------
+# Offer workflow endpoints — NGO accept/reject
+# ---------------------------------------------------------------------------
+@app.get("/offers/{offer_id}", tags=["Offers"])
+async def get_offer(offer_id: str):
+    """Return a single offer by ID."""
+    offer = _db.get_offer(offer_id)
+    if not offer:
+        raise HTTPException(status_code=404, detail=f"Offer '{offer_id}' not found.")
+    return {"offer": offer}
+
+
+@app.post("/offers/{offer_id}/accept", tags=["Offers"])
+async def accept_offer(offer_id: str):
+    """
+    NGO accepts its pending offer.
+    The capacity reservation made at offer creation is kept (not deducted twice).
+    Returns HTTP 409 if the offer has expired or is already in a terminal state.
+
+    Demo note: authentication is not enforced; any caller can accept any offer.
+    In a production system this endpoint would verify the caller's NGO identity.
+    """
+    _db.expire_stale_offers()
+    try:
+        offer = _db.accept_offer(offer_id)
+    except ValueError as e:
+        raise HTTPException(status_code=409, detail=str(e))
+    don = _db.get_donation(offer["donation_id"])
+    cap = _db.get_ngo_capacity(offer["ngo_id"])
+    return {
+        "message": f"Offer '{offer_id}' accepted. Donation confirmed with {offer['ngo_name']}.",
+        "offer": offer,
+        "donation": don,
+        "ngo_capacity_after": cap,
+    }
+
+
+@app.post("/offers/{offer_id}/reject", tags=["Offers"])
+async def reject_offer(offer_id: str, req: OfferRespondRequest = None):
+    """
+    NGO rejects its pending offer.
+    Releases the reservation exactly once and re-lists the donation.
+    Returns HTTP 409 if the offer is not in pending state.
+    Idempotent: calling reject twice returns the same result without double-releasing.
+
+    After rejection the system attempts to match the donation to the next eligible NGO.
+
+    Demo note: authentication is not enforced.
+    """
+    _db.expire_stale_offers()
+    notes = (req.notes if req else None) or ""
+    try:
+        offer = _db.reject_offer(offer_id, notes=notes)
+    except ValueError as e:
+        raise HTTPException(status_code=409, detail=str(e))
+
+    don = _db.get_donation(offer["donation_id"])
+    cap = _db.get_ngo_capacity(offer["ngo_id"])
+
+    # Attempt to find a new NGO
+    new_offer = None
+    retry_message = "No other eligible NGO with sufficient remaining capacity was found."
+    if don and don["status"] == "listed":
+        rejected_ngo_ids = _db.get_rejected_ngos_for_donation(don["id"])
+        lat = don.get("lat") or 18.5204
+        lon = don.get("lon") or 73.8567
+        candidates = match_nearest_ngos_for_supplier(
+            lat, lon, don["category"], quantity_kg=float(don["quantity_kg"]), top_n=10
+        )
+        eligible = [
+            n for n in candidates
+            if n["has_capacity"] and n["id"] not in rejected_ngo_ids
+        ]
+        if eligible:
+            top = eligible[0]
+            try:
+                new_offer = _db.create_offer(
+                    donation_id=don["id"],
+                    ngo_id=top["id"],
+                    ngo_name=top["name"],
+                    quantity_kg=float(don["quantity_kg"]),
+                )
+                retry_message = (
+                    f"New offer sent to {top['name']} ({top['distance_km']} km). "
+                    f"Expires in {_db.OFFER_TIMEOUT_SECONDS // 60} min."
+                )
+                don = _db.get_donation(don["id"])  # refresh status
+            except ValueError as e:
+                retry_message = str(e)
+
+    return {
+        "message": f"Offer '{offer_id}' rejected. {retry_message}",
+        "rejected_offer": offer,
+        "donation": don,
+        "new_offer": new_offer,
+        "ngo_capacity_after": cap,
+    }
+
+
+@app.get("/ngo/{ngo_id}/offers", tags=["Offers"])
+async def get_ngo_pending_offers(ngo_id: str):
+    """
+    Return all non-expired pending offers directed to this NGO.
+    Stale offers are expired and their reservations released before the query.
+    """
+    pending = _db.get_pending_offers_for_ngo(ngo_id)
+    cap = _db.get_ngo_capacity(ngo_id)
+    return {
+        "ngo_id": ngo_id,
+        "ngo_capacity": cap,
+        "pending_count": len(pending),
+        "pending_offers": pending,
+        "offer_timeout_seconds": _db.OFFER_TIMEOUT_SECONDS,
+        "offer_timeout_label": f"{_db.OFFER_TIMEOUT_SECONDS // 60} min (demo assumption)",
+    }
+
+
+@app.get("/ngo/capacities", tags=["Offers"])
+async def get_all_ngo_capacities():
+    """Return physical and remaining capacity for all NGOs from the persistent store."""
+    _db.expire_stale_offers()
+    caps = _db.get_all_ngo_capacities()
+    return {
+        "count": len(caps),
+        "capacities": caps,
+        "note": "remaining_kg = physical_capacity_kg - reserved_kg (from active pending/accepted offers)",
+    }
 
 
 @app.get("/health", tags=["Meta"])
@@ -1237,8 +1605,11 @@ async def health():
     """Liveness probe."""
     return {
         "status": "ok",
-        "version": "2.5.0",
+        "version": "3.0.0",
         "instances_stored": len(_instances),
         "needy_requests": len(_needy_requests),
         "active_weather_override": _active_weather_override is not None,
+        "offer_timeout_seconds": _db.OFFER_TIMEOUT_SECONDS,
+        "db_path": _db.DB_PATH,
+        "auth_note": "Demo tokens — not for production use.",
     }

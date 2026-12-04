@@ -1,0 +1,1028 @@
+{
+  "id" : "wbsg-xczp",
+  "name" : "Food Bank of Delaware Commodity Supplemental Food Program",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1629378704,
+  "description" : "The Food Bank of Delaware Commodity Supplemental Food Program shows the agency locations that are participating in this program. It also shows the quantity and weight of each quarter that is distributed.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 330,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41489717,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1753580881,
+  "publicationGroup" : 18417707,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1753580885,
+  "rowsUpdatedBy" : "ft46-kupe",
+  "tableId" : 19991603,
+  "totalTimesRated" : 0,
+  "viewCount" : 708,
+  "viewLastModified" : 1753580882,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1629378708,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7008113,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1629378708,
+    "targetAudience" : "public",
+    "workflowId" : 627,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1629378708,
+      "failureCount" : 0,
+      "startedAt" : 1629378708,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "cjew-uhbe",
+      "displayName" : "Aaron.Zamojski"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 614854134,
+    "name" : "the_geom",
+    "dataTypeName" : "point",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "point",
+    "tableColumnId" : 139100259,
+    "cachedContents" : {
+      "non_null" : "50",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -75.454582499829, 38.934701999868 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.754448999955, 39.613545000283 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.607870499786, 38.655089999934 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.576564000132, 38.456316000186 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.605507999759, 38.742651000144 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.139650000137, 38.774150999678 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.369174935239, 38.700930092724 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.313926000339, 38.779263000101 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.142237500294, 38.760003000206 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.534165000044, 39.754827000179 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.56064749991, 39.744935999813 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.466318500332, 39.80103300013 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.570312738156, 38.545212680678 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.51896399986, 39.168945000315 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.554806500321, 39.74778000011 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.545950500415, 39.75460199985 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.739504500226, 39.684446999694 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.560917500247, 39.758652000343 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.551509162205, 39.741378012824 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.154713483522, 38.747475005755 ],
+          "type" : "Point"
+        },
+        "count" : "1"
+      } ],
+      "count" : "50",
+      "cardinality" : "48"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854135,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139100261,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "50",
+      "null" : "0",
+      "top" : [ {
+        "item" : "20",
+        "count" : "1"
+      }, {
+        "item" : "25",
+        "count" : "1"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "28",
+        "count" : "1"
+      }, {
+        "item" : "2",
+        "count" : "1"
+      }, {
+        "item" : "11",
+        "count" : "1"
+      }, {
+        "item" : "41",
+        "count" : "1"
+      }, {
+        "item" : "21",
+        "count" : "1"
+      }, {
+        "item" : "31",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      }, {
+        "item" : "44",
+        "count" : "1"
+      }, {
+        "item" : "26",
+        "count" : "1"
+      }, {
+        "item" : "24",
+        "count" : "1"
+      }, {
+        "item" : "50",
+        "count" : "1"
+      }, {
+        "item" : "46",
+        "count" : "1"
+      }, {
+        "item" : "38",
+        "count" : "1"
+      }, {
+        "item" : "32",
+        "count" : "1"
+      }, {
+        "item" : "30",
+        "count" : "1"
+      }, {
+        "item" : "47",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "50",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854140,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "fieldName" : "address",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139100268,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "920 N. Monroe St.",
+      "null" : "0",
+      "top" : [ {
+        "item" : "500 N. Walnut St.",
+        "count" : "2"
+      }, {
+        "item" : "222 Lake Dr.",
+        "count" : "2"
+      }, {
+        "item" : "102 Delaware Veterans Blvd.",
+        "count" : "2"
+      }, {
+        "item" : "1000 W. 5th St.",
+        "count" : "1"
+      }, {
+        "item" : "430 Kings Hwy",
+        "count" : "1"
+      }, {
+        "item" : "200 Washington St.",
+        "count" : "1"
+      }, {
+        "item" : "1401 A St.",
+        "count" : "1"
+      }, {
+        "item" : "309 W. 18th St.",
+        "count" : "1"
+      }, {
+        "item" : "2700 N. Market St.",
+        "count" : "1"
+      }, {
+        "item" : "1420 N. Franklin St.",
+        "count" : "1"
+      }, {
+        "item" : "81 Central Ave.",
+        "count" : "1"
+      }, {
+        "item" : "414 Market St.",
+        "count" : "1"
+      }, {
+        "item" : "320 E. 5th St.",
+        "count" : "1"
+      }, {
+        "item" : "1800 N. Broom St.",
+        "count" : "1"
+      }, {
+        "item" : "240 Delaware Ave.",
+        "count" : "1"
+      }, {
+        "item" : "135 Jeandell Dr.",
+        "count" : "1"
+      }, {
+        "item" : "114-306 Savannah Rd.",
+        "count" : "1"
+      }, {
+        "item" : "1201 N. Harrison St.",
+        "count" : "1"
+      }, {
+        "item" : "34232 Woods Edge Dr.",
+        "count" : "1"
+      }, {
+        "item" : "100 Dunbarton Apts.",
+        "count" : "1"
+      } ],
+      "smallest" : "1000 W. 5th St.",
+      "count" : "50",
+      "cardinality" : "47"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854143,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139100271,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "Delaware",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Delaware",
+        "count" : "50"
+      } ],
+      "smallest" : "Delaware",
+      "count" : "50",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854152,
+    "name" : "Agency Name",
+    "dataTypeName" : "text",
+    "fieldName" : "agency_name",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406767,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "CSFP-Windsor Apartments",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CSFP-Macedonia @ Baynard Apts",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Calvary Weslyan Church",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Jefferson Apartments",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-DoorDash Newark",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Middletown Trace Apartments",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Milford Church of God",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Salvation Army Senior Center",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Luther Towers II",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Crestview",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Greenwood Cheer Center",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Cheer Apartments",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Sacred Heart Village",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Mariner's Bethel",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Laurel Commons",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Luther Towers I",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Calvary Assembly of God",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Dunbarton Apartments",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Mamie Warren Senior Center",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Quaker Hill",
+        "count" : "1"
+      }, {
+        "item" : "CSFP-Lincoln Towers",
+        "count" : "1"
+      } ],
+      "smallest" : "CSFP-Arbor Mng Chelten Towers",
+      "count" : "50",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854153,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406768,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "Wilmington",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Wilmington",
+        "count" : "16"
+      }, {
+        "item" : "Newark",
+        "count" : "5"
+      }, {
+        "item" : "Dover",
+        "count" : "4"
+      }, {
+        "item" : "Milford",
+        "count" : "3"
+      }, {
+        "item" : "Lewes",
+        "count" : "3"
+      }, {
+        "item" : "Claymont",
+        "count" : "2"
+      }, {
+        "item" : "Georgetown",
+        "count" : "2"
+      }, {
+        "item" : "Seaford",
+        "count" : "2"
+      }, {
+        "item" : "Greenwood",
+        "count" : "1"
+      }, {
+        "item" : "Felton",
+        "count" : "1"
+      }, {
+        "item" : "Millsboro",
+        "count" : "1"
+      }, {
+        "item" : "Harrington",
+        "count" : "1"
+      }, {
+        "item" : "Delmar",
+        "count" : "1"
+      }, {
+        "item" : "Bridgeville",
+        "count" : "1"
+      }, {
+        "item" : "Laurel",
+        "count" : "1"
+      }, {
+        "item" : "Smyrna",
+        "count" : "1"
+      }, {
+        "item" : "Middletown",
+        "count" : "1"
+      }, {
+        "item" : "Ocean View",
+        "count" : "1"
+      }, {
+        "item" : "New Castle",
+        "count" : "1"
+      }, {
+        "item" : "Milton",
+        "count" : "1"
+      } ],
+      "smallest" : "Bridgeville",
+      "count" : "50",
+      "cardinality" : "21"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854154,
+    "name" : "Zipcode",
+    "dataTypeName" : "text",
+    "fieldName" : "zipcode",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406769,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "19977",
+      "null" : "0",
+      "top" : [ {
+        "item" : "19801",
+        "count" : "6"
+      }, {
+        "item" : "19802",
+        "count" : "5"
+      }, {
+        "item" : "19806",
+        "count" : "4"
+      }, {
+        "item" : "19702",
+        "count" : "3"
+      }, {
+        "item" : "19963",
+        "count" : "3"
+      }, {
+        "item" : "19901",
+        "count" : "3"
+      }, {
+        "item" : "19958",
+        "count" : "3"
+      }, {
+        "item" : "19947",
+        "count" : "2"
+      }, {
+        "item" : "19973",
+        "count" : "2"
+      }, {
+        "item" : "19952",
+        "count" : "1"
+      }, {
+        "item" : "19720",
+        "count" : "1"
+      }, {
+        "item" : "19713",
+        "count" : "1"
+      }, {
+        "item" : "19968",
+        "count" : "1"
+      }, {
+        "item" : "19936",
+        "count" : "1"
+      }, {
+        "item" : "19933",
+        "count" : "1"
+      }, {
+        "item" : "19940",
+        "count" : "1"
+      }, {
+        "item" : "19966",
+        "count" : "1"
+      }, {
+        "item" : "19709",
+        "count" : "1"
+      }, {
+        "item" : "19950",
+        "count" : "1"
+      }, {
+        "item" : "19805",
+        "count" : "1"
+      } ],
+      "smallest" : "19702",
+      "count" : "50",
+      "cardinality" : "28"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854155,
+    "name" : "Quarter 1 Quantity",
+    "dataTypeName" : "number",
+    "fieldName" : "q1_qty",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406770,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "214",
+      "null" : "0",
+      "top" : [ {
+        "item" : "76",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      }, {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "43",
+        "count" : "1"
+      }, {
+        "item" : "17",
+        "count" : "1"
+      }, {
+        "item" : "42",
+        "count" : "1"
+      }, {
+        "item" : "66",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "87",
+        "count" : "1"
+      }, {
+        "item" : "99",
+        "count" : "1"
+      }, {
+        "item" : "206",
+        "count" : "1"
+      }, {
+        "item" : "73",
+        "count" : "1"
+      }, {
+        "item" : "34",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "106",
+        "count" : "1"
+      }, {
+        "item" : "78",
+        "count" : "1"
+      }, {
+        "item" : "39",
+        "count" : "1"
+      }, {
+        "item" : "131",
+        "count" : "1"
+      }, {
+        "item" : "95",
+        "count" : "1"
+      }, {
+        "item" : "90",
+        "count" : "1"
+      } ],
+      "smallest" : "9",
+      "count" : "50",
+      "cardinality" : "48"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854156,
+    "name" : "Quarter 1 Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q1_wt",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406771,
+    "cachedContents" : {
+      "non_null" : "50",
+      "largest" : "7794",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3478",
+        "count" : "1"
+      }, {
+        "item" : "7794",
+        "count" : "1"
+      }, {
+        "item" : "2843",
+        "count" : "1"
+      }, {
+        "item" : "4772",
+        "count" : "1"
+      }, {
+        "item" : "6064",
+        "count" : "1"
+      }, {
+        "item" : "1168",
+        "count" : "1"
+      }, {
+        "item" : "693",
+        "count" : "1"
+      }, {
+        "item" : "1347",
+        "count" : "1"
+      }, {
+        "item" : "3857",
+        "count" : "1"
+      }, {
+        "item" : "331",
+        "count" : "1"
+      }, {
+        "item" : "2478",
+        "count" : "1"
+      }, {
+        "item" : "1243",
+        "count" : "1"
+      }, {
+        "item" : "3284",
+        "count" : "1"
+      }, {
+        "item" : "984",
+        "count" : "1"
+      }, {
+        "item" : "3635",
+        "count" : "1"
+      }, {
+        "item" : "2660",
+        "count" : "1"
+      }, {
+        "item" : "2321",
+        "count" : "1"
+      }, {
+        "item" : "2785",
+        "count" : "1"
+      }, {
+        "item" : "1701",
+        "count" : "1"
+      }, {
+        "item" : "7177",
+        "count" : "1"
+      } ],
+      "smallest" : "328",
+      "count" : "50",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854157,
+    "name" : "Quarter 2 Quantity",
+    "dataTypeName" : "number",
+    "fieldName" : "q2_qty",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406772,
+    "cachedContents" : {
+      "non_null" : "49",
+      "largest" : "231",
+      "null" : "1",
+      "top" : [ {
+        "item" : "70",
+        "count" : "2"
+      }, {
+        "item" : "61",
+        "count" : "2"
+      }, {
+        "item" : "28",
+        "count" : "2"
+      }, {
+        "item" : "41",
+        "count" : "2"
+      }, {
+        "item" : "47",
+        "count" : "2"
+      }, {
+        "item" : "86",
+        "count" : "2"
+      }, {
+        "item" : "80",
+        "count" : "2"
+      }, {
+        "item" : "101",
+        "count" : "2"
+      }, {
+        "item" : "62",
+        "count" : "2"
+      }, {
+        "item" : "191",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "39",
+        "count" : "1"
+      }, {
+        "item" : "98",
+        "count" : "1"
+      }, {
+        "item" : "95",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "58",
+        "count" : "1"
+      }, {
+        "item" : "20",
+        "count" : "1"
+      }, {
+        "item" : "102",
+        "count" : "1"
+      }, {
+        "item" : "25",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      } ],
+      "smallest" : "6",
+      "count" : "50",
+      "cardinality" : "40"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854158,
+    "name" : "Quarter 2 Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q2_wt",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406773,
+    "cachedContents" : {
+      "non_null" : "49",
+      "largest" : "8388",
+      "null" : "1",
+      "top" : [ {
+        "item" : "1672",
+        "count" : "1"
+      }, {
+        "item" : "3281",
+        "count" : "1"
+      }, {
+        "item" : "5474",
+        "count" : "1"
+      }, {
+        "item" : "2906",
+        "count" : "1"
+      }, {
+        "item" : "1281",
+        "count" : "1"
+      }, {
+        "item" : "2625",
+        "count" : "1"
+      }, {
+        "item" : "1673",
+        "count" : "1"
+      }, {
+        "item" : "2199",
+        "count" : "1"
+      }, {
+        "item" : "3604",
+        "count" : "1"
+      }, {
+        "item" : "1591",
+        "count" : "1"
+      }, {
+        "item" : "1520",
+        "count" : "1"
+      }, {
+        "item" : "3145",
+        "count" : "1"
+      }, {
+        "item" : "3378",
+        "count" : "1"
+      }, {
+        "item" : "3491",
+        "count" : "1"
+      }, {
+        "item" : "565",
+        "count" : "1"
+      }, {
+        "item" : "2062",
+        "count" : "1"
+      }, {
+        "item" : "1008",
+        "count" : "1"
+      }, {
+        "item" : "1463",
+        "count" : "1"
+      }, {
+        "item" : "3592",
+        "count" : "1"
+      }, {
+        "item" : "3058",
+        "count" : "1"
+      } ],
+      "smallest" : "210",
+      "count" : "50",
+      "cardinality" : "49"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854159,
+    "name" : "Quarter 3 Quantity",
+    "dataTypeName" : "number",
+    "fieldName" : "q3_qty",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406774,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "50",
+      "count" : "50",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854160,
+    "name" : "Quarter 3 Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q3_wt",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406775,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "50",
+      "count" : "50",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854161,
+    "name" : "Quarter 4 Quantity",
+    "dataTypeName" : "number",
+    "fieldName" : "q4_qty",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406776,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "50",
+      "count" : "50",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854162,
+    "name" : "Quarter 4 Weight",
+    "dataTypeName" : "number",
+    "fieldName" : "q4_wt",
+    "position" : 21,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406777,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "50",
+      "count" : "50",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854163,
+    "name" : "Fiscal Year",
+    "dataTypeName" : "number",
+    "fieldName" : "fyear",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406778,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "50",
+      "count" : "50",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Location Intelligence" : {
+        "ESRIAPIEndpoint" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/2"
+      },
+      "Additional Information" : {
+        "IsEsriImport" : "Y"
+      }
+    },
+    "arcgis_connection" : {
+      "url" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/2"
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

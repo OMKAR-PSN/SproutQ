@@ -1,0 +1,580 @@
+{
+  "id" : "6jxt-rimh",
+  "name" : "Food Bank of Delaware Home Delivery",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1629378709,
+  "description" : "Food Bank of Delaware home delivery locations by Zipcode.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 515,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41489715,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1753580746,
+  "publicationGroup" : 18417708,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1753580750,
+  "rowsUpdatedBy" : "ft46-kupe",
+  "tableId" : 19991602,
+  "totalTimesRated" : 0,
+  "viewCount" : 730,
+  "viewLastModified" : 1753580748,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1629378711,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7008110,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1629378711,
+    "targetAudience" : "public",
+    "workflowId" : 627,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1629378711,
+      "failureCount" : 0,
+      "startedAt" : 1629378711,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "cjew-uhbe",
+      "displayName" : "Aaron.Zamojski"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 614854110,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 3,
+    "renderTypeName" : "number",
+    "tableColumnId" : 139100282,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "1"
+      }, {
+        "item" : "70",
+        "count" : "1"
+      }, {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "55",
+        "count" : "1"
+      }, {
+        "item" : "19",
+        "count" : "1"
+      }, {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "17",
+        "count" : "1"
+      }, {
+        "item" : "91",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "73",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "34",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "82",
+        "count" : "1"
+      }, {
+        "item" : "39",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "100",
+      "cardinality" : "100"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854124,
+    "name" : "the_geom",
+    "dataTypeName" : "multipolygon",
+    "fieldName" : "the_geom",
+    "position" : 4,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 160406739,
+    "format" : { }
+  }, {
+    "id" : 614854125,
+    "name" : "Zip Code",
+    "dataTypeName" : "text",
+    "fieldName" : "zipcode",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406740,
+    "cachedContents" : {
+      "non_null" : "73",
+      "largest" : "19980",
+      "null" : "27",
+      "top" : [ {
+        "item" : "19977",
+        "count" : "4"
+      }, {
+        "item" : "19706",
+        "count" : "3"
+      }, {
+        "item" : "19975",
+        "count" : "2"
+      }, {
+        "item" : "19945",
+        "count" : "2"
+      }, {
+        "item" : "19904",
+        "count" : "2"
+      }, {
+        "item" : "19901",
+        "count" : "2"
+      }, {
+        "item" : "19801",
+        "count" : "2"
+      }, {
+        "item" : "19958",
+        "count" : "2"
+      }, {
+        "item" : "19709",
+        "count" : "2"
+      }, {
+        "item" : "19966",
+        "count" : "2"
+      }, {
+        "item" : "19971",
+        "count" : "2"
+      }, {
+        "item" : "19720",
+        "count" : "2"
+      }, {
+        "item" : "19941",
+        "count" : "2"
+      }, {
+        "item" : "19939",
+        "count" : "2"
+      }, {
+        "item" : "19947",
+        "count" : "1"
+      }, {
+        "item" : "19804",
+        "count" : "1"
+      }, {
+        "item" : "19950",
+        "count" : "1"
+      }, {
+        "item" : "19951",
+        "count" : "1"
+      }, {
+        "item" : "19805",
+        "count" : "1"
+      }, {
+        "item" : "19955",
+        "count" : "1"
+      } ],
+      "smallest" : "19701",
+      "count" : "100",
+      "cardinality" : "56"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854126,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406741,
+    "cachedContents" : {
+      "non_null" : "73",
+      "largest" : "Woodside",
+      "null" : "27",
+      "top" : [ {
+        "item" : "Wilmington",
+        "count" : "11"
+      }, {
+        "item" : "Dover",
+        "count" : "4"
+      }, {
+        "item" : "Smyrna",
+        "count" : "4"
+      }, {
+        "item" : "Delaware City",
+        "count" : "3"
+      }, {
+        "item" : "Newark",
+        "count" : "3"
+      }, {
+        "item" : "Frankford",
+        "count" : "2"
+      }, {
+        "item" : "Dagsboro",
+        "count" : "2"
+      }, {
+        "item" : "Ellendale",
+        "count" : "2"
+      }, {
+        "item" : "Lewes",
+        "count" : "2"
+      }, {
+        "item" : "Rehoboth Beach",
+        "count" : "2"
+      }, {
+        "item" : "Selbyville",
+        "count" : "2"
+      }, {
+        "item" : "New Castle",
+        "count" : "2"
+      }, {
+        "item" : "Millsboro",
+        "count" : "2"
+      }, {
+        "item" : "Middletown",
+        "count" : "2"
+      }, {
+        "item" : "Marydel",
+        "count" : "1"
+      }, {
+        "item" : "Milton",
+        "count" : "1"
+      }, {
+        "item" : "Millville",
+        "count" : "1"
+      }, {
+        "item" : "Greenwood",
+        "count" : "1"
+      }, {
+        "item" : "Milford",
+        "count" : "1"
+      }, {
+        "item" : "Bear",
+        "count" : "1"
+      } ],
+      "smallest" : "Bear",
+      "count" : "100",
+      "cardinality" : "44"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854127,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 160406742,
+    "cachedContents" : {
+      "non_null" : "73",
+      "largest" : "Delaware",
+      "null" : "27",
+      "top" : [ {
+        "item" : "Delaware",
+        "count" : "73"
+      } ],
+      "smallest" : "Delaware",
+      "count" : "100",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854128,
+    "name" : "Home Delivery Quarter 1",
+    "dataTypeName" : "number",
+    "fieldName" : "hd_q1",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406743,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "393",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "27"
+      }, {
+        "item" : "8",
+        "count" : "4"
+      }, {
+        "item" : "191",
+        "count" : "4"
+      }, {
+        "item" : "15",
+        "count" : "4"
+      }, {
+        "item" : "3",
+        "count" : "4"
+      }, {
+        "item" : "135",
+        "count" : "4"
+      }, {
+        "item" : "9",
+        "count" : "3"
+      }, {
+        "item" : "7",
+        "count" : "3"
+      }, {
+        "item" : "328",
+        "count" : "2"
+      }, {
+        "item" : "64",
+        "count" : "2"
+      }, {
+        "item" : "87",
+        "count" : "2"
+      }, {
+        "item" : "35",
+        "count" : "2"
+      }, {
+        "item" : "81",
+        "count" : "2"
+      }, {
+        "item" : "144",
+        "count" : "2"
+      }, {
+        "item" : "36",
+        "count" : "2"
+      }, {
+        "item" : "393",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "2"
+      }, {
+        "item" : "100",
+        "count" : "2"
+      }, {
+        "item" : "5",
+        "count" : "2"
+      }, {
+        "item" : "11",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "42"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854129,
+    "name" : "Home Delivery Quarter 2",
+    "dataTypeName" : "number",
+    "fieldName" : "hd_q2",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406744,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "454",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "28"
+      }, {
+        "item" : "20",
+        "count" : "4"
+      }, {
+        "item" : "187",
+        "count" : "4"
+      }, {
+        "item" : "10",
+        "count" : "4"
+      }, {
+        "item" : "22",
+        "count" : "2"
+      }, {
+        "item" : "388",
+        "count" : "2"
+      }, {
+        "item" : "114",
+        "count" : "2"
+      }, {
+        "item" : "11",
+        "count" : "2"
+      }, {
+        "item" : "13",
+        "count" : "2"
+      }, {
+        "item" : "454",
+        "count" : "2"
+      }, {
+        "item" : "74",
+        "count" : "2"
+      }, {
+        "item" : "26",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "2"
+      }, {
+        "item" : "298",
+        "count" : "2"
+      }, {
+        "item" : "6",
+        "count" : "2"
+      }, {
+        "item" : "130",
+        "count" : "2"
+      }, {
+        "item" : "236",
+        "count" : "2"
+      }, {
+        "item" : "179",
+        "count" : "2"
+      }, {
+        "item" : "24",
+        "count" : "1"
+      }, {
+        "item" : "46",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854130,
+    "name" : "Home Delivery Quarter 3",
+    "dataTypeName" : "number",
+    "fieldName" : "hd_q3",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406745,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "100",
+      "count" : "100",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854131,
+    "name" : "Home Delivery Quarter 4",
+    "dataTypeName" : "number",
+    "fieldName" : "hd_q4",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406746,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "100",
+      "count" : "100",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854132,
+    "name" : "Total",
+    "dataTypeName" : "number",
+    "fieldName" : "total",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406747,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "100"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 614854133,
+    "name" : "Fiscal Year",
+    "dataTypeName" : "number",
+    "fieldName" : "fyear",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 160406748,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "100",
+      "count" : "100",
+      "cardinality" : "0"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Location Intelligence" : {
+        "ESRIAPIEndpoint" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/3"
+      },
+      "Additional Information" : {
+        "IsEsriImport" : "Y"
+      }
+    },
+    "arcgis_connection" : {
+      "url" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/3"
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

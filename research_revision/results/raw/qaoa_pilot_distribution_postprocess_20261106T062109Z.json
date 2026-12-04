@@ -1,0 +1,311 @@
+{
+  "run_index": null,
+  "label": "pilot_seed42",
+  "postprocess_type": "new_evaluation_deterministic_replay",
+  "initial_point": null,
+  "algorithm_globals_seed": 42,
+  "cobyla_evaluations": 58,
+  "wall_sec_postprocess": 73.5,
+  "final_params": {
+    "values": [
+      4.442342201293298,
+      -0.7701048844073953,
+      4.507247513314537,
+      2.4805584053814447
+    ],
+    "param_names": [
+      "\u03b2[0]",
+      "\u03b2[1]",
+      "\u03b3[0]",
+      "\u03b3[1]"
+    ],
+    "cobyla_result_fun": -691.7680669974676,
+    "note": "optimizer_result.x from COBYLA (best parameter vector found, not necessarily the last-evaluated point). cobyla_result_fun is Ising expectation <H_Ising> at result.x."
+  },
+  "distribution": {
+    "source": "final_state at optimizer_result.x (MinimumEigenOptimizer eigenstate)",
+    "n_entries_total": 32768,
+    "n_above_cutoff": 16608,
+    "cutoff": 1e-06,
+    "total_probability": 1.0,
+    "normalization_ok": true,
+    "top_20": [
+      {
+        "rank": 1,
+        "state_int": 824,
+        "bitstring_lsb": "000001100111000",
+        "probability": 0.0182183584864994,
+        "original_utility": 128.3942379680715,
+        "qubo_objective": 618.2264000618072,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 2,
+        "state_int": 819,
+        "bitstring_lsb": "000001100110011",
+        "probability": 0.0157358652240005,
+        "original_utility": 160.92895367327603,
+        "qubo_objective": 959.0020033715421,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 3,
+        "state_int": 2104,
+        "bitstring_lsb": "000100000111000",
+        "probability": 0.0114292960419312,
+        "original_utility": 99.36354612225925,
+        "qubo_objective": 273.9467728926801,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 4,
+        "state_int": 2872,
+        "bitstring_lsb": "000101100111000",
+        "probability": 0.0103249772645357,
+        "original_utility": 155.28616059472856,
+        "qubo_objective": 1337.955115465029,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 5,
+        "state_int": 2099,
+        "bitstring_lsb": "000100000110011",
+        "probability": 0.0098719026883958,
+        "original_utility": 131.8982618274638,
+        "qubo_objective": 614.7223762024149,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 6,
+        "state_int": 2867,
+        "bitstring_lsb": "000101100110011",
+        "probability": 0.0089180620084955,
+        "original_utility": 187.82087629993308,
+        "qubo_objective": 1678.7307187747635,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 7,
+        "state_int": 2616,
+        "bitstring_lsb": "000101000111000",
+        "probability": 0.0084011189646872,
+        "original_utility": 127.17079347745383,
+        "qubo_objective": 619.4498445524249,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 8,
+        "state_int": 2611,
+        "bitstring_lsb": "000101000110011",
+        "probability": 0.0072563549486128,
+        "original_utility": 159.70550918265837,
+        "qubo_objective": 960.2254478621597,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 9,
+        "state_int": 828,
+        "bitstring_lsb": "000001100111100",
+        "probability": 0.0063776638092685,
+        "original_utility": 154.13313414271192,
+        "qubo_objective": 965.7978229021062,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 10,
+        "state_int": 17208,
+        "bitstring_lsb": "100001100111000",
+        "probability": 0.0049710998741917,
+        "original_utility": 145.99020488766547,
+        "qubo_objective": 600.6304331422132,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 11,
+        "state_int": 827,
+        "bitstring_lsb": "000001100111011",
+        "probability": 0.0046351529965063,
+        "original_utility": 190.5333756158229,
+        "qubo_objective": 1676.0182194588738,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 12,
+        "state_int": 17203,
+        "bitstring_lsb": "100001100110011",
+        "probability": 0.0042937215058807,
+        "original_utility": 178.52492059287,
+        "qubo_objective": 941.4060364519481,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 13,
+        "state_int": 2108,
+        "bitstring_lsb": "000100000111100",
+        "probability": 0.0040010304872449,
+        "original_utility": 125.10244229689967,
+        "qubo_objective": 621.518195732979,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 14,
+        "state_int": 568,
+        "bitstring_lsb": "000001000111000",
+        "probability": 0.0036837198028346,
+        "original_utility": 100.27887085079679,
+        "qubo_objective": 273.03144816414255,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 15,
+        "state_int": 2876,
+        "bitstring_lsb": "000101100111100",
+        "probability": 0.0036144438523562,
+        "original_utility": 181.02505676936897,
+        "qubo_objective": 1685.5265383053277,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 16,
+        "state_int": 936,
+        "bitstring_lsb": "000001110101000",
+        "probability": 0.0035419667815613,
+        "original_utility": 126.88976604100687,
+        "qubo_objective": 619.7308719888719,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 17,
+        "state_int": 818,
+        "bitstring_lsb": "000001100110010",
+        "probability": 0.0033213117633929,
+        "original_utility": 129.8197604220311,
+        "qubo_objective": 616.8008776078476,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 18,
+        "state_int": 13112,
+        "bitstring_lsb": "011001100111000",
+        "probability": 0.0032703959361569,
+        "original_utility": 168.6517315081475,
+        "qubo_objective": 951.2792255366707,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 19,
+        "state_int": 826,
+        "bitstring_lsb": "000001100111010",
+        "probability": 0.0032282313082853,
+        "original_utility": 159.42418236457794,
+        "qubo_objective": 960.5067746802401,
+        "feasible": false,
+        "is_exact_opt": false
+      },
+      {
+        "rank": 20,
+        "state_int": 904,
+        "bitstring_lsb": "000001110001000",
+        "probability": 0.0031962208269141,
+        "original_utility": 105.6063237176213,
+        "qubo_objective": 267.70399529731804,
+        "feasible": false,
+        "is_exact_opt": false
+      }
+    ]
+  },
+  "most_probable_bitstring": {
+    "state_int": 824,
+    "bitstring_lsb": "000001100111000",
+    "probability": 0.0182183584864994,
+    "original_utility": 128.3942379680715,
+    "qubo_objective": 618.2264000618072,
+    "feasible": false,
+    "hits_exact_opt": false,
+    "assignment": {
+      "x_SRC_PUN_01_NGO_PUN_01": 0,
+      "x_SRC_PUN_01_NGO_PUN_02": 0,
+      "x_SRC_PUN_01_NGO_PUN_03": 0,
+      "x_SRC_PUN_01_NGO_PUN_04": 1,
+      "x_SRC_PUN_02_NGO_PUN_01": 1,
+      "x_SRC_PUN_02_NGO_PUN_02": 1,
+      "x_SRC_PUN_02_NGO_PUN_03": 0,
+      "x_SRC_PUN_02_NGO_PUN_04": 0,
+      "x_SRC_PUN_03_NGO_PUN_01": 1,
+      "x_SRC_PUN_03_NGO_PUN_02": 1,
+      "x_SRC_PUN_03_NGO_PUN_03": 0,
+      "x_SRC_PUN_03_NGO_PUN_04": 0,
+      "x_SRC_PUN_04_NGO_PUN_01": 0,
+      "x_SRC_PUN_04_NGO_PUN_02": 0,
+      "x_SRC_PUN_04_NGO_PUN_03": 0
+    }
+  },
+  "total_feasible_probability": 0.020790795243025295,
+  "total_exact_optimal_probability": 1.7974494117e-06,
+  "reported_assignment": {
+    "assignment": {
+      "x_SRC_PUN_01_NGO_PUN_01": 1,
+      "x_SRC_PUN_01_NGO_PUN_02": 0,
+      "x_SRC_PUN_01_NGO_PUN_03": 0,
+      "x_SRC_PUN_01_NGO_PUN_04": 0,
+      "x_SRC_PUN_02_NGO_PUN_01": 1,
+      "x_SRC_PUN_02_NGO_PUN_02": 0,
+      "x_SRC_PUN_02_NGO_PUN_03": 0,
+      "x_SRC_PUN_02_NGO_PUN_04": 0,
+      "x_SRC_PUN_03_NGO_PUN_01": 1,
+      "x_SRC_PUN_03_NGO_PUN_02": 0,
+      "x_SRC_PUN_03_NGO_PUN_03": 0,
+      "x_SRC_PUN_03_NGO_PUN_04": 0,
+      "x_SRC_PUN_04_NGO_PUN_01": 1,
+      "x_SRC_PUN_04_NGO_PUN_02": 0,
+      "x_SRC_PUN_04_NGO_PUN_03": 0
+    },
+    "state_int": 4369,
+    "utility_reported": 100.97459492877417,
+    "qubo_fval": -100.97459492877417,
+    "feasible": true,
+    "hits_exact_opt": true,
+    "reconstructed_probability": 1.7974494117e-06
+  },
+  "extraction_verification": {
+    "best_candidate_state_int": 4369,
+    "best_candidate_utility": 100.97459492877417,
+    "best_candidate_feasible": true,
+    "best_candidate_probability": 1.7974494117e-06,
+    "n_candidates_above_cutoff": 16608,
+    "cutoff": 1e-06,
+    "extraction_matches_reported": true
+  },
+  "best_measurement_during_optimization": {
+    "state_int": 4369,
+    "bitstring": "001000100010001",
+    "value": -1880.5839229838332,
+    "probability": 0.0001381231914701,
+    "note": "Best single basis state seen across ALL optimizer evaluations (minimum H_Ising eigenvalue for any basis state in any evaluation). NOT used by MinimumEigenOptimizer for the final extraction."
+  },
+  "qubo_energy_cross_check": {
+    "exact_opt_state_int": 4369,
+    "qubo_obj_at_exact_opt": -100.97459492877417,
+    "original_obj_at_exact_opt": 100.97459492877417,
+    "note": "qubo_obj = -original_obj for feasible states (MINIMIZE = negate of MAXIMIZE)",
+    "passes": true
+  }
+}

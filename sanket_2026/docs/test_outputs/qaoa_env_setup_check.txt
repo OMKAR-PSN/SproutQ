@@ -1,0 +1,25 @@
+============================================================
+SproutQ Research Environment Check
+============================================================
+Python 3.11.6 (tags/v3.11.6:8b6ee5b, Oct  2 2023, 14:57:12) [MSC v.1935 64 bit (AMD64)]
+Executable: C:\Users\Omkar\Desktop\Hack4Hummanity\research_revision\envs\qaoa_env\Scripts\python.exe
+
+  OK   qiskit==0.45.3  
+  OK   qiskit_aer==0.13.3  
+  OK   qiskit_algorithms==0.2.2  
+  OK   qiskit_optimization==0.6.1  
+  OK   numpy==1.26.4  
+  OK   scipy==1.11.4  
+
+Critical class imports:
+  OK   qiskit.primitives.Sampler
+  OK   qiskit_algorithms.QAOA
+  OK   qiskit_algorithms.optimizers.COBYLA
+  OK   qiskit_optimization.algorithms.MinimumEigenOptimizer
+  OK   qiskit_optimization.converters.QuadraticProgramToQubo
+  OK   qiskit_optimization.QuadraticProgram
+
+Instance file: data\instance_4x4.json
+  SHA-256: fa1fa153061c72b819cc0f518f37a2dd9921b2fc74b95b0cc45c63c793b56edb
+
+All checks passed. Proceed to experiment scripts.

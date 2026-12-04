@@ -1,0 +1,12 @@
+{
+  "capacity_utility": 100.1415,
+  "baseline_utility": 101.4442,
+  "loads": {
+    "NGO_PUN_02": 180.0,
+    "NGO_PUN_01": 195.0,
+    "NGO_PUN_04": 160.0
+  },
+  "binding_evidence": "storage constraints lower optimal binary objective",
+  "whole_batches": true,
+  "exclusive": true
+}

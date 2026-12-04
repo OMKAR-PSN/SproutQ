@@ -1,0 +1,802 @@
+{
+  "id" : "kkzf-ntnu",
+  "name" : "Emergency Food and Meals Seattle and King County",
+  "assetType" : "dataset",
+  "attribution" : "Human Services Department",
+  "attributionLink" : "http://www.seattle.gov/humanservices/",
+  "averageRating" : 0,
+  "category" : "Community and Culture",
+  "createdAt" : 1589823094,
+  "description" : "A list of emergency food (meals, food banks, etc.) available in Seattle and King County.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 3278,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41931427,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1770344885,
+  "publicationGroup" : 17133985,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1790383985,
+  "rowsUpdatedBy" : "ucg6-6ndy",
+  "tableId" : 20266647,
+  "totalTimesRated" : 0,
+  "viewCount" : 933,
+  "viewLastModified" : 1790383985,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1589932707,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7342790,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1589932707,
+    "targetAudience" : "public",
+    "workflowId" : 3127,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1589932707,
+      "failureCount" : 0,
+      "startedAt" : 1589932707,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ucg6-6ndy",
+      "displayName" : "Clemens, Katie"
+    }
+  }, {
+    "state" : "submittable",
+    "submissionObject" : "internal_audience_request",
+    "submissionOutcome" : "change_audience",
+    "targetAudience" : "internal",
+    "workflowId" : 4739,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 626255595,
+    "name" : "Food Resource Type",
+    "dataTypeName" : "text",
+    "description" : "Food Bank, Meal, Food Bank & Meal",
+    "fieldName" : "food_resource_type",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040709,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "Meal",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Meal",
+        "count" : "158"
+      }, {
+        "item" : "Food Bank",
+        "count" : "88"
+      }, {
+        "item" : "Food Bank & Meal",
+        "count" : "23"
+      } ],
+      "smallest" : "Food Bank",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255596,
+    "name" : "Agency",
+    "dataTypeName" : "text",
+    "description" : "Agency/organization providing the service",
+    "fieldName" : "agency",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040708,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "YWCA",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Catholic Community Services of  Western Washington",
+        "count" : "24"
+      }, {
+        "item" : "Sound Generations",
+        "count" : "16"
+      }, {
+        "item" : "Des Moines Area Food Bank",
+        "count" : "16"
+      }, {
+        "item" : "Hunger Intervention Program",
+        "count" : "15"
+      }, {
+        "item" : "Hopelink",
+        "count" : "14"
+      }, {
+        "item" : "Asian Counseling and Referral Service (ACRS)",
+        "count" : "12"
+      }, {
+        "item" : "Praisealujah",
+        "count" : "6"
+      }, {
+        "item" : "Operation Sack Lunch, Inc.",
+        "count" : "5"
+      }, {
+        "item" : "Community Resource Network",
+        "count" : "4"
+      }, {
+        "item" : "Ukrainian Community Center",
+        "count" : "3"
+      }, {
+        "item" : "Rainier Valley Food Bank",
+        "count" : "3"
+      }, {
+        "item" : "Urban Fresh Food Collective of South Park",
+        "count" : "3"
+      }, {
+        "item" : "Salvation Army",
+        "count" : "3"
+      }, {
+        "item" : "YMCA of Greater Seattle",
+        "count" : "3"
+      }, {
+        "item" : "Vashon Maury Community Food Bank",
+        "count" : "3"
+      }, {
+        "item" : "Vedic Cultural Center",
+        "count" : "3"
+      }, {
+        "item" : "Green Sprouts",
+        "count" : "3"
+      }, {
+        "item" : "Federal Way Community Caregiving Network",
+        "count" : "3"
+      }, {
+        "item" : "University District Service League",
+        "count" : "2"
+      }, {
+        "item" : "YouthCare",
+        "count" : "2"
+      } ],
+      "smallest" : "Algona/Pacific Food Pantry",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255597,
+    "name" : "Location",
+    "dataTypeName" : "text",
+    "description" : "Location of the service",
+    "fieldName" : "location",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040707,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "YWCA Opportunity Place",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Praisealujah",
+        "count" : "4"
+      }, {
+        "item" : "Vedic Cultural Center",
+        "count" : "3"
+      }, {
+        "item" : "Vashon Maury Community Food Bank",
+        "count" : "3"
+      }, {
+        "item" : "Community Resource Network",
+        "count" : "3"
+      }, {
+        "item" : "OSL",
+        "count" : "3"
+      }, {
+        "item" : "Snoqualmie Valley Food Bank",
+        "count" : "2"
+      }, {
+        "item" : "Eritrean Association in Greater Seattle",
+        "count" : "2"
+      }, {
+        "item" : "First United Methodist Church of Seattle",
+        "count" : "2"
+      }, {
+        "item" : "Victory Outreach Seattle",
+        "count" : "2"
+      }, {
+        "item" : "Pike Market Senior Center",
+        "count" : "2"
+      }, {
+        "item" : "All Pilgrims Christian Church",
+        "count" : "2"
+      }, {
+        "item" : "Lake City Court",
+        "count" : "2"
+      }, {
+        "item" : "Food Bank",
+        "count" : "2"
+      }, {
+        "item" : "Kenmore Senior Center",
+        "count" : "1"
+      }, {
+        "item" : "St Paul's United Church of Christ",
+        "count" : "1"
+      }, {
+        "item" : "Lighthouse",
+        "count" : "1"
+      }, {
+        "item" : "UW Bothell/Cascadia College",
+        "count" : "1"
+      }, {
+        "item" : "Urban Food Systems Pact",
+        "count" : "1"
+      }, {
+        "item" : "Northgate Community Center",
+        "count" : "1"
+      }, {
+        "item" : "Sno-Valley Food Bank",
+        "count" : "1"
+      } ],
+      "smallest" : "Abbey Ridge Apartments",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255598,
+    "name" : "Operational Status",
+    "dataTypeName" : "text",
+    "description" : "Closed, Limited Operations, Open, or Unknown",
+    "fieldName" : "operational_status",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040706,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "Unknown",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Open",
+        "count" : "228"
+      }, {
+        "item" : "Unknown",
+        "count" : "27"
+      }, {
+        "item" : "Closed",
+        "count" : "14"
+      } ],
+      "smallest" : "Closed",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255600,
+    "name" : "Who They Serve",
+    "dataTypeName" : "text",
+    "description" : "Details if the service is for or limited to a specific population",
+    "fieldName" : "who_they_serve",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040703,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "Youth and Young Adults",
+      "null" : "0",
+      "top" : [ {
+        "item" : "General Public",
+        "count" : "128"
+      }, {
+        "item" : "Older Adults 60+ and Eligible Participants",
+        "count" : "62"
+      }, {
+        "item" : "Contact Agency for Any Eligibility Requirements",
+        "count" : "38"
+      }, {
+        "item" : "Youth and Young Adults",
+        "count" : "33"
+      }, {
+        "item" : "Food Bank: General Public \nMeals: Older Adults 60+ and Eligible Participants",
+        "count" : "3"
+      }, {
+        "item" : "Older Adults 55+ and Eligible Participants",
+        "count" : "2"
+      }, {
+        "item" : "Odessa Brown Children's Clinic Patient Families",
+        "count" : "1"
+      }, {
+        "item" : "Older Adults 50+ and Eligible Participants",
+        "count" : "1"
+      }, {
+        "item" : "Older Adults 55+ Who Have Requested Meals",
+        "count" : "1"
+      } ],
+      "smallest" : "Contact Agency for Any Eligibility Requirements",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255601,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "address",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040710,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "S 221st St & 29th Ave S, Des Moines, WA 98198",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5513 S Cloverdale St, Seattle, WA 98118",
+        "count" : "2"
+      }, {
+        "item" : "210 S Lucile, Seattle , WA 98108",
+        "count" : "1"
+      }, {
+        "item" : "509 10th Ave E",
+        "count" : "1"
+      }, {
+        "item" : "1215 Thomas, Seattle, WA 98109",
+        "count" : "1"
+      }, {
+        "item" : "17229 32nd Ave S, SeaTac, WA 98188",
+        "count" : "1"
+      }, {
+        "item" : "8023 Green Lake Dr N, Seattle, WA 98103",
+        "count" : "1"
+      }, {
+        "item" : "11050 8th Ave NE, Seattle, WA 98125",
+        "count" : "1"
+      }, {
+        "item" : "2808 S 354th Ln, Federal Way, WA 98003",
+        "count" : "1"
+      }, {
+        "item" : "824 108th St SW, Seattle, WA 98146",
+        "count" : "1"
+      }, {
+        "item" : "97 S Main St, Seattle, WA 98104",
+        "count" : "1"
+      }, {
+        "item" : "12526 33rd Ave NE, Seattle, WA 98125",
+        "count" : "1"
+      }, {
+        "item" : "14812 Main St, Bellevue, WA 98007",
+        "count" : "1"
+      }, {
+        "item" : "4851 Tolt Ave, Carnation, WA 98014",
+        "count" : "1"
+      }, {
+        "item" : "4326 337th Place SE, Fall City, WA 98024",
+        "count" : "1"
+      }, {
+        "item" : "179 1st Ave SE, Issaquah, WA 98027",
+        "count" : "1"
+      }, {
+        "item" : "4040 S 188th St, Suite 100, SeaTac, WA 98188",
+        "count" : "1"
+      }, {
+        "item" : "7817 S 125th St, Seattle, WA 98178",
+        "count" : "1"
+      }, {
+        "item" : "Occidental Ave S and S Main St, Seattle, WA 98104",
+        "count" : "1"
+      }, {
+        "item" : "5515 Phinney Ave N, Seattle, WA 98103",
+        "count" : "1"
+      }, {
+        "item" : "30525 8th Ave S, Federal Way WA 98003",
+        "count" : "1"
+      } ],
+      "smallest" : "10004 SW Bank Rd, Vashon, WA 98070",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255602,
+    "name" : "Latitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "latitude",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102040711,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "48.0530476",
+      "null" : "0",
+      "top" : [ {
+        "item" : "47.2987135",
+        "count" : "2"
+      }, {
+        "item" : "47.717042",
+        "count" : "2"
+      }, {
+        "item" : "47.5261434",
+        "count" : "2"
+      }, {
+        "item" : "47.5500465",
+        "count" : "2"
+      }, {
+        "item" : "47.3546154",
+        "count" : "2"
+      }, {
+        "item" : "47.51181684",
+        "count" : "1"
+      }, {
+        "item" : "47.6597609",
+        "count" : "1"
+      }, {
+        "item" : "47.3256699",
+        "count" : "1"
+      }, {
+        "item" : "47.647434",
+        "count" : "1"
+      }, {
+        "item" : "47.52322728",
+        "count" : "1"
+      }, {
+        "item" : "47.25139936",
+        "count" : "1"
+      }, {
+        "item" : "47.282046",
+        "count" : "1"
+      }, {
+        "item" : "47.29678888",
+        "count" : "1"
+      }, {
+        "item" : "47.7347114",
+        "count" : "1"
+      }, {
+        "item" : "47.5842083",
+        "count" : "1"
+      }, {
+        "item" : "47.4007316",
+        "count" : "1"
+      }, {
+        "item" : "47.64900923",
+        "count" : "1"
+      }, {
+        "item" : "47.71987476",
+        "count" : "1"
+      }, {
+        "item" : "47.6592588",
+        "count" : "1"
+      }, {
+        "item" : "47.608328",
+        "count" : "1"
+      } ],
+      "smallest" : "46.86601485",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255603,
+    "name" : "Longitude",
+    "dataTypeName" : "number",
+    "description" : "",
+    "fieldName" : "longitude",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 102040712,
+    "width" : 398,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "-121.3764638",
+      "null" : "0",
+      "top" : [ {
+        "item" : "-122.320142",
+        "count" : "2"
+      }, {
+        "item" : "-122.2624573",
+        "count" : "2"
+      }, {
+        "item" : "-122.2871358",
+        "count" : "2"
+      }, {
+        "item" : "-122.1695967",
+        "count" : "2"
+      }, {
+        "item" : "-122.3086459",
+        "count" : "2"
+      }, {
+        "item" : "-122.2857324",
+        "count" : "2"
+      }, {
+        "item" : "-122.3092827",
+        "count" : "1"
+      }, {
+        "item" : "-122.1463239",
+        "count" : "1"
+      }, {
+        "item" : "-122.3416573",
+        "count" : "1"
+      }, {
+        "item" : "-122.3410813",
+        "count" : "1"
+      }, {
+        "item" : "-122.3310925",
+        "count" : "1"
+      }, {
+        "item" : "-122.3472592",
+        "count" : "1"
+      }, {
+        "item" : "-122.3557886",
+        "count" : "1"
+      }, {
+        "item" : "-122.2937256",
+        "count" : "1"
+      }, {
+        "item" : "-121.9874376",
+        "count" : "1"
+      }, {
+        "item" : "-122.2934033",
+        "count" : "1"
+      }, {
+        "item" : "-122.3987072",
+        "count" : "1"
+      }, {
+        "item" : "-122.2347174",
+        "count" : "1"
+      }, {
+        "item" : "-121.8255624",
+        "count" : "1"
+      }, {
+        "item" : "-122.345465",
+        "count" : "1"
+      } ],
+      "smallest" : "-122.592259",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255604,
+    "name" : "Phone Number",
+    "dataTypeName" : "text",
+    "description" : "",
+    "fieldName" : "phone_number",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040713,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "N/A",
+      "null" : "0",
+      "top" : [ {
+        "item" : "N/A",
+        "count" : "21"
+      }, {
+        "item" : "(206)-878-2660",
+        "count" : "16"
+      }, {
+        "item" : "(206)-538-6567",
+        "count" : "13"
+      }, {
+        "item" : "(206)-695-7510",
+        "count" : "11"
+      }, {
+        "item" : "(425)-869-6000",
+        "count" : "9"
+      }, {
+        "item" : "(206)-347-6629",
+        "count" : "5"
+      }, {
+        "item" : "(253)-661-0505",
+        "count" : "3"
+      }, {
+        "item" : "(206)-463-6332",
+        "count" : "3"
+      }, {
+        "item" : "(206)-227-8659",
+        "count" : "2"
+      }, {
+        "item" : "(206)-622-5555",
+        "count" : "2"
+      }, {
+        "item" : "(206)-367-3477",
+        "count" : "2"
+      }, {
+        "item" : "(206)-251-8971",
+        "count" : "2"
+      }, {
+        "item" : "(206)-632-1635",
+        "count" : "2"
+      }, {
+        "item" : "(206)-727-6248",
+        "count" : "2"
+      }, {
+        "item" : "(253)-584-1280",
+        "count" : "2"
+      }, {
+        "item" : "(206)-523-7060",
+        "count" : "2"
+      }, {
+        "item" : "(206)-728-2773",
+        "count" : "2"
+      }, {
+        "item" : "(425)-889-7880",
+        "count" : "2"
+      }, {
+        "item" : "(206)-972-2524",
+        "count" : "2"
+      }, {
+        "item" : "(206)-722-9372",
+        "count" : "2"
+      } ],
+      "smallest" : "(206)-216-4102",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255605,
+    "name" : "Website",
+    "dataTypeName" : "url",
+    "description" : "",
+    "fieldName" : "website",
+    "position" : 10,
+    "renderTypeName" : "url",
+    "tableColumnId" : 114449532,
+    "format" : { },
+    "subColumnTypes" : [ "url", "description" ]
+  }, {
+    "id" : 626255606,
+    "name" : "Days/Hours",
+    "dataTypeName" : "text",
+    "description" : "When the service is open",
+    "fieldName" : "days_hours",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 102040702,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "Wednesday, Thursday, Saturday",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Monday, Tuesday, Wednesday, Thursday, Friday",
+        "count" : "56"
+      }, {
+        "item" : "Unknown",
+        "count" : "23"
+      }, {
+        "item" : "Wednesday",
+        "count" : "15"
+      }, {
+        "item" : "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday",
+        "count" : "13"
+      }, {
+        "item" : "Saturday",
+        "count" : "13"
+      }, {
+        "item" : "Thursday",
+        "count" : "12"
+      }, {
+        "item" : "Monday, Wednesday, Friday",
+        "count" : "11"
+      }, {
+        "item" : "Tuesday",
+        "count" : "11"
+      }, {
+        "item" : "Friday",
+        "count" : "11"
+      }, {
+        "item" : "Monday, Tuesday, Wednesday, Thursday",
+        "count" : "11"
+      }, {
+        "item" : "Monday",
+        "count" : "7"
+      }, {
+        "item" : "Tuesday, Wednesday, Thursday, Friday",
+        "count" : "6"
+      }, {
+        "item" : "Wednesday, Friday",
+        "count" : "5"
+      }, {
+        "item" : "Tuesday, Wednesday, Thursday",
+        "count" : "5"
+      }, {
+        "item" : "Monday, Tuesday, Wednesday",
+        "count" : "4"
+      }, {
+        "item" : "Tuesday, Friday",
+        "count" : "4"
+      }, {
+        "item" : "Wednesday, Thursday, Friday",
+        "count" : "4"
+      }, {
+        "item" : "Tuesday, Thursday",
+        "count" : "4"
+      }, {
+        "item" : "Tuesday, Wednesday",
+        "count" : "4"
+      }, {
+        "item" : "Monday, Tuesday, Thursday, Friday",
+        "count" : "4"
+      } ],
+      "smallest" : "Friday",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  }, {
+    "id" : 626255607,
+    "name" : "Date Updated",
+    "dataTypeName" : "text",
+    "description" : "Date the data was last updated",
+    "fieldName" : "date_updated",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 162114257,
+    "cachedContents" : {
+      "non_null" : "269",
+      "largest" : "6/29/2026",
+      "null" : "0",
+      "top" : [ {
+        "item" : "6/29/2026",
+        "count" : "269"
+      } ],
+      "smallest" : "6/29/2026",
+      "count" : "269",
+      "cardinality" : "269"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Department" : {
+        "Department" : "Human Services Department"
+      },
+      "Common Core" : {
+        "Contact Email" : "open.data@seattle.gov",
+        "Publisher" : "data.seattle.gov"
+      },
+      "Refresh Frequency" : {
+        "Frequency" : "Annually"
+      }
+    },
+    "rowLabel" : "Food Resource (Food Bank or Meal Program)",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "ucg6-6ndy",
+    "displayName" : "Clemens, Katie",
+    "screenName" : "Clemens, Katie",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ucg6-6ndy",
+    "displayName" : "Clemens, Katie",
+    "screenName" : "Clemens, Katie",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "meals", "food banks", "food", "emergency", "human services", "hsd", "human services department", "emergency food and meals seattle and king county" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

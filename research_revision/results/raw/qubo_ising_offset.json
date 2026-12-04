@@ -1,0 +1,29 @@
+{
+  "penalty_P": 373.31031901493935,
+  "ising_offset": 1779.6093280550594,
+  "n_qubits": 15,
+  "qubo_obj_at_optimum": -100.97459492877417,
+  "ising_energy_at_optimum": -1880.5839229838334,
+  "identity_check": {
+    "ising_energy_plus_offset": -100.97459492877397,
+    "qubo_obj_at_optimum": -100.97459492877417,
+    "match_1e6": true
+  },
+  "pilot_raw_fval": -100.97459492877417,
+  "pilot_raw_fval_matches_qubo_obj": true,
+  "callback_interpretation": {
+    "optimizer_minimizes": "Ising expectation value E_Ising(params) = <psi(params)|H_Ising|psi(params)>",
+    "qubo_obj": "QUBO_obj(x) = E_Ising(x_eigenstate) + offset  for a Z-eigenstate x",
+    "raw_fval": "raw_fval = E_Ising at final optimizer minimum = QUBO_obj(x_opt)",
+    "callback_fval_176_9": {
+      "E_Ising": 176.9,
+      "QUBO_obj_approx": 1956.5093280550595,
+      "interpretation": "Large positive QUBO_obj = penalty-dominated state; this is a QUBO minimum-convention value > 0 meaning infeasible"
+    },
+    "callback_fval_neg412": {
+      "E_Ising": -412.2,
+      "QUBO_obj_approx": 1367.4093280550594,
+      "interpretation": "Very negative E_Ising; QUBO_obj = -412.2+offset which is below the true minimum \u2192 indicates superposition expectation, not a Z-eigenstate energy; quantum interference during optimization"
+    }
+  }
+}

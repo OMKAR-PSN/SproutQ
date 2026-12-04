@@ -1,0 +1,905 @@
+{
+  "status": "OK",
+  "data": {
+    "q": "\"food bank\" OR \"food rescue\" OR \"food donation\" OR \"food pantry\"",
+    "total_count": 61,
+    "start": 0,
+    "spelling_alternatives": {},
+    "items": [
+      {
+        "name": "Food Pantry Selection Solutions",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/LAURPZ",
+        "global_id": "doi:10.7910/DVN/LAURPZ",
+        "description": "Data from food pantry study",
+        "published_at": "2023-11-30T15:00:01Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Wilson, Norbert, 2018, \"Food Pantry Selection Solutions\", <a href=\"https://doi.org/10.7910/DVN/LAURPZ\" target=\"_blank\">https://doi.org/10.7910/DVN/LAURPZ</a>, Harvard Dataverse, V2, UNF:6:oStaAdhEp1xBGy+kiFI/Mg== [fileUNF]",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Wilson, Norbert, 2018, \"Food Pantry Selection Solutions\", https://doi.org/10.7910/DVN/LAURPZ, Harvard Dataverse, V2, UNF:6:oStaAdhEp1xBGy+kiFI/Mg== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/LAURPZ",
+        "keywords": [
+          "food pantry",
+          "behavioral economics"
+        ],
+        "subjects": [
+          "Medicine, Health and Life Sciences",
+          "Social Sciences"
+        ],
+        "fileCount": 1,
+        "versionId": 354633,
+        "versionState": "RELEASED",
+        "majorVersion": 2,
+        "minorVersion": 0,
+        "createdAt": "2018-02-23T15:20:32Z",
+        "updatedAt": "2023-11-30T15:00:01Z",
+        "contacts": [
+          {
+            "name": "Wilson, Norbert",
+            "affiliation": "Tufts University"
+          }
+        ],
+        "publications": [
+          {
+            "citation": "Wilson, Norbert L. W., David R. Just, Jeffery Swigert, and Brian Wansink (2017) \"Food pantry selection solutions: a randomized controlled trial in client-choice food pantries to nudge clients to targeted foods\" Journal of Public Health, pp. 1\u20137 doi:10.1093/pubmed/fdw043",
+            "url": "https://www.ncbi.nlm.nih.gov/pubmed/27173671"
+          }
+        ],
+        "authors": [
+          "Wilson, Norbert"
+        ]
+      },
+      {
+        "name": "Replication Data for: Can Government Investment in Food Pantries Decrease Food Insecurity?",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/QV7H9D",
+        "global_id": "doi:10.7910/DVN/QV7H9D",
+        "description": "About 10% of Americans are food insecure, lacking consistent access to enough food for a healthy lifestyle. One way that the federal government seeks to reduce food insecurity is by investing in charitable food providers, such as food banks and pantries. This paper highlights a limitation on the potential effects of these investments on food insecurity: some communities have more of these providers than others. We support this claim with an analysis of the Farmers to Families Food Box Program, a U.S. COVID-19 program which distributed about 175 million boxes of food worth $9 billion to food pantries from May 2020 to May 2021. Consistent with our expectations, we find that food was targeted primarily to food insecure counties, but that counties with high rates of food insecurity that lack many food pantries received significantly less food than counties with equally high rates of food insecurity but more food pantries. Moving forward, policymakers should focus on providing direct aid to those in need, and on building a charitable food system rather than only investing more resources in the existing system.",
+        "published_at": "2024-05-09T18:01:31Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Hamel, Brian; Harman, Moriah, 2024, \"Replication Data for: Can Government Investment in Food Pantries Decrease Food Insecurity?\", <a href=\"https://doi.org/10.7910/DVN/QV7H9D\" target=\"_blank\">https://doi.org/10.7910/DVN/QV7H9D</a>, Harvard Dataverse, V1, UNF:6:YxJPzwwsvpWWBXEDPwAu0Q== [fileUNF]",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Hamel, Brian; Harman, Moriah, 2024, \"Replication Data for: Can Government Investment in Food Pantries Decrease Food Insecurity?\", https://doi.org/10.7910/DVN/QV7H9D, Harvard Dataverse, V1, UNF:6:YxJPzwwsvpWWBXEDPwAu0Q== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/QV7H9D",
+        "subjects": [
+          "Agricultural Sciences",
+          "Social Sciences"
+        ],
+        "fileCount": 10,
+        "versionId": 420482,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2024-05-09T18:01:03Z",
+        "updatedAt": "2024-05-09T18:01:31Z",
+        "contacts": [
+          {
+            "name": "Hamel, Brian",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "Hamel, Brian",
+          "Harman, Moriah"
+        ]
+      },
+      {
+        "name": "Shining a Light on Transportation Needs: The Fragility of Transportation Options for Regular Patrons of a Food Pantry",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/1ARMFQ",
+        "image_url": "https://dataverse.harvard.edu/api/datasets/3019110/logo",
+        "global_id": "doi:10.7910/DVN/1ARMFQ",
+        "description": "Data collected from 36 question transportation survey conducted at Despensa de la Paz food pantry in Milwaukee, WI during 2015-2016. All subjects were adults who spoke either English or Spanish. Participation in the survey was voluntary.",
+        "published_at": "2017-05-22T22:31:10Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Sterba, Daniel; Draeger-Pederson, Catherine; Ramsey, Max; Nelson, David, 2017, \"Shining a Light on Transportation Needs: The Fragility of Transportation Options for Regular Patrons of a Food Pantry\", <a href=\"https://doi.org/10.7910/DVN/1ARMFQ\" target=\"_blank\">https://doi.org/10.7910/DVN/1ARMFQ</a>, Harvard Dataverse, V1, UNF:6:QfRTDyX5SF0d8aE1IKGRCg== [fileUNF]",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Sterba, Daniel; Draeger-Pederson, Catherine; Ramsey, Max; Nelson, David, 2017, \"Shining a Light on Transportation Needs: The Fragility of Transportation Options for Regular Patrons of a Food Pantry\", https://doi.org/10.7910/DVN/1ARMFQ, Harvard Dataverse, V1, UNF:6:QfRTDyX5SF0d8aE1IKGRCg== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://dvn-cloud:10.7910/DVN/1ARMFQ",
+        "keywords": [
+          "Food pantries",
+          "Social determinants of health",
+          "Food insecurity",
+          "Transportation",
+          "Food access"
+        ],
+        "subjects": [
+          "Medicine, Health and Life Sciences",
+          "Social Sciences"
+        ],
+        "fileCount": 3,
+        "versionId": 126510,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2017-05-22T01:18:42Z",
+        "updatedAt": "2017-05-22T22:31:10Z",
+        "contacts": [
+          {
+            "name": "Sterba, Daniel",
+            "affiliation": "Medical College of WI"
+          }
+        ],
+        "authors": [
+          "Sterba, Daniel",
+          "Draeger-Pederson, Catherine",
+          "Ramsey, Max",
+          "Nelson, David"
+        ]
+      },
+      {
+        "name": "Relaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/DIL6CN",
+        "global_id": "doi:10.7910/DVN/DIL6CN",
+        "description": "This dataset contains replication materials for the paper \u201cRelaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets.\u201d The archive includes optimization code, a data dictionary, and documentation necessary to reproduce the results. All underlying input data are publicly available from the USDA 2021 Thrifty Food Plan report.",
+        "published_at": "2026-02-12T21:18:19Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Zhao, Yiwen; Linlin Fan; Norbert Wilson; Ang&eacute;lica Vald&eacute;s Valderrama; Parke Wilde, 2026, \"Relaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets\", <a href=\"https://doi.org/10.7910/DVN/DIL6CN\" target=\"_blank\">https://doi.org/10.7910/DVN/DIL6CN</a>, Harvard Dataverse, V1",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Zhao, Yiwen; Linlin Fan; Norbert Wilson; Ang\u00e9lica Vald\u00e9s Valderrama; Parke Wilde, 2026, \"Relaxing the Thrifty Food Plan: How Nutrition Subsidies and Food Pantry Support Reshape Least-Cost Diets\", https://doi.org/10.7910/DVN/DIL6CN, Harvard Dataverse, V1",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/DIL6CN",
+        "keywords": [
+          "Thrifty Food Plan",
+          "SNAP",
+          "Optimization"
+        ],
+        "subjects": [
+          "Social Sciences"
+        ],
+        "fileCount": 4,
+        "versionId": 612327,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2026-02-12T19:57:42Z",
+        "updatedAt": "2026-02-12T21:18:19Z",
+        "contacts": [
+          {
+            "name": "Zhao, Yiwen",
+            "affiliation": "Texas State University"
+          }
+        ],
+        "authors": [
+          "Zhao, Yiwen",
+          "Linlin Fan",
+          "Norbert Wilson",
+          "Ang\u00e9lica Vald\u00e9s Valderrama",
+          "Parke Wilde"
+        ]
+      },
+      {
+        "name": "\"Replication Data for\" Advancing Access to Healthier Food Choices for Food Pantry Clientele in Iowa Through an Incentive-Based Nutrition Point System",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/PGZUZO",
+        "global_id": "doi:10.7910/DVN/PGZUZO",
+        "description": "This Dataset contains all data collected during the pilot study cited within the entitiled journal ariticle submitted to Journal of Hunger and Environmental Nutrition.",
+        "published_at": "2019-08-08T13:52:03Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Linda Gobberdiel, 2019, \"&quot;Replication Data for&quot; Advancing Access to Healthier Food Choices for Food Pantry Clientele in Iowa Through an Incentive-Based Nutrition Point System\", <a href=\"https://doi.org/10.7910/DVN/PGZUZO\" target=\"_blank\">https://doi.org/10.7910/DVN/PGZUZO</a>, Harvard Dataverse, V1, UNF:6:by8VMHF++zZYBzAUqrK9Xw== [fileUNF]",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Linda Gobberdiel, 2019, \"\"Replication Data for\" Advancing Access to Healthier Food Choices for Food Pantry Clientele in Iowa Through an Incentive-Based Nutrition Point System\", https://doi.org/10.7910/DVN/PGZUZO, Harvard Dataverse, V1, UNF:6:by8VMHF++zZYBzAUqrK9Xw== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/PGZUZO",
+        "keywords": [
+          "healthy food, client choice, incentivize, food pantry point system"
+        ],
+        "subjects": [
+          "Medicine, Health and Life Sciences"
+        ],
+        "fileCount": 5,
+        "versionId": 164704,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2019-08-07T14:34:12Z",
+        "updatedAt": "2019-08-14T16:57:27Z",
+        "contacts": [
+          {
+            "name": "Gobberdiel, Linda",
+            "affiliation": "Food and You, LLC"
+          }
+        ],
+        "authors": [
+          "Linda Gobberdiel"
+        ]
+      },
+      {
+        "name": "The watching eyes effect in food bank use",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/NQYNQO",
+        "global_id": "doi:10.7910/DVN/NQYNQO",
+        "description": "This is the data for \"The watching eyes effect in food bank use: An explanation of social rationality\".",
+        "published_at": "2022-05-14T06:00:15Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Liu, Guofang, 2022, \"The watching eyes effect in food bank use\", <a href=\"https://doi.org/10.7910/DVN/NQYNQO\" target=\"_blank\">https://doi.org/10.7910/DVN/NQYNQO</a>, Harvard Dataverse, V1, UNF:6:gvgFBrwAV2ADvU58jgfBWA== [fileUNF]",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Liu, Guofang, 2022, \"The watching eyes effect in food bank use\", https://doi.org/10.7910/DVN/NQYNQO, Harvard Dataverse, V1, UNF:6:gvgFBrwAV2ADvU58jgfBWA== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/NQYNQO",
+        "subjects": [
+          "Business and Management",
+          "Social Sciences"
+        ],
+        "fileCount": 1,
+        "versionId": 327269,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2022-05-14T05:57:22Z",
+        "updatedAt": "2022-05-14T06:00:15Z",
+        "contacts": [
+          {
+            "name": "Liu, Guofang",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "Liu, Guofang"
+        ]
+      },
+      {
+        "name": "SNAP Participation by Eligibility",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/BHNSLY",
+        "global_id": "doi:10.7910/DVN/BHNSLY",
+        "description": "The data for income-eligible individuals was compiled from Census 5 year estimates (2007-2012) of the number of persons at or below 125% of the Federal Poverty Line within the given zip code. These statistics were adjusted for county-level population growth (taken from the Office of the State Demographer\u2019s Population Projections). The number of recipients by zip code comes from a report provided to HHSC by each of the 21 member food banks. The county- and food bank-level statistics come from reports provided to TFBN by the food banks, and are annual averages of figures provided monthly. All measures should be considered estimates and are meant for general understanding of the SNAP population in the state of Texas.",
+        "published_at": "2020-10-09T20:15:59Z",
+        "publisher": "KF Testing Data",
+        "citationHtml": "Baylor, 2020, \"SNAP Participation by Eligibility\", <a href=\"https://doi.org/10.7910/DVN/BHNSLY\" target=\"_blank\">https://doi.org/10.7910/DVN/BHNSLY</a>, Harvard Dataverse, V1, UNF:6:HquiXReCMF4+pLpbxL9d8Q== [fileUNF]",
+        "identifier_of_dataverse": "kf-testing",
+        "name_of_dataverse": "KF Testing Data",
+        "citation": "Baylor, 2020, \"SNAP Participation by Eligibility\", https://doi.org/10.7910/DVN/BHNSLY, Harvard Dataverse, V1, UNF:6:HquiXReCMF4+pLpbxL9d8Q== [fileUNF]",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/BHNSLY",
+        "keywords": [
+          "Food Security"
+        ],
+        "subjects": [
+          "Social Sciences"
+        ],
+        "fileCount": 1,
+        "versionId": 212661,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2020-10-09T17:04:36Z",
+        "updatedAt": "2020-10-09T20:15:59Z",
+        "contacts": [
+          {
+            "name": "Cameron, Agnes",
+            "affiliation": "Knowledge Futures Group"
+          }
+        ],
+        "authors": [
+          "Baylor"
+        ]
+      },
+      {
+        "name": "General Transit Feed Specification or GTFS Data on Public Transit Systems in Seattle, WA",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/BSAWLB",
+        "global_id": "doi:10.7910/DVN/BSAWLB",
+        "description": "The dataset includes all GIS data (including GTFS) and sociodemographic datasets associated with the study of transit-based accessibility of food banks in Seattle, WA.",
+        "published_at": "2023-12-06T20:10:51Z",
+        "publisher": "PacTrans Dataverse",
+        "citationHtml": "Liao, Felix; Lowry, Mike, 2023, \"General Transit Feed Specification or GTFS Data on Public Transit Systems in Seattle, WA\", <a href=\"https://doi.org/10.7910/DVN/BSAWLB\" target=\"_blank\">https://doi.org/10.7910/DVN/BSAWLB</a>, Harvard Dataverse, V1",
+        "identifier_of_dataverse": "pactrans",
+        "name_of_dataverse": "PacTrans Dataverse",
+        "citation": "Liao, Felix; Lowry, Mike, 2023, \"General Transit Feed Specification or GTFS Data on Public Transit Systems in Seattle, WA\", https://doi.org/10.7910/DVN/BSAWLB, Harvard Dataverse, V1",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/BSAWLB",
+        "keywords": [
+          "Food Accessibility",
+          "general transit feed specification (GTFS),",
+          "Transportation Planning",
+          "Food Security"
+        ],
+        "subjects": [
+          "Computer and Information Science",
+          "Engineering"
+        ],
+        "fileCount": 530,
+        "versionId": 354879,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2023-12-04T22:39:10Z",
+        "updatedAt": "2023-12-06T20:10:51Z",
+        "contacts": [
+          {
+            "name": "Liao, Felix",
+            "affiliation": "University of Idaho"
+          }
+        ],
+        "publications": [
+          {}
+        ],
+        "authors": [
+          "Liao, Felix",
+          "Lowry, Mike"
+        ]
+      },
+      {
+        "name": "Web Portal for Living Resource in Eastside, WA",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/A8AW5R",
+        "global_id": "doi:10.7910/DVN/A8AW5R",
+        "description": "This project, Web Portal for Living Resources in Eastside, WA, aims to connect homeless and underserved community members with essential living resources such as shelters, food banks, and medical services. Utilizing GIS technology and participatory mapping, the platform allows users to visualize accessible resources within a specified travel time and contribute local knowledge to keep the data current. The project emphasizes user-centric design and mobile responsiveness, ensuring accessibility and engagement. Future enhancements include AI integration for real-time data and multilingual support. You can visit this project at mapbox-gis-homeless.vercel.app. This project is built using SvelteKit, MapBox, and MongoDB. Although the demo maps out the living resources in Eastside, WA, one can easily adapt this to their own city. Follow the instructions below to set up the project, connect to the database, and customize configurations.",
+        "published_at": "2024-10-15T12:04:29Z",
+        "publisher": "Harvard Dataverse",
+        "citationHtml": "Du, Alex, 2024, \"Web Portal for Living Resource in Eastside, WA\", <a href=\"https://doi.org/10.7910/DVN/A8AW5R\" target=\"_blank\">https://doi.org/10.7910/DVN/A8AW5R</a>, Harvard Dataverse, V1",
+        "identifier_of_dataverse": "harvard",
+        "name_of_dataverse": "Harvard Dataverse",
+        "citation": "Du, Alex, 2024, \"Web Portal for Living Resource in Eastside, WA\", https://doi.org/10.7910/DVN/A8AW5R, Harvard Dataverse, V1",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/A8AW5R",
+        "keywords": [
+          "GIS",
+          "Web Development",
+          "Homelessness"
+        ],
+        "subjects": [
+          "Computer and Information Science",
+          "Earth and Environmental Sciences",
+          "Social Sciences",
+          "Other"
+        ],
+        "fileCount": 50,
+        "versionId": 429982,
+        "versionState": "RELEASED",
+        "majorVersion": 1,
+        "minorVersion": 0,
+        "createdAt": "2024-10-14T22:25:58Z",
+        "updatedAt": "2024-10-15T12:04:29Z",
+        "contacts": [
+          {
+            "name": "Du, Alex",
+            "affiliation": "Interlake High School"
+          }
+        ],
+        "authors": [
+          "Du, Alex"
+        ]
+      },
+      {
+        "name": "Rudd Center for Food Policy and Obesity Legislation Database",
+        "type": "dataset",
+        "url": "https://doi.org/10.7910/DVN/VZUADO",
+        "global_id": "doi:10.7910/DVN/VZUADO",
+        "description": "Users can search for current food policy and obesity legislation filed by Congress, states, and select cities and counties. Topics include but are not limited to obesity prevention, physical activity, nutrition, food access, school nutrition, and weight bias. Background The Legislation database is maintained by the Rudd Center for Food Policy and Obesity which is a non-profit research and public policy organization devoted to improving the world\u2019s diet, preventing obesity, and reducing weight stigma at Yale University. Legislation is presented by region and by topic. Topics include: obesity, weight bias, trans fats, sugar sweetened beverage taxes, physical activity, nutrition, menu labeling, food policy, food banks, food assistance, farm-to-school programs, breast feeding, built environment, eating disorders, BMI screening, and access to healthy food. User functionality Users can search on the federal, state, select city, or select country level and by topic area. Users can search all legislation related to food policy and obesity, legislation that was passed, and legislation that failed. Users can also search for bills that have been updated within the past 24 hours or the past 7 days related to food policy and obesity. Data Notes Data is available from the most recent legislative sessions. Data is updated on a regular basis. The database gives information about the name and number of the bill, the type of bill, a summary of the bill, the sponsor, and the status of the bill. You can also download the entire bill.",
+        "published_at": "2011-04-15T00:00:00Z",
+        "publisher": "MCH Data Connect Dataverse",
+        "citationHtml": "2011, \"Rudd Center for Food Policy and Obesity Legislation Database\", <a href=\"https://doi.org/10.7910/DVN/VZUADO\" target=\"_blank\">https://doi.org/10.7910/DVN/VZUADO</a>, Harvard Dataverse, V3",
+        "identifier_of_dataverse": "dataconnect",
+        "name_of_dataverse": "MCH Data Connect Dataverse",
+        "citation": "2011, \"Rudd Center for Food Policy and Obesity Legislation Database\", https://doi.org/10.7910/DVN/VZUADO, Harvard Dataverse, V3",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.7910/DVN/VZUADO",
+        "keywords": [
+          "Food",
+          "Obesity",
+          "Legislation",
+          "Policy",
+          "Nutrition",
+          "Transfats",
+          "Sugar sweetened beverages",
+          "tax",
+          "taxes",
+          "Physical activity",
+          "food policy",
+          "food bank",
+          "food assistance",
+          "hunger",
+          "farm-to-school programs",
+          "breast feeding",
+          "eating disorders",
+          "built environment",
+          "BMI",
+          "Access to food",
+          "healthy food",
+          "weight bias"
+        ],
+        "subjects": [],
+        "fileCount": 0,
+        "versionId": 52277,
+        "versionState": "RELEASED",
+        "majorVersion": 3,
+        "minorVersion": 0,
+        "createdAt": "2011-01-28T21:06:39Z",
+        "updatedAt": "2015-04-11T07:35:46Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "producers": [
+          "Click here to access data from site"
+        ]
+      },
+      {
+        "name": "A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/E216021",
+        "global_id": "doi:10.3886/E216021",
+        "description": "Data and code uploaded for the analysis presented in the paper A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality",
+        "published_at": "2025-01-17T21:29:18Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "Echols, Brittni; Katare, Bhagyashree, 2026, \"A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality\", <a href=\"https://doi.org/10.3886/E216021\" target=\"_blank\">https://doi.org/10.3886/E216021</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "Echols, Brittni; Katare, Bhagyashree, 2026, \"A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality\", https://doi.org/10.3886/E216021, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/e216021",
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 704462,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-23T14:13:15Z",
+        "updatedAt": "2026-02-23T14:13:15Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "relatedMaterial": [
+          "doi:10.3886/e216021v1"
+        ],
+        "authors": [
+          "Echols, Brittni",
+          "Katare, Bhagyashree"
+        ]
+      },
+      {
+        "name": "A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/E216021V1",
+        "global_id": "doi:10.3886/E216021V1",
+        "description": "Data and code uploaded for the analysis presented in the paper A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality",
+        "published_at": "2025-01-17T21:29:18Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "Echols, Brittni; Katare, Bhagyashree, 2026, \"A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality\", <a href=\"https://doi.org/10.3886/E216021V1\" target=\"_blank\">https://doi.org/10.3886/E216021V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "Echols, Brittni; Katare, Bhagyashree, 2026, \"A Food Pantry Nutrition Education Program RCT: Food Choices and Diet-Quality\", https://doi.org/10.3886/E216021V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/e216021v1",
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 704463,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-23T14:13:15Z",
+        "updatedAt": "2026-02-23T14:13:15Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "relatedMaterial": [
+          "doi:10.3886/e216021"
+        ],
+        "authors": [
+          "Echols, Brittni",
+          "Katare, Bhagyashree"
+        ]
+      },
+      {
+        "name": "Charitable Food Decriptors located in 12 States in America",
+        "type": "dataset",
+        "url": "https://doi.org/10.34990/FK2/GHL06P",
+        "global_id": "doi:10.34990/FK2/GHL06P",
+        "description": "This dataset includes food pantries, location and affilitation to faith-based organizations located in the United States of America.",
+        "published_at": "2025-11-22T07:05:43Z",
+        "publisher": "Borealis Harvested Dataverse",
+        "citationHtml": "Riediger, Natalie, 2025, \"Charitable Food Decriptors located in 12 States in America\", <a href=\"https://doi.org/10.34990/FK2/GHL06P\" target=\"_blank\">https://doi.org/10.34990/FK2/GHL06P</a>",
+        "identifier_of_dataverse": "borealis_harvested",
+        "name_of_dataverse": "Borealis Harvested Dataverse",
+        "citation": "Riediger, Natalie, 2025, \"Charitable Food Decriptors located in 12 States in America\", https://doi.org/10.34990/FK2/GHL06P",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.34990/FK2/GHL06P",
+        "keywords": [
+          "Social Sciences",
+          "food pantry",
+          "Food Insecurity",
+          "United States",
+          "Faith-Based Organizations"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 3,
+        "versionId": 565488,
+        "versionState": "RELEASED",
+        "createdAt": "2024-02-29T21:13:53Z",
+        "updatedAt": "2024-02-29T21:13:53Z",
+        "contacts": [
+          {
+            "name": "Riediger, Natalie",
+            "affiliation": "University of Manitoba"
+          }
+        ],
+        "authors": [
+          "Riediger, Natalie"
+        ]
+      },
+      {
+        "name": "Current Population Survey, September 1996: Food Security Supplement Version 1",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03041.V1",
+        "global_id": "doi:10.3886/ICPSR03041.V1",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there was not enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. The probability sample selected to represent the universe consists of approximately 57,000 households. Datasets: DS1: Current Population Survey, September 1996: Food Security Supplement All persons in the civilian noninstitutional population of the United States living in households.",
+        "published_at": "2022-04-14T14:28:56Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States. Bureau Of The Census, 2026, \"Current Population Survey, September 1996: Food Security Supplement Version 1\", <a href=\"https://doi.org/10.3886/ICPSR03041.V1\" target=\"_blank\">https://doi.org/10.3886/ICPSR03041.V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States. Bureau Of The Census, 2026, \"Current Population Survey, September 1996: Food Security Supplement Version 1\", https://doi.org/10.3886/ICPSR03041.V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03041.v1",
+        "keywords": [
+          "census data",
+          "demographic characteristics",
+          "employment",
+          "food aid",
+          "food preferences",
+          "food security",
+          "food shortages",
+          "Hispanic or Latino origins",
+          "households",
+          "hunger",
+          "labor force",
+          "population characteristics",
+          "population estimates",
+          "poverty",
+          "unemployment"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 647333,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T21:50:36Z",
+        "updatedAt": "2026-02-21T21:50:36Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "United States. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, April 1997: Food Security Supplement Version 1",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03042.V1",
+        "global_id": "doi:10.3886/ICPSR03042.V1",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there wasn't enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. Datasets: DS1: Dataset Current Population Survey Series All persons in the civilian noninstitutional population of the United States living in households. The probability sample selected to represent the universe consists of approximately 57,000 households.",
+        "published_at": "2020-08-02T14:33:02Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States Department Of Commerce. Bureau Of The Census, 2026, \"Current Population Survey, April 1997: Food Security Supplement Version 1\", <a href=\"https://doi.org/10.3886/ICPSR03042.V1\" target=\"_blank\">https://doi.org/10.3886/ICPSR03042.V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States Department Of Commerce. Bureau Of The Census, 2026, \"Current Population Survey, April 1997: Food Security Supplement Version 1\", https://doi.org/10.3886/ICPSR03042.V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03042.v1",
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 647334,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T21:50:36Z",
+        "updatedAt": "2026-02-21T21:50:36Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "United States Department Of Commerce. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, August 1998: Food Security Supplement Version 1",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03044.V1",
+        "global_id": "doi:10.3886/ICPSR03044.V1",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and loosing weight because there was not enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. The probability sample selected to represent the universe consists of approximately 57,000 households. Datasets: DS1: Current Population Survey, August 1998: Food Security Supplement All persons in the civilian noninstitutional population of the United States living in households.",
+        "published_at": "2022-04-14T14:27:29Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States. Bureau Of The Census, 2026, \"Current Population Survey, August 1998: Food Security Supplement Version 1\", <a href=\"https://doi.org/10.3886/ICPSR03044.V1\" target=\"_blank\">https://doi.org/10.3886/ICPSR03044.V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States. Bureau Of The Census, 2026, \"Current Population Survey, August 1998: Food Security Supplement Version 1\", https://doi.org/10.3886/ICPSR03044.V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03044.v1",
+        "keywords": [
+          "census data",
+          "demographic characteristics",
+          "employment",
+          "food aid",
+          "food preferences",
+          "food security",
+          "food shortages",
+          "Hispanic or Latino origins",
+          "households",
+          "hunger",
+          "labor force",
+          "population characteristics",
+          "population estimates",
+          "poverty",
+          "unemployment"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 647336,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T21:50:38Z",
+        "updatedAt": "2026-02-21T21:50:38Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "United States. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, April 1999: Food Security Supplement Version 1",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03168.V1",
+        "global_id": "doi:10.3886/ICPSR03168.V1",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there wasn't enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. Datasets: DS1: Dataset Current Population Survey Series All persons in the civilian noninstitutional population of the United States living in households. The probability sample selected to represent the universe consists of approximately 50,000 households.",
+        "published_at": "2020-08-02T14:33:28Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States Department Of Commerce. Bureau Of The Census, 2026, \"Current Population Survey, April 1999: Food Security Supplement Version 1\", <a href=\"https://doi.org/10.3886/ICPSR03168.V1\" target=\"_blank\">https://doi.org/10.3886/ICPSR03168.V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States Department Of Commerce. Bureau Of The Census, 2026, \"Current Population Survey, April 1999: Food Security Supplement Version 1\", https://doi.org/10.3886/ICPSR03168.V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03168.v1",
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 647448,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T21:51:47Z",
+        "updatedAt": "2026-02-21T21:51:47Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "relatedMaterial": [
+          "url:http://aspe.hhs.gov/hsp/immigrants-faring02/report.pdf",
+          "doi:10.1016/s1499-4046(06)60309-6",
+          "url:http://www.centeronhunger.org/pdf/statedata98-00.pdf"
+        ],
+        "authors": [
+          "United States Department Of Commerce. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, April 1995: Food Security Supplement Version 1",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03037.V1",
+        "global_id": "doi:10.3886/ICPSR03037.V1",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there wasn't enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. The probability sample selected to represent the universe consists of approximately 57,000 households. Datasets: DS1: Current Population Survey, April 1995: Food Security Supplement All persons in the civilian noninstitutional population of the United States living in households.",
+        "published_at": "2022-04-14T14:35:09Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States. Bureau Of The Census, 2026, \"Current Population Survey, April 1995: Food Security Supplement Version 1\", <a href=\"https://doi.org/10.3886/ICPSR03037.V1\" target=\"_blank\">https://doi.org/10.3886/ICPSR03037.V1</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States. Bureau Of The Census, 2026, \"Current Population Survey, April 1995: Food Security Supplement Version 1\", https://doi.org/10.3886/ICPSR03037.V1, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03037.v1",
+        "keywords": [
+          "census data",
+          "demographic characteristics",
+          "employment",
+          "food aid",
+          "food preferences",
+          "food security",
+          "food shortages",
+          "Hispanic or Latino origins",
+          "households",
+          "hunger",
+          "labor force",
+          "population characteristics",
+          "population estimates",
+          "poverty",
+          "unemployment"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 647329,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T21:50:33Z",
+        "updatedAt": "2026-02-21T21:50:33Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "United States. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, April 1995: Food Security Supplement Archival Version",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03037",
+        "global_id": "doi:10.3886/ICPSR03037",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there wasn't enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. The probability sample selected to represent the universe consists of approximately 57,000 households. Datasets: DS1: Current Population Survey, April 1995: Food Security Supplement All persons in the civilian noninstitutional population of the United States living in households.",
+        "published_at": "2025-07-29T20:38:47Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States. Bureau Of The Census, 2026, \"Current Population Survey, April 1995: Food Security Supplement Archival Version\", <a href=\"https://doi.org/10.3886/ICPSR03037\" target=\"_blank\">https://doi.org/10.3886/ICPSR03037</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States. Bureau Of The Census, 2026, \"Current Population Survey, April 1995: Food Security Supplement Archival Version\", https://doi.org/10.3886/ICPSR03037, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03037",
+        "keywords": [
+          "census data",
+          "demographic characteristics",
+          "employment",
+          "food aid",
+          "food preferences",
+          "food security",
+          "food shortages",
+          "Hispanic or Latino origins",
+          "households",
+          "hunger",
+          "labor force",
+          "population characteristics",
+          "population estimates",
+          "poverty",
+          "unemployment"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 655853,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T23:19:08Z",
+        "updatedAt": "2026-02-21T23:19:08Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "relatedMaterial": [
+          "doi:10.2105/AJPH.89.8.1231",
+          "doi:10.1093/ijpor/11.4.346",
+          "doi:10.1111/j.1549-0831.2000.tb00345.x",
+          "doi:10.1177/089826439801000304"
+        ],
+        "authors": [
+          "United States. Bureau Of The Census"
+        ]
+      },
+      {
+        "name": "Current Population Survey, September 1996: Food Security Supplement Archival Version",
+        "type": "dataset",
+        "url": "https://doi.org/10.3886/ICPSR03041",
+        "global_id": "doi:10.3886/ICPSR03041",
+        "description": "Data are provided in this collection on labor force activity for the week prior to the survey. Comprehensive data are available on the employment status, occupation, and industry of persons 15 years old and older. Also shown are personal characteristics such as age, sex, race, marital status, veteran status, household relationship, educational background, and Hispanic origin. The Food Security Supplement was conducted by the Bureau of the Census for the Food and Consumer Service (FCS) of the United States Department of Agriculture. Supplement questions were asked of all interviewed households, as appropriate. Questions included expenditure for food, whether the household had enough food and had the kinds of food they wanted, and whether the household was running short of money and trying to make their food or food money go further. Additional questions dealt with getting food from food pantries or soup kitchens, cutting the size of or skipping meals, and losing weight because there was not enough food. The supplement was intended to research the full range of the severity of food insecurity and hunger as experienced in United States households and was used by the supplement sponsor to produce a scaled measure of food insecurity. Responses to individual items in this supplement are not meaningful measures of food insufficiency and should not be used in such a manner. The probability sample selected to represent the universe consists of approximately 57,000 households. Datasets: DS1: Current Population Survey, September 1996: Food Security Supplement All persons in the civilian noninstitutional population of the United States living in households.",
+        "published_at": "2022-04-14T14:28:58Z",
+        "publisher": "ICPSR Harvested Dataverse",
+        "citationHtml": "United States. Bureau Of The Census, 2026, \"Current Population Survey, September 1996: Food Security Supplement Archival Version\", <a href=\"https://doi.org/10.3886/ICPSR03041\" target=\"_blank\">https://doi.org/10.3886/ICPSR03041</a>, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "identifier_of_dataverse": "icpsr",
+        "name_of_dataverse": "ICPSR Harvested Dataverse",
+        "citation": "United States. Bureau Of The Census, 2026, \"Current Population Survey, September 1996: Food Security Supplement Archival Version\", https://doi.org/10.3886/ICPSR03041, ICPSR - Interuniversity Consortium for Political and Social Research",
+        "publicationStatuses": [
+          "Published"
+        ],
+        "storageIdentifier": "s3://10.3886/icpsr03041",
+        "keywords": [
+          "census data",
+          "demographic characteristics",
+          "employment",
+          "food aid",
+          "food preferences",
+          "food security",
+          "food shortages",
+          "Hispanic or Latino origins",
+          "households",
+          "hunger",
+          "labor force",
+          "population characteristics",
+          "population estimates",
+          "poverty",
+          "unemployment"
+        ],
+        "subjects": [
+          ""
+        ],
+        "fileCount": 0,
+        "versionId": 655857,
+        "versionState": "RELEASED",
+        "createdAt": "2026-02-21T23:19:11Z",
+        "updatedAt": "2026-02-21T23:19:11Z",
+        "contacts": [
+          {
+            "name": "",
+            "affiliation": ""
+          }
+        ],
+        "authors": [
+          "United States. Bureau Of The Census"
+        ]
+      }
+    ],
+    "count_in_response": 20
+  }
+}

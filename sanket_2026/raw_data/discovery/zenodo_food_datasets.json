@@ -1,0 +1,3625 @@
+{
+  "hits": {
+    "hits": [
+      {
+        "created": "2026-10-29T11:04:01.047058+00:00",
+        "modified": "2026-10-29T11:04:01.477692+00:00",
+        "id": 23660519,
+        "conceptrecid": "23660518",
+        "doi": "10.5281/zenodo.23660519",
+        "conceptdoi": "10.5281/zenodo.23660518",
+        "doi_url": "https://doi.org/10.5281/zenodo.23660519",
+        "metadata": {
+          "title": "Osrednjeslovenska (Ljubljana region): Survey on wellbeing impact of package-based vs. canteen-based food donation",
+          "doi": "10.5281/zenodo.23660519",
+          "publication_date": "2026-10-26",
+          "description": "<p><span class=\"TextRun SCXW28806970 BCX8\"><span class=\"NormalTextRun SCXW28806970 BCX8\">Survey on wellbeing impacts of receiving redistributed food in 3 </span><span class=\"NormalTextRun SCXW28806970 BCX8\">different locations</span><span class=\"NormalTextRun SCXW28806970 BCX8\">.</span></span></p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Sokli\u010d, Matic",
+              "affiliation": null,
+              "orcid": "0009-0002-5259-5109"
+            },
+            {
+              "name": "Seljak, Peter",
+              "affiliation": null,
+              "orcid": "0009-0003-0291-1959"
+            },
+            {
+              "name": "Puh, Lenka",
+              "affiliation": "ETRI skupina"
+            },
+            {
+              "name": "Rac, Ilona",
+              "affiliation": null,
+              "orcid": "0000-0003-4344-267X"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "grants": [
+            {
+              "code": "101061051",
+              "internal_id": "10.13039/501100000780::101061051",
+              "funder": {
+                "name": "European Commission",
+                "doi": "10.13039/501100000780",
+                "acronym": "EC"
+              },
+              "title": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+              "acronym": "RUSTIK",
+              "program": "HORIZON.2.6",
+              "url": "https://cordis.europa.eu/projects/101061051",
+              "doi": "10.3030/101061051"
+            },
+            {
+              "code": "10041384",
+              "internal_id": "10.13039/100014013::10041384",
+              "funder": {
+                "name": "UK Research and Innovation",
+                "doi": "10.13039/100014013",
+                "acronym": "UKRI"
+              },
+              "title": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+              "program": "Innovate UK"
+            }
+          ],
+          "communities": [
+            {
+              "id": "eu"
+            },
+            {
+              "id": "rustik"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "23660518"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Osrednjeslovenska (Ljubljana region): Survey on wellbeing impact of package-based vs. canteen-based food donation",
+        "links": {
+          "self": "https://zenodo.org/api/records/23660519",
+          "self_html": "https://zenodo.org/records/23660519",
+          "preview_html": "https://zenodo.org/records/23660519?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.23660519",
+          "self_doi": "https://doi.org/10.5281/zenodo.23660519",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23660519",
+          "reserve_doi": "https://zenodo.org/api/records/23660519/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/23660518",
+          "parent_html": "https://zenodo.org/records/23660518",
+          "parent_doi": "https://doi.org/10.5281/zenodo.23660518",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23660518",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23660519/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23660519/sequence/default",
+          "files": "https://zenodo.org/api/records/23660519/files",
+          "media_files": "https://zenodo.org/api/records/23660519/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:23660519:Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/23660519/versions/latest",
+          "latest_html": "https://zenodo.org/records/23660519/latest",
+          "versions": "https://zenodo.org/api/records/23660519/versions",
+          "draft": "https://zenodo.org/api/records/23660519/draft",
+          "access_links": "https://zenodo.org/api/records/23660519/access/links",
+          "access_grants": "https://zenodo.org/api/records/23660519/access/grants",
+          "access_users": "https://zenodo.org/api/records/23660519/access/users",
+          "access_request": "https://zenodo.org/api/records/23660519/access/request",
+          "access": "https://zenodo.org/api/records/23660519/access",
+          "communities": "https://zenodo.org/api/records/23660519/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/23660519/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/23660519/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/23660519/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/23660519/quota-increase",
+          "requests": "https://zenodo.org/api/records/23660519/requests"
+        },
+        "updated": "2026-10-29T11:04:01.477692+00:00",
+        "recid": "23660519",
+        "revision": 4,
+        "files": [
+          {
+            "id": "a7c88bb0-ec09-4743-9989-a46e4de6a645",
+            "key": "codebook.xlsx",
+            "size": 20251,
+            "checksum": "md5:cd3a43c65f8e0c037cd90a5a7d95b69b",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660519/files/codebook.xlsx/content"
+            }
+          },
+          {
+            "id": "2c456767-6f3b-4d7a-aa38-d392a0130621",
+            "key": "Survey on wellbeing impact of package based vs canteen based food donation METADATA.pdf",
+            "size": 336113,
+            "checksum": "md5:982b2715ac899a94f2632de34a95eab8",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660519/files/Survey%20on%20wellbeing%20impact%20of%20package%20based%20vs%20canteen%20based%20food%20donation%20METADATA.pdf/content"
+            }
+          },
+          {
+            "id": "befe6e32-fc46-4b61-b402-47bbc74f2251",
+            "key": "dataset.xlsx",
+            "size": 32839,
+            "checksum": "md5:be7e8410572f9bbe05614be02ff6169c",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660519/files/dataset.xlsx/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "366923"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 35,
+          "unique_downloads": 35,
+          "views": 25,
+          "unique_views": 25,
+          "version_downloads": 35,
+          "version_unique_downloads": 35,
+          "version_unique_views": 25,
+          "version_views": 25
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-10-29T11:03:51.082664+00:00",
+        "modified": "2026-10-29T11:03:51.559566+00:00",
+        "id": 23660393,
+        "conceptrecid": "23660392",
+        "doi": "10.5281/zenodo.23660393",
+        "conceptdoi": "10.5281/zenodo.23660392",
+        "doi_url": "https://doi.org/10.5281/zenodo.23660393",
+        "metadata": {
+          "title": "Osrednjeslovenska (Ljubljana region): Food Redistribution System Dynamics Model: Variables, Scenario Inputs and Simulation Results",
+          "doi": "10.5281/zenodo.23660393",
+          "publication_date": "2026-10-26",
+          "description": "<p><span class=\"TextRun SCXW30264957 BCX8\"><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">This</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">dataset</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">documents</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> a </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">system</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">dynamics</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">model</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">developed</span> <span class=\"NormalTextRun SCXW30264957 BCX8\">to</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">analyse</span> <span class=\"NormalTextRun SCXW30264957 BCX8\">the</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">operational</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">feasibility</span><span class=\"NormalTextRun SCXW30264957 BCX8\">, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">labour</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">configuration</span><span class=\"NormalTextRun SCXW30264957 BCX8\">, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">costs</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> and </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">outcomes</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">of</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> surplus </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">food</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">redistribution</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">organisations</span><span class=\"NormalTextRun SCXW30264957 BCX8\">. The </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">package</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">includes</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">an</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> English variable </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">list</span><span class=\"NormalTextRun SCXW30264957 BCX8\">, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">key</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">equations</span><span class=\"NormalTextRun SCXW30264957 BCX8\">/</span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">program</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">code</span><span class=\"NormalTextRun SCXW30264957 BCX8\">, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">scenario</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> inputs, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">calibration</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> inputs, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">deterministic</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">scenario</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">results</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> and Monte Carlo </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">summary</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">results</span><span class=\"NormalTextRun SCXW30264957 BCX8\">. The </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">model</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">integrates</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">accounting</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> and </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">logistics</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> data </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">from</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> Etri, </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">qualitative</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">insights</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">from</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">focus</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">groups</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> and interviews, and regional </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">calibration</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">assumptions</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">for</span> <span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">urban</span><span class=\"NormalTextRun SCXW30264957 BCX8\"> and rural </span><span class=\"NormalTextRun SpellingErrorV2Themed SCXW30264957 BCX8\">scenarios</span><span class=\"NormalTextRun SCXW30264957 BCX8\">.</span></span></p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Sokli\u010d, Matic",
+              "affiliation": null,
+              "orcid": "0009-0002-5259-5109"
+            },
+            {
+              "name": "Rac, Ilona",
+              "affiliation": null,
+              "orcid": "0000-0003-4344-267X"
+            },
+            {
+              "name": "Erjavec, Emil",
+              "affiliation": "University of Ljubljana",
+              "orcid": "0000-0002-4577-0178"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "grants": [
+            {
+              "code": "101061051",
+              "internal_id": "10.13039/501100000780::101061051",
+              "funder": {
+                "name": "European Commission",
+                "doi": "10.13039/501100000780",
+                "acronym": "EC"
+              },
+              "title": "Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+              "acronym": "RUSTIK",
+              "program": "HORIZON.2.6",
+              "url": "https://cordis.europa.eu/projects/101061051",
+              "doi": "10.3030/101061051"
+            },
+            {
+              "code": "10041384",
+              "internal_id": "10.13039/100014013::10041384",
+              "funder": {
+                "name": "UK Research and Innovation",
+                "doi": "10.13039/100014013",
+                "acronym": "UKRI"
+              },
+              "title": "RUSTIK: Rural Sustainability Transitions through Integration of Knowledge for improved policy processes",
+              "program": "Innovate UK"
+            }
+          ],
+          "communities": [
+            {
+              "id": "eu"
+            },
+            {
+              "id": "rustik"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "23660392"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Osrednjeslovenska (Ljubljana region): Food Redistribution System Dynamics Model: Variables, Scenario Inputs and Simulation Results",
+        "links": {
+          "self": "https://zenodo.org/api/records/23660393",
+          "self_html": "https://zenodo.org/records/23660393",
+          "preview_html": "https://zenodo.org/records/23660393?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.23660393",
+          "self_doi": "https://doi.org/10.5281/zenodo.23660393",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23660393",
+          "reserve_doi": "https://zenodo.org/api/records/23660393/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/23660392",
+          "parent_html": "https://zenodo.org/records/23660392",
+          "parent_doi": "https://doi.org/10.5281/zenodo.23660392",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23660392",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23660393/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23660393/sequence/default",
+          "files": "https://zenodo.org/api/records/23660393/files",
+          "media_files": "https://zenodo.org/api/records/23660393/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:23660393:24%20model_metadata_en_updated.pdf/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/23660393/versions/latest",
+          "latest_html": "https://zenodo.org/records/23660393/latest",
+          "versions": "https://zenodo.org/api/records/23660393/versions",
+          "draft": "https://zenodo.org/api/records/23660393/draft",
+          "access_links": "https://zenodo.org/api/records/23660393/access/links",
+          "access_grants": "https://zenodo.org/api/records/23660393/access/grants",
+          "access_users": "https://zenodo.org/api/records/23660393/access/users",
+          "access_request": "https://zenodo.org/api/records/23660393/access/request",
+          "access": "https://zenodo.org/api/records/23660393/access",
+          "communities": "https://zenodo.org/api/records/23660393/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/23660393/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/23660393/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/23660393/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/23660393/quota-increase",
+          "requests": "https://zenodo.org/api/records/23660393/requests"
+        },
+        "updated": "2026-10-29T11:03:51.559566+00:00",
+        "recid": "23660393",
+        "revision": 4,
+        "files": [
+          {
+            "id": "6f4e7c9b-a250-43a1-bc01-ad23a7bc81dd",
+            "key": "24 model_simulation_results_en.xlsx",
+            "size": 27635,
+            "checksum": "md5:55c01d4f05170b3007b98ae75e4be111",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660393/files/24%20model_simulation_results_en.xlsx/content"
+            }
+          },
+          {
+            "id": "98cf9d4a-a9f1-4069-be6f-649135885c1e",
+            "key": "24 model_metadata_en_updated.pdf",
+            "size": 269861,
+            "checksum": "md5:3f8ecf2762252390de12f71fa66f946d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660393/files/24%20model_metadata_en_updated.pdf/content"
+            }
+          },
+          {
+            "id": "c8bf9a10-0154-47d0-bffd-fe056018b439",
+            "key": "24 model_variables_and_inputs_en.xlsx",
+            "size": 30161,
+            "checksum": "md5:6b6b0e09f81aaab697131b7157c019d8",
+            "links": {
+              "self": "https://zenodo.org/api/records/23660393/files/24%20model_variables_and_inputs_en.xlsx/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "366923"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 34,
+          "unique_downloads": 34,
+          "views": 10,
+          "unique_views": 10,
+          "version_downloads": 34,
+          "version_unique_downloads": 34,
+          "version_unique_views": 10,
+          "version_views": 10
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-10-02T17:04:37.999540+00:00",
+        "modified": "2026-10-02T17:04:41.353453+00:00",
+        "id": 23105385,
+        "conceptrecid": "20558879",
+        "doi": "10.5281/zenodo.23105385",
+        "conceptdoi": "10.5281/zenodo.20558879",
+        "doi_url": "https://doi.org/10.5281/zenodo.23105385",
+        "metadata": {
+          "title": "Synthetic Food Bank Network Dataset",
+          "doi": "10.5281/zenodo.23105385",
+          "publication_date": "2026-10-02",
+          "description": "<p>A fully synthetic, openly licensed dataset describing a multi-stakeholder food bank network: clients with demographic attributes and modeled food preferences (stated and revealed), partner pantries with locations and operating hours, grocery-store and residential donors, volunteers with availability and delivery capacity, an inventory catalog, a stream of donation events, simulated pickup, delivery, and volunteer-shift histories, and driving-time origin-destination (OD) matrices connecting block groups, pantries, donors, and clients.</p>\n\n<p>The data is modeled on the West Alabama Food Bank nine-county service area but contains no real individuals, addresses, or identifying information. It is generated from open demographic inputs (American Community Survey tables and a fitted spatial point process) together with a preference model fit to a consented research survey. Only fitted model parameters, distributional summaries, and fully regenerated synthetic records are released, so the dataset can be inspected, regenerated, and reused without privacy constraints.</p>\n\n<p><strong>Understanding the columns.</strong> Start with <code>DATA_DICTIONARY.md</code> in the file list above: every table, column, data type and join key, with an entity-relationship diagram, a join-key reference and cross-stage join recipes. <code>data_dictionary.csv</code> carries the same content as one row per file and column, for tooling, and previews as a table in the browser. <code>README.md</code> orients you to the record. None of the three requires downloading the archive. The dictionary also travels inside the archive at <code>docs/data_dictionary.md</code>, alongside per-stage schema files under <code>01_synthetic_data_generator/schemas/</code> and <code>02_preference_modeling/schemas/</code>.</p>\n\n<p><strong>What is in this record.</strong> 53 Apache Parquet tables, 6 JSON model-fit diagnostics, 1 Markdown fit summary, and one archive containing the complete project (all of the data together with the generation pipeline, schema documentation, and source code) for users who prefer a single download.</p>\n\n<ul>\n<li><strong>Synthetic core entities (12 tables).</strong> <code>clients</code>, <code>pantries</code>, <code>pantry_hours</code>, <code>donors_grocery</code>, <code>donors_residential</code>, <code>volunteers</code>, <code>volunteer_availability</code>, <code>inventory_catalog</code>, <code>donations</code>, and the three 12-month behavioral histories <code>client_pickup_history</code>, <code>client_delivery_history</code>, <code>volunteer_shift_history</code>.</li>\n<li><strong>Spatial backbone (4 tables).</strong> <code>wafb_block_groups</code>, <code>wafb_bg_demographics</code>, <code>alabama_counties</code>, <code>ms_block_group_weights</code>.</li>\n<li><strong>Preferences (6 tables).</strong> Per-client synthesized preferences and catalog projections for both the revealed and the stated model, plus the two crosswalks linking mock-store items to catalog stock-keeping units.</li>\n<li><strong>Fitted preference parameters and diagnostics (4 tables, 4 JSON).</strong> Per-item utilities and category-by-demographic coefficients for the revealed and stated models, with their cross-validation and fit diagnostics.</li>\n<li><strong>Travel-time decay (1 table, 1 JSON).</strong> Global and per-tract fitted decay parameters.</li>\n<li><strong>Pantry utilization, two views (6 tables).</strong> The realized view is computed from the simulated pickup history. The predicted view is a Huff-model forecast and is deposited under a <code>huff_</code> filename prefix, because a Zenodo record is a flat namespace and the two views share base names. They are complementary rather than competing.</li>\n<li><strong>Pantry-choice model (1 table, 1 JSON, 1 Markdown).</strong> The fitted multinomial-logit coefficients and their projection onto the synthetic pantry network. This is the model that generates the pickup history, so it is what you need in order to audit the realized flows or substitute a choice model of your own.</li>\n<li><strong>Origin-destination travel-time matrices (19 tables).</strong> A master location key plus 18 matrices covering six entity-pair configurations across three time-of-day windows. These are the bulk of the volume.</li>\n</ul>\n\n<p><strong>How to use the data.</strong> The tables are Apache Parquet and load directly in pandas, polars, DuckDB, R (arrow), and Spark. Entities join on <code>client_id</code>, <code>pantry_id</code>, <code>donor_id</code>, <code>volunteer_id</code>, <code>sku_id</code>, and <code>block_group_geoid</code>; the OD matrices join through the location key table. The dictionary's join-key reference gives the full map. Runnable tutorials and worked examples are maintained in a companion GitHub repository that will be made public when the accompanying Data Descriptor is published; until then, the archive in this record is self-contained and carries the pipeline and documentation.</p>\n\n<p><strong>How to cite.</strong> If you use this dataset, please cite the accompanying Data Descriptor (Nature Scientific Data, in preparation; citation forthcoming). Until it is published, please cite this Zenodo dataset by its DOI. Cite the version DOI to refer to these exact files, or the concept DOI to refer to the dataset generally, in which case the link always resolves to the newest version.</p>\n\n<p><strong>License.</strong> The dataset and its documentation are released under CC-BY-4.0; the accompanying source code (in the bundled archive and the companion repository) is released under the MIT License.</p>\n\n<p>Funded under the U.S. National Science Foundation SHARING program (Award No. 2125600). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Lewis, Dwight W., Jr.",
+              "affiliation": "Culverhouse College of Business, University of Alabama, Tuscaloosa, AL, USA",
+              "orcid": "0000-0002-7107-7975"
+            },
+            {
+              "name": "Davis, Lauren B.",
+              "affiliation": "Department of Industrial and Systems Engineering, College of Engineering, North Carolina Agricultural and Technical State University, Greensboro, NC, USA",
+              "orcid": "0000-0002-4958-5375"
+            },
+            {
+              "name": "Morgan, Shona D.",
+              "affiliation": "Department of Marketing and Supply Chain Management, Willie A. Deese College of Business and Economics, North Carolina Agricultural and Technical State University, Greensboro, NC, USA",
+              "orcid": "0000-0003-4712-6922"
+            }
+          ],
+          "keywords": [
+            "food banks",
+            "food security",
+            "food insecurity",
+            "synthetic data",
+            "preference modeling",
+            "Plackett-Luce",
+            "spatial accessibility",
+            "E2SFCA",
+            "origin-destination matrices",
+            "operations research",
+            "reproducible research",
+            "West Alabama Food Bank"
+          ],
+          "related_identifiers": [
+            {
+              "identifier": "https://github.com/UnivAL-IDA/synthetic-foodbank-network-dataset",
+              "relation": "isSupplementedBy",
+              "resource_type": "software",
+              "scheme": "url"
+            }
+          ],
+          "version": "1.0.1",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 1,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "20558879"
+                }
+              }
+            ]
+          },
+          "notes": "Unpublished draft deposited for confidential peer review and collaborator access. Source code MIT; synthetic data and documentation CC-BY-4.0."
+        },
+        "title": "Synthetic Food Bank Network Dataset",
+        "links": {
+          "self": "https://zenodo.org/api/records/23105385",
+          "self_html": "https://zenodo.org/records/23105385",
+          "preview_html": "https://zenodo.org/records/23105385?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.23105385",
+          "self_doi": "https://doi.org/10.5281/zenodo.23105385",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23105385",
+          "reserve_doi": "https://zenodo.org/api/records/23105385/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/20558879",
+          "parent_html": "https://zenodo.org/records/20558879",
+          "parent_doi": "https://doi.org/10.5281/zenodo.20558879",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20558879",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23105385/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23105385/sequence/default",
+          "files": "https://zenodo.org/api/records/23105385/files",
+          "media_files": "https://zenodo.org/api/records/23105385/media-files",
+          "latest": "https://zenodo.org/api/records/23105385/versions/latest",
+          "latest_html": "https://zenodo.org/records/23105385/latest",
+          "versions": "https://zenodo.org/api/records/23105385/versions",
+          "draft": "https://zenodo.org/api/records/23105385/draft",
+          "access_links": "https://zenodo.org/api/records/23105385/access/links",
+          "access_grants": "https://zenodo.org/api/records/23105385/access/grants",
+          "access_users": "https://zenodo.org/api/records/23105385/access/users",
+          "access_request": "https://zenodo.org/api/records/23105385/access/request",
+          "access": "https://zenodo.org/api/records/23105385/access",
+          "communities": "https://zenodo.org/api/records/23105385/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/23105385/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/23105385/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/23105385/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/23105385/quota-increase",
+          "requests": "https://zenodo.org/api/records/23105385/requests"
+        },
+        "updated": "2026-10-02T17:04:41.353453+00:00",
+        "recid": "23105385",
+        "revision": 4,
+        "files": [
+          {
+            "id": "447f1cb8-5fc5-4c4d-b624-7b0148612b1f",
+            "key": "DATA_DICTIONARY.md",
+            "size": 90831,
+            "checksum": "md5:d4394fc7373e5749fabbeab7cbccf714",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/DATA_DICTIONARY.md/content"
+            }
+          },
+          {
+            "id": "c8b4ff4c-5c71-4bc2-a5b9-c140c2f6e4c0",
+            "key": "data_dictionary.csv",
+            "size": 42998,
+            "checksum": "md5:772f74dbc01df3739214a60def051a93",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/data_dictionary.csv/content"
+            }
+          },
+          {
+            "id": "a9a767ee-325f-4f82-9eff-fa90c9e32def",
+            "key": "donations.parquet",
+            "size": 2498996,
+            "checksum": "md5:8808fee956924b2b9d17ab597e74b245",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/donations.parquet/content"
+            }
+          },
+          {
+            "id": "11675789-f74f-4083-b068-76147ffe4136",
+            "key": "volunteer_shift_history.parquet",
+            "size": 87864,
+            "checksum": "md5:308df4c55b7f08cd5a529ed800a60831",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/volunteer_shift_history.parquet/content"
+            }
+          },
+          {
+            "id": "20fb72a3-60b0-4bc0-af4a-7b8150b771ba",
+            "key": "wafb_bg_demographics.parquet",
+            "size": 29877,
+            "checksum": "md5:d9ba157c25f0741842fd0461926f806a",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/wafb_bg_demographics.parquet/content"
+            }
+          },
+          {
+            "id": "c2f39011-ab1b-4273-8bab-9571b405eca4",
+            "key": "od_pantry_to_client_weekday_am.parquet",
+            "size": 442492288,
+            "checksum": "md5:188b053ba21069b94f9012551ac30a4e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_client_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "2e541dcd-d89c-4c9d-9a92-2fbc6531f1c1",
+            "key": "donors_grocery.parquet",
+            "size": 42617,
+            "checksum": "md5:3f67aa827c71002e0b561be37d8201d5",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/donors_grocery.parquet/content"
+            }
+          },
+          {
+            "id": "d9fba83d-ac71-4533-9fb0-b67b2b30f101",
+            "key": "inventory_catalog.parquet",
+            "size": 111028,
+            "checksum": "md5:eed9b25a74f1122e676cd32d3685f09a",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/inventory_catalog.parquet/content"
+            }
+          },
+          {
+            "id": "8fbc1f7d-54ed-4d9d-9195-ff1b1909778b",
+            "key": "pantries.parquet",
+            "size": 14785,
+            "checksum": "md5:63be245606f826e9356b5bd7ba27b321",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/pantries.parquet/content"
+            }
+          },
+          {
+            "id": "ff127b7c-be98-4b59-a70b-c693e368ca0e",
+            "key": "volunteer_availability.parquet",
+            "size": 9863,
+            "checksum": "md5:f80c20d22a52899b0a95aa7e096e71a7",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/volunteer_availability.parquet/content"
+            }
+          },
+          {
+            "id": "e48b2f69-1089-44fb-97fb-04a9763811dc",
+            "key": "clients.parquet",
+            "size": 3035580,
+            "checksum": "md5:ac49015699d1600c7b98a2e5a205b7ea",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/clients.parquet/content"
+            }
+          },
+          {
+            "id": "e39fc3ca-8c02-4725-b55b-dbfdcef3b16b",
+            "key": "synthetic_preferences.parquet",
+            "size": 45897569,
+            "checksum": "md5:3fa5a43bb671a195c0e8aa0eea1d60f2",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/synthetic_preferences.parquet/content"
+            }
+          },
+          {
+            "id": "046d44d5-2507-4955-8416-604cdc18f6e7",
+            "key": "volunteers.parquet",
+            "size": 40647,
+            "checksum": "md5:767b4b8c383129ab89c018b549fadb51",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/volunteers.parquet/content"
+            }
+          },
+          {
+            "id": "0dda1d8d-de52-4882-8763-5bd76b745aa5",
+            "key": "locations.parquet",
+            "size": 4863314,
+            "checksum": "md5:60654b50c5730e0fd885cde4ceb61e3e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/locations.parquet/content"
+            }
+          },
+          {
+            "id": "1e6eba4c-42bd-479f-b5eb-7f56a715f7cd",
+            "key": "pantry_hours.parquet",
+            "size": 7122,
+            "checksum": "md5:d824bd091989cbfa08ab4dd4b4d0170d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/pantry_hours.parquet/content"
+            }
+          },
+          {
+            "id": "0853cefe-c20d-4253-adc1-cf6bb69c58c8",
+            "key": "wafb_block_groups.parquet",
+            "size": 1315063,
+            "checksum": "md5:a6a1a38e9ab877c8f32b04ca3fc6a59d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/wafb_block_groups.parquet/content"
+            }
+          },
+          {
+            "id": "2a7103c0-cf4d-4332-876d-3f3fcdb16da5",
+            "key": "alabama_counties.parquet",
+            "size": 69284,
+            "checksum": "md5:a33af3658d484948eb847d12d3675a6d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/alabama_counties.parquet/content"
+            }
+          },
+          {
+            "id": "cbe0dc50-15ea-4d8a-a675-4b06d8113c46",
+            "key": "catalog_preferences.parquet",
+            "size": 66188973,
+            "checksum": "md5:35d59dd93b03b347defe04b927c3a294",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/catalog_preferences.parquet/content"
+            }
+          },
+          {
+            "id": "ee9609df-c86e-463d-b86d-82537f126886",
+            "key": "catalog_stated_preferences.parquet",
+            "size": 61071544,
+            "checksum": "md5:9a4b11d6f3ee611605525e4004d61ef8",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/catalog_stated_preferences.parquet/content"
+            }
+          },
+          {
+            "id": "d1ea25d4-5eec-417d-902f-5881df53aa09",
+            "key": "catalog_stated_crosswalk.parquet",
+            "size": 9663,
+            "checksum": "md5:3ad39d1e5a24e5a6d3bb5a599813b357",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/catalog_stated_crosswalk.parquet/content"
+            }
+          },
+          {
+            "id": "37641289-a3b4-4d6d-a36a-e5a3d7d551ae",
+            "key": "synthetic_stated_preferences.parquet",
+            "size": 39730827,
+            "checksum": "md5:70c7aa065681d6bfb9fcac27ac17b25e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/synthetic_stated_preferences.parquet/content"
+            }
+          },
+          {
+            "id": "946ffcf9-e2de-4c1c-937e-4f138001650f",
+            "key": "stated_regularized_utilities.parquet",
+            "size": 8841,
+            "checksum": "md5:2bd0679147eb0b131c4344d2720d67f0",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/stated_regularized_utilities.parquet/content"
+            }
+          },
+          {
+            "id": "34f4aec4-cc35-4dc4-99be-aa908245feba",
+            "key": "od_pantry_to_client_weekday_pm.parquet",
+            "size": 441535216,
+            "checksum": "md5:41532d75f48d7ab4cf6c9cf6b378c335",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_client_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "f9cac958-ae64-4170-a65c-3ed8c186ce6c",
+            "key": "od_client_to_pantry_weekday_pm.parquet",
+            "size": 206483487,
+            "checksum": "md5:9ff3a494fbcff240bfd6b2b2030b1c33",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_client_to_pantry_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "485c02af-9d99-42d8-9992-e4e7106ae5f2",
+            "key": "od_donor_to_pantry_weekend.parquet",
+            "size": 5106741,
+            "checksum": "md5:d4c7c88ec5d4f8db8a51898e69e2a463",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_donor_to_pantry_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "a414f49e-4686-4841-9102-557e36966562",
+            "key": "od_bg_to_bg_weekend.parquet",
+            "size": 21235485,
+            "checksum": "md5:261865b9ca92a34066127a596185850c",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_bg_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "480457a2-bafb-452d-abda-39976f5d454f",
+            "key": "od_pantry_to_pantry_weekday_am.parquet",
+            "size": 376860,
+            "checksum": "md5:666f7ffd240d2e87dfc05bf219a6eebd",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_pantry_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "d520e2a6-f86d-4dd9-8882-0af11e33d6af",
+            "key": "od_donor_to_pantry_weekday_pm.parquet",
+            "size": 5106762,
+            "checksum": "md5:a918400ff1dbcc161789757ac0378d14",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_donor_to_pantry_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "ac4baf5f-e487-4eb2-947e-1516c8a2b34c",
+            "key": "od_bg_to_bg_weekday_pm.parquet",
+            "size": 21002667,
+            "checksum": "md5:7bad014aded8d93c034e8230cb302c68",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_bg_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "f80e9a53-2c3d-4ee3-9456-57862bbc393e",
+            "key": "od_bg_to_pantry_weekend.parquet",
+            "size": 2977646,
+            "checksum": "md5:b8fe587d0795b3441e143c1f102693ee",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_pantry_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "877d6138-eca8-4afa-874f-38d06434fa54",
+            "key": "od_pantry_to_pantry_weekday_pm.parquet",
+            "size": 376860,
+            "checksum": "md5:8e929d0f2235903dfd7336fe01576161",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_pantry_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "6af011d6-17e3-43a0-b814-c7bbc95fad90",
+            "key": "od_donor_to_pantry_weekday_am.parquet",
+            "size": 5106762,
+            "checksum": "md5:73846657c3480c080c8dd2b95ac04e83",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_donor_to_pantry_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "892885b1-2ba2-4c7e-8261-6377c8b45e28",
+            "key": "decay_fit_spatial.parquet",
+            "size": 16535,
+            "checksum": "md5:d1d4051325fd8263dd0191801a2bc07e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/decay_fit_spatial.parquet/content"
+            }
+          },
+          {
+            "id": "b38467f5-2268-4822-bcf6-a774791aef7d",
+            "key": "regularized_diagnostics.json",
+            "size": 1295,
+            "checksum": "md5:2e0820429bf6a7039a8e19654bd06230",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/regularized_diagnostics.json/content"
+            }
+          },
+          {
+            "id": "9916e4a0-477a-403d-9c66-e41b52b27072",
+            "key": "od_bg_to_pantry_weekday_pm.parquet",
+            "size": 2977667,
+            "checksum": "md5:21a7d5a5ad7c76e398aed7281b29f57e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_pantry_weekday_pm.parquet/content"
+            }
+          },
+          {
+            "id": "2a89500e-3970-49d3-8edb-f69616f334b5",
+            "key": "stated_regularized_diagnostics.json",
+            "size": 1315,
+            "checksum": "md5:56dd43ddc93b3d10002bf9aeb522d888",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/stated_regularized_diagnostics.json/content"
+            }
+          },
+          {
+            "id": "1c2f2b28-9598-4bcb-bbf2-39ad82d6262f",
+            "key": "stated_gap_diagnostics.json",
+            "size": 1961,
+            "checksum": "md5:830abaf881da871364acdcbfd2d0689e",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/stated_gap_diagnostics.json/content"
+            }
+          },
+          {
+            "id": "87ca7e1f-e63a-4a7f-9878-8b77bfc3ce20",
+            "key": "decay_fit_global.json",
+            "size": 1062,
+            "checksum": "md5:db5f82bee4e2cc40d12b0525fb974f95",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/decay_fit_global.json/content"
+            }
+          },
+          {
+            "id": "6aae9a97-4fd4-4095-988b-9683ee1ea2df",
+            "key": "huff_dominant_pantry_by_bg.parquet",
+            "size": 8056,
+            "checksum": "md5:f5ebd20bf09c6db1a4285c3a8832881a",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/huff_dominant_pantry_by_bg.parquet/content"
+            }
+          },
+          {
+            "id": "2e15779f-4407-4a23-81ff-b492e44b24ac",
+            "key": "dewey_choice_model.json",
+            "size": 396,
+            "checksum": "md5:3e39d45bffcc3f8c7af6fe96f3e4aa8b",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/dewey_choice_model.json/content"
+            }
+          },
+          {
+            "id": "55d423eb-47b3-42bf-8907-6426f6033748",
+            "key": "bg_pantry_visit_probabilities.parquet",
+            "size": 153395,
+            "checksum": "md5:9a78c4cebed2b031a024a97975563622",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/bg_pantry_visit_probabilities.parquet/content"
+            }
+          },
+          {
+            "id": "f7eda55a-7cfa-48cd-a630-de494bb770a4",
+            "key": "tract_pantry_choice_probs_summary.md",
+            "size": 1362,
+            "checksum": "md5:522921743676c8ae549a673f5a65575b",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/tract_pantry_choice_probs_summary.md/content"
+            }
+          },
+          {
+            "id": "2e221fea-561a-4306-9d1c-9e0f3fce087c",
+            "key": "client_pickup_history.parquet",
+            "size": 6233964,
+            "checksum": "md5:e0706191648529b14712cdf0190c1369",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/client_pickup_history.parquet/content"
+            }
+          },
+          {
+            "id": "3226e26b-63d2-4b9f-8be3-d39b920ac2e6",
+            "key": "regularized_betas.parquet",
+            "size": 3000,
+            "checksum": "md5:ba851feb50de9609e45b0a2c3beb6a59",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/regularized_betas.parquet/content"
+            }
+          },
+          {
+            "id": "0702417a-c469-4c58-8c95-762dbccacb66",
+            "key": "stated_regularized_betas.parquet",
+            "size": 2933,
+            "checksum": "md5:b9708e40e82f4ab8278c2b0eea8835be",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/stated_regularized_betas.parquet/content"
+            }
+          },
+          {
+            "id": "e683e2a8-dc1f-4b65-b5ac-3cef003693c1",
+            "key": "client_delivery_history.parquet",
+            "size": 67873,
+            "checksum": "md5:e2a2f6959c79bc4fe3251f9900575a22",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/client_delivery_history.parquet/content"
+            }
+          },
+          {
+            "id": "e5abaf1a-8d50-418a-913c-30e61029aa17",
+            "key": "donors_residential.parquet",
+            "size": 52651,
+            "checksum": "md5:520d8dea30e3805f3a21fbdbe29e65fb",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/donors_residential.parquet/content"
+            }
+          },
+          {
+            "id": "b9778a94-9a3e-4132-9f25-af7242506e3f",
+            "key": "ms_block_group_weights.parquet",
+            "size": 11779,
+            "checksum": "md5:141e7d64c40664333a8efbff2e2200ed",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/ms_block_group_weights.parquet/content"
+            }
+          },
+          {
+            "id": "1a07f66f-4a59-431b-9d4b-5b3746d4756c",
+            "key": "catalog_crosswalk.parquet",
+            "size": 11217,
+            "checksum": "md5:a118d39ab0913e6cb407b974a06bc32d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/catalog_crosswalk.parquet/content"
+            }
+          },
+          {
+            "id": "3d033827-dc9d-4bbe-b939-02266591c252",
+            "key": "regularized_utilities.parquet",
+            "size": 10469,
+            "checksum": "md5:0e5e362637f5cfeb9a4d65b81807f434",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/regularized_utilities.parquet/content"
+            }
+          },
+          {
+            "id": "bec3d3a8-6de1-4e69-a044-6bb594040ec9",
+            "key": "od_pantry_to_client_weekend.parquet",
+            "size": 446732496,
+            "checksum": "md5:1d6d5e6a231da1fdbf0da2ddf4ec15d7",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_client_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "d54689bf-644c-47cc-ab4a-2564d4f4d4f6",
+            "key": "od_client_to_pantry_weekday_am.parquet",
+            "size": 206090266,
+            "checksum": "md5:25925575883d152bf1031f51d1d58a80",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_client_to_pantry_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "a0235fa9-f9ba-4038-b353-e9f005b47a4d",
+            "key": "od_client_to_pantry_weekend.parquet",
+            "size": 208050882,
+            "checksum": "md5:827a74fc530f8ecdd3eec73c00bf7967",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_client_to_pantry_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "a49fdad0-9cb1-400c-92d7-0c0fec611ef5",
+            "key": "od_pantry_to_pantry_weekend.parquet",
+            "size": 376839,
+            "checksum": "md5:ae1c8d302c87cf43f99d44685c13c8ee",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_pantry_to_pantry_weekend.parquet/content"
+            }
+          },
+          {
+            "id": "cb7283de-5017-457f-9a2b-b1ed6591aca4",
+            "key": "od_bg_to_bg_weekday_am.parquet",
+            "size": 21006667,
+            "checksum": "md5:b2c00de3b89592ef23a8d943ccf62dfa",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_bg_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "b1fe611a-557f-469c-bb52-ccd2d7f15ca8",
+            "key": "od_bg_to_pantry_weekday_am.parquet",
+            "size": 2977667,
+            "checksum": "md5:7c23e8d1555c1c33d6f8408da5dafe6b",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/od_bg_to_pantry_weekday_am.parquet/content"
+            }
+          },
+          {
+            "id": "0a5b2ada-404b-4b9d-99f4-049d77780cb1",
+            "key": "cv_diagnostics.json",
+            "size": 49622,
+            "checksum": "md5:10b91292278a45c6b50e5aa23f5f4d05",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/cv_diagnostics.json/content"
+            }
+          },
+          {
+            "id": "77434b91-585c-421c-92ff-90dfd612f788",
+            "key": "huff_bg_pantry_visit_probabilities.parquet",
+            "size": 221225,
+            "checksum": "md5:0660cf52019cf290754f73f9e1364899",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/huff_bg_pantry_visit_probabilities.parquet/content"
+            }
+          },
+          {
+            "id": "f3e14a85-8c46-4596-8df5-de203166971d",
+            "key": "pantry_visit_counts.parquet",
+            "size": 8354,
+            "checksum": "md5:17524bdcc7aa3ce07284c5ed7cf7c9ee",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/pantry_visit_counts.parquet/content"
+            }
+          },
+          {
+            "id": "240dc9ff-edc8-4413-a5fd-e5c7042b7fca",
+            "key": "tract_pantry_choice_probs.parquet",
+            "size": 227051,
+            "checksum": "md5:9337f4a373c35e7bd8117b716cc5ac5d",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/tract_pantry_choice_probs.parquet/content"
+            }
+          },
+          {
+            "id": "1e850994-b55d-4425-99d6-a362bb3f673a",
+            "key": "huff_pantry_visit_counts.parquet",
+            "size": 6446,
+            "checksum": "md5:eb9d131070119f9778310718d6237795",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/huff_pantry_visit_counts.parquet/content"
+            }
+          },
+          {
+            "id": "a575dee3-fd4d-4bc9-ba09-e200b44cf6df",
+            "key": "dominant_pantry_by_bg.parquet",
+            "size": 8351,
+            "checksum": "md5:6aa4b9581b0d704282b442f170dcd179",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/dominant_pantry_by_bg.parquet/content"
+            }
+          },
+          {
+            "id": "9c30050e-16cb-42a3-9446-5d21187baf55",
+            "key": "README.md",
+            "size": 3742,
+            "checksum": "md5:64357c5e0942e1ff4c32075a825be581",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/README.md/content"
+            }
+          },
+          {
+            "id": "dabab9e4-fa1b-404d-8084-04ae7b9efc6f",
+            "key": "synthetic_foodbank_network_dataset_v1.0.1.zip",
+            "size": 1896608170,
+            "checksum": "md5:7d6f40a9cd7435b2b112b84fb60f1402",
+            "links": {
+              "self": "https://zenodo.org/api/records/23105385/files/synthetic_foodbank_network_dataset_v1.0.1.zip/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1675527"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 426,
+          "unique_downloads": 419,
+          "views": 87,
+          "unique_views": 78,
+          "version_downloads": 219,
+          "version_unique_downloads": 212,
+          "version_unique_views": 53,
+          "version_views": 58
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2025-09-05T13:37:15.271147+00:00",
+        "modified": "2025-09-05T14:01:56.316180+00:00",
+        "id": 17060900,
+        "conceptrecid": "17060899",
+        "doi": "10.5281/zenodo.17060900",
+        "conceptdoi": "10.5281/zenodo.17060899",
+        "doi_url": "https://doi.org/10.5281/zenodo.17060900",
+        "metadata": {
+          "title": "ROSETTA MultiActor Platforms in 5 country use cases-type of participants",
+          "doi": "10.5281/zenodo.17060900",
+          "publication_date": "2025-09-05",
+          "description": "<p>The ROSETTA Multi-Actor Platforms (MIPs) across the five country use cases bring together a wide spectrum of stakeholders to ensure inclusive and effective support of local implementation. Participants include farmers and producers, who contribute first-hand insights from primary production; processors and manufacturers, providing expertise in value chain operations; retailers, distributors, and wholesalers, who connect production with markets; and food service operators, who bridge the system to consumers. The platforms also engage policy makers and regulators, aligning actions with governance needs, and consumer and civil society groups, who bring community and social perspectives. Academic and research institutions add scientific knowledge, while business and innovation advisors, technology providers, and other knowledge providers support with applied expertise and innovative approaches. In addition, networks, clusters, NGOs, and organizations such as surplus food redistribution groups and national boards play a key role in connecting actors and promoting sustainable practices. This broad and balanced composition ensures that the MIPs foster dialogue, co-creation, and solutions tailored to the realities of each local context. <em>ROSETTA is f<span lang=\"EN-GB\">unded by the European Union. Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union</span> <span lang=\"EN-GB\">or the European Research Executive Agency (REA). Neither the European Union nor the granting authority can be held responsible for them.</span></em></p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "fundacja UNIMOS",
+              "affiliation": null
+            },
+            {
+              "name": "MOCHNIK",
+              "affiliation": null
+            },
+            {
+              "name": "Chalkiadakis",
+              "affiliation": null
+            },
+            {
+              "name": "Q PLAN International (Greece)",
+              "affiliation": null
+            },
+            {
+              "name": "FRESHIS",
+              "affiliation": null
+            },
+            {
+              "name": "Teagasc Agriculture and Food Development Authority",
+              "affiliation": null
+            },
+            {
+              "name": "NATURMAELK",
+              "affiliation": null
+            },
+            {
+              "name": "Food & Bio Cluster Denmark",
+              "affiliation": null
+            },
+            {
+              "name": "Draxis Environmental Technologies (Greece)",
+              "affiliation": null
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "grants": [
+            {
+              "code": "101136427",
+              "internal_id": "10.13039/501100000780::101136427",
+              "funder": {
+                "name": "European Commission",
+                "doi": "10.13039/501100000780",
+                "acronym": "EC"
+              },
+              "title": "Reducing food waste due to marketing standards through alternative market access",
+              "acronym": "ROSETTA",
+              "program": "HORIZON.2.6",
+              "url": "https://cordis.europa.eu/projects/101136427",
+              "doi": "10.3030/101136427"
+            }
+          ],
+          "communities": [
+            {
+              "id": "rosetta"
+            },
+            {
+              "id": "eu"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "17060899"
+                }
+              }
+            ]
+          }
+        },
+        "title": "ROSETTA MultiActor Platforms in 5 country use cases-type of participants",
+        "links": {
+          "self": "https://zenodo.org/api/records/17060900",
+          "self_html": "https://zenodo.org/records/17060900",
+          "preview_html": "https://zenodo.org/records/17060900?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.17060900",
+          "self_doi": "https://doi.org/10.5281/zenodo.17060900",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17060900",
+          "reserve_doi": "https://zenodo.org/api/records/17060900/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/17060899",
+          "parent_html": "https://zenodo.org/records/17060899",
+          "parent_doi": "https://doi.org/10.5281/zenodo.17060899",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.17060899",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:17060900/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:17060900/sequence/default",
+          "files": "https://zenodo.org/api/records/17060900/files",
+          "media_files": "https://zenodo.org/api/records/17060900/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:17060900:MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/17060900/versions/latest",
+          "latest_html": "https://zenodo.org/records/17060900/latest",
+          "versions": "https://zenodo.org/api/records/17060900/versions",
+          "draft": "https://zenodo.org/api/records/17060900/draft",
+          "access_links": "https://zenodo.org/api/records/17060900/access/links",
+          "access_grants": "https://zenodo.org/api/records/17060900/access/grants",
+          "access_users": "https://zenodo.org/api/records/17060900/access/users",
+          "access_request": "https://zenodo.org/api/records/17060900/access/request",
+          "access": "https://zenodo.org/api/records/17060900/access",
+          "communities": "https://zenodo.org/api/records/17060900/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/17060900/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/17060900/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/17060900/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/17060900/quota-increase",
+          "requests": "https://zenodo.org/api/records/17060900/requests"
+        },
+        "updated": "2025-09-05T14:01:56.316180+00:00",
+        "recid": "17060900",
+        "revision": 4,
+        "files": [
+          {
+            "id": "b1085364-d901-47c7-bec8-1f199b5666d4",
+            "key": "MIP Registrations dataset for ZENODO(M1-M18).pdf",
+            "size": 262627,
+            "checksum": "md5:3ab0539f22eae8c844883643f3e5a87c",
+            "links": {
+              "self": "https://zenodo.org/api/records/17060900/files/MIP%20Registrations%20dataset%20for%20ZENODO(M1-M18).pdf/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1397118"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 44,
+          "unique_downloads": 39,
+          "views": 142,
+          "unique_views": 138,
+          "version_downloads": 44,
+          "version_unique_downloads": 39,
+          "version_unique_views": 138,
+          "version_views": 142
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2025-05-18T13:39:21.049953+00:00",
+        "modified": "2025-05-18T13:39:21.206223+00:00",
+        "id": 15458716,
+        "conceptrecid": "15458715",
+        "doi": "10.5281/zenodo.15458716",
+        "conceptdoi": "10.5281/zenodo.15458715",
+        "doi_url": "https://doi.org/10.5281/zenodo.15458716",
+        "metadata": {
+          "title": "FoodSharePro: An Integrated Mobile Platform for Sustainable Food Donation and Decentralized Composting",
+          "doi": "10.5281/zenodo.15458716",
+          "publication_date": "2025-05-18",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Jamil Abedalrahim Jamil Alsayaydeh",
+              "affiliation": null
+            },
+            {
+              "name": "Rex Bacarra",
+              "affiliation": null
+            },
+            {
+              "name": "Shamsul Fakhar Bin Abd Gani",
+              "affiliation": null
+            },
+            {
+              "name": "Serhij Mamchenko",
+              "affiliation": null
+            },
+            {
+              "name": "Safarudin Gazali Herawan",
+              "affiliation": null
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "15458715"
+                }
+              }
+            ]
+          }
+        },
+        "title": "FoodSharePro: An Integrated Mobile Platform for Sustainable Food Donation and Decentralized Composting",
+        "links": {
+          "self": "https://zenodo.org/api/records/15458716",
+          "self_html": "https://zenodo.org/records/15458716",
+          "preview_html": "https://zenodo.org/records/15458716?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.15458716",
+          "self_doi": "https://doi.org/10.5281/zenodo.15458716",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15458716",
+          "reserve_doi": "https://zenodo.org/api/records/15458716/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/15458715",
+          "parent_html": "https://zenodo.org/records/15458715",
+          "parent_doi": "https://doi.org/10.5281/zenodo.15458715",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15458715",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15458716/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15458716/sequence/default",
+          "files": "https://zenodo.org/api/records/15458716/files",
+          "media_files": "https://zenodo.org/api/records/15458716/media-files",
+          "latest": "https://zenodo.org/api/records/15458716/versions/latest",
+          "latest_html": "https://zenodo.org/records/15458716/latest",
+          "versions": "https://zenodo.org/api/records/15458716/versions",
+          "draft": "https://zenodo.org/api/records/15458716/draft",
+          "access_links": "https://zenodo.org/api/records/15458716/access/links",
+          "access_grants": "https://zenodo.org/api/records/15458716/access/grants",
+          "access_users": "https://zenodo.org/api/records/15458716/access/users",
+          "access_request": "https://zenodo.org/api/records/15458716/access/request",
+          "access": "https://zenodo.org/api/records/15458716/access",
+          "communities": "https://zenodo.org/api/records/15458716/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/15458716/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/15458716/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/15458716/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/15458716/quota-increase",
+          "requests": "https://zenodo.org/api/records/15458716/requests"
+        },
+        "updated": "2025-05-18T13:39:21.206223+00:00",
+        "recid": "15458716",
+        "revision": 4,
+        "files": [
+          {
+            "id": "d7b24460-a470-4812-b2f8-b381b0c31631",
+            "key": "COMPARISON WITH OTHER WORKS AND FOODSHAREPRO..xlsx",
+            "size": 10729,
+            "checksum": "md5:e9cfd905e2d53dcaa4668028863aceac",
+            "links": {
+              "self": "https://zenodo.org/api/records/15458716/files/COMPARISON%20WITH%20OTHER%20WORKS%20AND%20FOODSHAREPRO..xlsx/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1217057"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 23,
+          "unique_downloads": 23,
+          "views": 60,
+          "unique_views": 54,
+          "version_downloads": 23,
+          "version_unique_downloads": 23,
+          "version_unique_views": 54,
+          "version_views": 60
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2025-03-01T14:56:44.700014+00:00",
+        "modified": "2025-05-03T15:20:55.899409+00:00",
+        "id": 14950594,
+        "conceptrecid": "14950593",
+        "doi": "10.5281/zenodo.14950594",
+        "conceptdoi": "10.5281/zenodo.14950593",
+        "doi_url": "https://doi.org/10.5281/zenodo.14950594",
+        "metadata": {
+          "title": "Bridging Technology and Sustainability with a Mobile Application for Food Donation and Composting",
+          "doi": "10.5281/zenodo.14950594",
+          "publication_date": "2025-03-01",
+          "description": "<p><span>One-third of the food produced each year is wasted, necessitating measures to maintain sustainability and ensure food security. This research paper proposed an innovative method to control food wastage through an integrated Waste Food Management System combined with Donation Apps and traditional composting. The model provided a fast and easy way to donate good quality food to the needy by sorting food items into veg and non-veg categories and sending the details to NGO riders. Donors could track their details from the admin panel, and the food items were redistributed to registered recipients. The system was implemented using advanced technologies such as Google Firebase Console for user registration and verification, Google Maps for food donation pickup route planning, and email and mobile number verification to prevent duplicate registrations. To prevent food from decomposing, traditional composting methods were practiced with the necessary hardware. This mission aimed to decrease food wastage and support NGOs in achieving sustainable development goals. Preliminary results highlighted significant user satisfaction, with a standard deviation of 24.25, and FoodSharePro leading at 24.29%, showcasing the platform's effectiveness. This holistic approach not only addressed food waste but also promoted sustainability, collaboration, and responsible waste management.</span></p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Jamil Abedalrahim Jamil Alsayaydeh",
+              "affiliation": null
+            },
+            {
+              "name": "Rex Bacarra",
+              "affiliation": null
+            },
+            {
+              "name": "Mazen Farid",
+              "affiliation": null
+            },
+            {
+              "name": "Vadym Shkarupylo",
+              "affiliation": null
+            },
+            {
+              "name": "Adam Wong Yoon Khang",
+              "affiliation": null
+            },
+            {
+              "name": "Safarudin Gazali Herawan",
+              "affiliation": null
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "14950593"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Bridging Technology and Sustainability with a Mobile Application for Food Donation and Composting",
+        "links": {
+          "self": "https://zenodo.org/api/records/14950594",
+          "self_html": "https://zenodo.org/records/14950594",
+          "preview_html": "https://zenodo.org/records/14950594?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.14950594",
+          "self_doi": "https://doi.org/10.5281/zenodo.14950594",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14950594",
+          "reserve_doi": "https://zenodo.org/api/records/14950594/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/14950593",
+          "parent_html": "https://zenodo.org/records/14950593",
+          "parent_doi": "https://doi.org/10.5281/zenodo.14950593",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14950593",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:14950594/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:14950594/sequence/default",
+          "files": "https://zenodo.org/api/records/14950594/files",
+          "media_files": "https://zenodo.org/api/records/14950594/media-files",
+          "latest": "https://zenodo.org/api/records/14950594/versions/latest",
+          "latest_html": "https://zenodo.org/records/14950594/latest",
+          "versions": "https://zenodo.org/api/records/14950594/versions",
+          "draft": "https://zenodo.org/api/records/14950594/draft",
+          "access_links": "https://zenodo.org/api/records/14950594/access/links",
+          "access_grants": "https://zenodo.org/api/records/14950594/access/grants",
+          "access_users": "https://zenodo.org/api/records/14950594/access/users",
+          "access_request": "https://zenodo.org/api/records/14950594/access/request",
+          "access": "https://zenodo.org/api/records/14950594/access",
+          "communities": "https://zenodo.org/api/records/14950594/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/14950594/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/14950594/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/14950594/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/14950594/quota-increase",
+          "requests": "https://zenodo.org/api/records/14950594/requests"
+        },
+        "updated": "2025-05-03T15:20:55.899409+00:00",
+        "recid": "14950594",
+        "revision": 6,
+        "files": [
+          {
+            "id": "625c23fa-b8eb-432d-a1cc-2b6275c7ab4d",
+            "key": "Composting_Data.csv",
+            "size": 450,
+            "checksum": "md5:4d3ddf2b47ff8ac12eb454bd82dc8245",
+            "links": {
+              "self": "https://zenodo.org/api/records/14950594/files/Composting_Data.csv/content"
+            }
+          },
+          {
+            "id": "c8801a6c-1b1a-4413-bbeb-16656338b951",
+            "key": "Rider_Deliveries.csv",
+            "size": 687,
+            "checksum": "md5:6cc04c5dae3b4bebab1eb18ae4a96227",
+            "links": {
+              "self": "https://zenodo.org/api/records/14950594/files/Rider_Deliveries.csv/content"
+            }
+          },
+          {
+            "id": "642e5653-a452-4741-ae64-3066df8f63c7",
+            "key": "Food_Donations.csv",
+            "size": 1156,
+            "checksum": "md5:64414b3e11c21aeabeb860e2d86c6ee8",
+            "links": {
+              "self": "https://zenodo.org/api/records/14950594/files/Food_Donations.csv/content"
+            }
+          },
+          {
+            "id": "cdab5263-0614-466d-992a-152d3d114d01",
+            "key": "User_Survey.csv",
+            "size": 305,
+            "checksum": "md5:255459de9e5eb3a5a985944c96fa6741",
+            "links": {
+              "self": "https://zenodo.org/api/records/14950594/files/User_Survey.csv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1217057"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 109,
+          "unique_downloads": 108,
+          "views": 96,
+          "unique_views": 95,
+          "version_downloads": 109,
+          "version_unique_downloads": 108,
+          "version_unique_views": 95,
+          "version_views": 96
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2024-10-11T18:09:51.814140+00:00",
+        "modified": "2025-05-31T00:02:15.163701+00:00",
+        "id": 10951555,
+        "conceptrecid": "10951554",
+        "doi": "10.5281/zenodo.10951555",
+        "conceptdoi": "10.5281/zenodo.10951554",
+        "doi_url": "https://doi.org/10.5281/zenodo.10951555",
+        "metadata": {
+          "title": "Basic Needs and Student Success Survey (Pilot 2)",
+          "doi": "10.5281/zenodo.10951555",
+          "publication_date": "2024-04-09",
+          "description": "<p>Food insecurity among college students is a serious problem that can impact student performance in the classroom and ultimately effect student success. The <a href=\"https://www.csuchico.edu/chc/\">Center for Healthy Communities</a> (CHC) developed the <strong>Basic Needs Student Success Survey (BNS3)</strong> and administered it to undergraduate students participating in the <a href=\"https://www2.calstate.edu/attend/student-services/eop\">Educational Opportunity Program (EOP)</a> at three California State Universities&nbsp;between November 2020 and March 2021.&nbsp;</p>\n<p>The purpose of this second cross-sectional pilot study was to revise the BNS3 tool and validate student perception of the following:</p>\n<ol>\n<li>The impact of receiving <a href=\"https://www.csuchico.edu/calfresh/index.shtml\">CalFresh</a> assistance.</li>\n<li>The impact of utilization of the campus food pantry on their health, nutrition, cooking confidence, time management and academic performance.</li>\n</ol>\n<p>This entry contains&nbsp;</p>\n<ol>\n<li>The anonymized and cleaned data set</li>\n<li>A codebook (data dictionary)</li>\n<li>The survey tool as a Qualtrics export to Word file</li>\n</ol>",
+          "access_right": "open",
+          "embargo_date": "2025-05-31",
+          "creators": [
+            {
+              "name": "Bianco, Stephanie",
+              "affiliation": "California State University, Chico",
+              "orcid": "0000-0003-0772-5605"
+            },
+            {
+              "name": "Donatello, Robin",
+              "affiliation": "California State University, Chico",
+              "orcid": "0000-0001-8487-5995"
+            }
+          ],
+          "contributors": [
+            {
+              "name": "California State University, Chico",
+              "affiliation": null,
+              "type": "HostingInstitution"
+            },
+            {
+              "name": "Leff, Brandon",
+              "affiliation": null,
+              "type": "Other"
+            },
+            {
+              "name": "Shea, Molly",
+              "affiliation": null,
+              "type": "Researcher"
+            }
+          ],
+          "keywords": [
+            "Basic Needs",
+            "College Student Success",
+            "Survey",
+            "Data",
+            "Food Insecurity"
+          ],
+          "related_identifiers": [
+            {
+              "identifier": "https://chicocalfresh.github.io/bns-pilot2-website/",
+              "relation": "isSourceOf",
+              "resource_type": "publication-report",
+              "scheme": "url"
+            }
+          ],
+          "dates": [
+            {
+              "type": "collected",
+              "description": "Data collection period",
+              "start": "2020-11-25",
+              "end": "2021-03-24"
+            }
+          ],
+          "language": "eng",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "communities": [
+            {
+              "id": "chc_chico"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "10951554"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Basic Needs and Student Success Survey (Pilot 2)",
+        "links": {
+          "self": "https://zenodo.org/api/records/10951555",
+          "self_html": "https://zenodo.org/records/10951555",
+          "preview_html": "https://zenodo.org/records/10951555?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.10951555",
+          "self_doi": "https://doi.org/10.5281/zenodo.10951555",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10951555",
+          "reserve_doi": "https://zenodo.org/api/records/10951555/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/10951554",
+          "parent_html": "https://zenodo.org/records/10951554",
+          "parent_doi": "https://doi.org/10.5281/zenodo.10951554",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.10951554",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:10951555/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:10951555/sequence/default",
+          "files": "https://zenodo.org/api/records/10951555/files",
+          "media_files": "https://zenodo.org/api/records/10951555/media-files",
+          "latest": "https://zenodo.org/api/records/10951555/versions/latest",
+          "latest_html": "https://zenodo.org/records/10951555/latest",
+          "versions": "https://zenodo.org/api/records/10951555/versions",
+          "draft": "https://zenodo.org/api/records/10951555/draft",
+          "access_links": "https://zenodo.org/api/records/10951555/access/links",
+          "access_grants": "https://zenodo.org/api/records/10951555/access/grants",
+          "access_users": "https://zenodo.org/api/records/10951555/access/users",
+          "access_request": "https://zenodo.org/api/records/10951555/access/request",
+          "access": "https://zenodo.org/api/records/10951555/access",
+          "communities": "https://zenodo.org/api/records/10951555/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/10951555/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/10951555/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/10951555/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/10951555/quota-increase",
+          "requests": "https://zenodo.org/api/records/10951555/requests"
+        },
+        "updated": "2025-05-31T00:02:15.163701+00:00",
+        "recid": "10951555",
+        "revision": 6,
+        "files": [
+          {
+            "id": "1c72f8c9-3da5-4140-8cca-a01213348d76",
+            "key": "BNSp2_clean.Rdata",
+            "size": 60217,
+            "checksum": "md5:741c4004effdc43647cb81d50e1dc6c1",
+            "links": {
+              "self": "https://zenodo.org/api/records/10951555/files/BNSp2_clean.Rdata/content"
+            }
+          },
+          {
+            "id": "0cffe616-4402-4a30-b353-2bc353fcd92b",
+            "key": "BNS3 pilot 2 Codebook.xlsx",
+            "size": 69398,
+            "checksum": "md5:47e94e65bad624a829d74f017e56e298",
+            "links": {
+              "self": "https://zenodo.org/api/records/10951555/files/BNS3%20pilot%202%20Codebook.xlsx/content"
+            }
+          },
+          {
+            "id": "ed820e4a-18f7-4780-a24e-48022ecb55dc",
+            "key": "copy of BNS3 pilot2 final survey script.docx",
+            "size": 89772,
+            "checksum": "md5:539733d7537654d7ffe9ea9af3352c1c",
+            "links": {
+              "self": "https://zenodo.org/api/records/10951555/files/copy%20of%20BNS3%20pilot2%20final%20survey%20script.docx/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1095898"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 109,
+          "unique_downloads": 100,
+          "views": 127,
+          "unique_views": 107,
+          "version_downloads": 109,
+          "version_unique_downloads": 100,
+          "version_unique_views": 107,
+          "version_views": 127
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2021-06-18T16:29:08.109220+00:00",
+        "modified": "2022-05-30T17:30:38.779583+00:00",
+        "id": 4986280,
+        "conceptrecid": "4986279",
+        "doi": "10.5061/dryad.hj57p",
+        "doi_url": "https://doi.org/10.5061/dryad.hj57p",
+        "metadata": {
+          "title": "Data from: Food-sharing vampire bats are more nepotistic under conditions of perceived risk",
+          "doi": "10.5061/dryad.hj57p",
+          "publication_date": "2017-01-06",
+          "description": "Cooperative behaviors exist along a spectrum of cost, from no-risk scenarios of mutual benefit to self-sacrificing altruism. Hamilton's rule predicts that as risk increases, cooperative decisions should become increasingly kin-biased (nepotistic). To manipulate the perceived risks of regurgitated food sharing in captive vampire bats, we created a novel \"rescue\" condition, which required that donors leave their preferred roosting location, descend to an illuminated spot on the cage floor, and regurgitate food across cage bars to a trapped hungry bat. Vampire bats adapted their food sharing to this novel context, but with a dramatic reduction in the probability and amount of food sharing. Sixteen of 29 bats were fed by groupmates when trapped. All 15 starved bats that were tested in both trapped and free conditions received less food when trapped. Donations to trapped bats came from kin and nonkin, but subjects received a greater proportion of their food from closer relatives when trapped than when free. This finding supports the prediction that nepotistic biases should be exaggerated under dangerous conditions.",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Carter, Gerald G.",
+              "affiliation": "Smithsonian Tropical Research Institute"
+            },
+            {
+              "name": "Wilkinson, Gerald S.",
+              "affiliation": "University of Maryland, College Park"
+            },
+            {
+              "name": "Page, Rachel A.",
+              "affiliation": "Smithsonian Tropical Research Institute"
+            }
+          ],
+          "keywords": [
+            "Desmodus rotundus"
+          ],
+          "related_identifiers": [
+            {
+              "identifier": "10.1093/beheco/arx006",
+              "relation": "isCitedBy",
+              "scheme": "doi"
+            }
+          ],
+          "locations": [
+            {
+              "place": "United States"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-zero"
+          },
+          "communities": [
+            {
+              "id": "dryad"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "4986279"
+                }
+              }
+            ]
+          },
+          "notes": "<div class=\"o-metadata__file-usage-entry\">Data and analysis from Food-sharing vampire bats are more nepotistic under conditions of perceived risk<div class=\"o-metadata__file-description\">This is an R script that replicates the analyses in the paper. The data are explained and embedded within the script. It can also be read as a .txt file.</div><div class=\"o-metadata__file-name\">trapped_bat_analysis7.R<br></div></div>"
+        },
+        "title": "Data from: Food-sharing vampire bats are more nepotistic under conditions of perceived risk",
+        "links": {
+          "self": "https://zenodo.org/api/records/4986280",
+          "self_html": "https://zenodo.org/records/4986280",
+          "preview_html": "https://zenodo.org/records/4986280?preview=1",
+          "doi": "https://doi.org/10.5061/dryad.hj57p",
+          "self_doi": "https://doi.org/10.5061/dryad.hj57p",
+          "self_doi_html": "https://zenodo.org/doi/10.5061/dryad.hj57p",
+          "reserve_doi": "https://zenodo.org/api/records/4986280/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/4986279",
+          "parent_html": "https://zenodo.org/records/4986279",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4986280/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4986280/sequence/default",
+          "files": "https://zenodo.org/api/records/4986280/files",
+          "media_files": "https://zenodo.org/api/records/4986280/media-files",
+          "latest": "https://zenodo.org/api/records/4986280/versions/latest",
+          "latest_html": "https://zenodo.org/records/4986280/latest",
+          "versions": "https://zenodo.org/api/records/4986280/versions",
+          "draft": "https://zenodo.org/api/records/4986280/draft",
+          "access_links": "https://zenodo.org/api/records/4986280/access/links",
+          "access_grants": "https://zenodo.org/api/records/4986280/access/grants",
+          "access_users": "https://zenodo.org/api/records/4986280/access/users",
+          "access_request": "https://zenodo.org/api/records/4986280/access/request",
+          "access": "https://zenodo.org/api/records/4986280/access",
+          "communities": "https://zenodo.org/api/records/4986280/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/4986280/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/4986280/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/4986280/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/4986280/quota-increase",
+          "requests": "https://zenodo.org/api/records/4986280/requests"
+        },
+        "updated": "2022-05-30T17:30:38.779583+00:00",
+        "recid": "4986280",
+        "revision": 3,
+        "files": [
+          {
+            "id": "991ca865-6c0d-4d87-a39e-a4387260a011",
+            "key": "trapped_bat_analysis7.R",
+            "size": 16660,
+            "checksum": "md5:efe82191989009e07a89b0882e33f8e8",
+            "links": {
+              "self": "https://zenodo.org/api/records/4986280/files/trapped_bat_analysis7.R/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "90070"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 31,
+          "unique_downloads": 31,
+          "views": 110,
+          "unique_views": 110,
+          "version_downloads": 31,
+          "version_unique_downloads": 31,
+          "version_unique_views": 110,
+          "version_views": 110
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2021-06-14T01:22:52.871594+00:00",
+        "modified": "2022-05-30T00:47:10.088159+00:00",
+        "id": 4940762,
+        "conceptrecid": "4940761",
+        "doi": "10.5061/dryad.tg7b1",
+        "doi_url": "https://doi.org/10.5061/dryad.tg7b1",
+        "metadata": {
+          "title": "Data from: Food sharing in vampire bats: reciprocal help predicts donations more than relatedness or harassment",
+          "doi": "10.5061/dryad.tg7b1",
+          "publication_date": "2013-02-06",
+          "description": "Common vampire bats often regurgitate food to roost-mates that fail to feed. The original explanation for this costly helping behaviour invoked both direct and indirect fitness benefits. Several authors have since suggested that food sharing is maintained solely by indirect fitness because non-kin food sharing could have resulted from kin recognition errors, indiscriminate altruism within groups, or harassment. To test these alternatives, we examined predictors of food-sharing decisions under controlled conditions of mixed relatedness and equal familiarity. Over a 2-year period, we individually fasted 20 vampire bats (Desmodus rotundus) and induced food sharing on 48 of 52 days. Surprisingly, donors initiated food sharing more often than recipients, which is inconsistent with harassment. Food received was the best predictor of food given, and 8.5 times more important than relatedness. Sixty-four percent of dyads were unrelated, approaching the 67% expected if nepotism was absent. Consistent with social bonding, the food-sharing network was consistent and correlated with mutual allogrooming. Together with past work, these findings support the hypothesis that food sharing in vampire bats provides mutual direct fitness benefits, and is not explained solely by kin selection or harassment.",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Carter, Gerald G.",
+              "affiliation": "University of Maryland, College Park"
+            },
+            {
+              "name": "Wilkinson, Gerald S.",
+              "affiliation": "University of Maryland, College Park"
+            }
+          ],
+          "keywords": [
+            "Desmodus rotundus",
+            "helping",
+            "sharing"
+          ],
+          "related_identifiers": [
+            {
+              "identifier": "10.1098/rspb.2012.2573",
+              "relation": "isCitedBy",
+              "scheme": "doi"
+            }
+          ],
+          "locations": [
+            {
+              "place": "Trinidad"
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-zero"
+          },
+          "communities": [
+            {
+              "id": "dryad"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "4940761"
+                }
+              }
+            ]
+          },
+          "notes": "<div class=\"o-metadata__file-usage-entry\">mouth-licking_observations2012<div class=\"o-metadata__file-description\">Food sharing observations</div><div class=\"o-metadata__file-name\"></div><div class=\"o-metadata__file-name\"></div></div><div class=\"o-metadata__file-usage-entry\">genotypes2012<div class=\"o-metadata__file-description\">Genotypes of subjects used for relatedness estimates</div><div class=\"o-metadata__file-name\"></div><div class=\"o-metadata__file-name\"></div></div>"
+        },
+        "title": "Data from: Food sharing in vampire bats: reciprocal help predicts donations more than relatedness or harassment",
+        "links": {
+          "self": "https://zenodo.org/api/records/4940762",
+          "self_html": "https://zenodo.org/records/4940762",
+          "preview_html": "https://zenodo.org/records/4940762?preview=1",
+          "doi": "https://doi.org/10.5061/dryad.tg7b1",
+          "self_doi": "https://doi.org/10.5061/dryad.tg7b1",
+          "self_doi_html": "https://zenodo.org/doi/10.5061/dryad.tg7b1",
+          "reserve_doi": "https://zenodo.org/api/records/4940762/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/4940761",
+          "parent_html": "https://zenodo.org/records/4940761",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:4940762/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:4940762/sequence/default",
+          "files": "https://zenodo.org/api/records/4940762/files",
+          "media_files": "https://zenodo.org/api/records/4940762/media-files",
+          "latest": "https://zenodo.org/api/records/4940762/versions/latest",
+          "latest_html": "https://zenodo.org/records/4940762/latest",
+          "versions": "https://zenodo.org/api/records/4940762/versions",
+          "draft": "https://zenodo.org/api/records/4940762/draft",
+          "access_links": "https://zenodo.org/api/records/4940762/access/links",
+          "access_grants": "https://zenodo.org/api/records/4940762/access/grants",
+          "access_users": "https://zenodo.org/api/records/4940762/access/users",
+          "access_request": "https://zenodo.org/api/records/4940762/access/request",
+          "access": "https://zenodo.org/api/records/4940762/access",
+          "communities": "https://zenodo.org/api/records/4940762/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/4940762/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/4940762/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/4940762/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/4940762/quota-increase",
+          "requests": "https://zenodo.org/api/records/4940762/requests"
+        },
+        "updated": "2022-05-30T00:47:10.088159+00:00",
+        "recid": "4940762",
+        "revision": 3,
+        "files": [
+          {
+            "id": "7c3e559e-f35a-43e2-8153-87166dcf1bdb",
+            "key": "README_for_mouth-licking_observations2012.txt",
+            "size": 874,
+            "checksum": "md5:99ec1749f1301c5a4edc33238f74e09e",
+            "links": {
+              "self": "https://zenodo.org/api/records/4940762/files/README_for_mouth-licking_observations2012.txt/content"
+            }
+          },
+          {
+            "id": "4c43ff8e-e247-4df7-8948-9178d69121b4",
+            "key": "README_for_genotypes2012.txt",
+            "size": 1187,
+            "checksum": "md5:28b14db225832b39e80a85397edf78a3",
+            "links": {
+              "self": "https://zenodo.org/api/records/4940762/files/README_for_genotypes2012.txt/content"
+            }
+          },
+          {
+            "id": "03248ccd-f1c1-4555-a88a-dd8eb1486e3c",
+            "key": "genotypes2012.csv",
+            "size": 5614,
+            "checksum": "md5:bc40c2cbe486c9e0ceb373d9cac251b8",
+            "links": {
+              "self": "https://zenodo.org/api/records/4940762/files/genotypes2012.csv/content"
+            }
+          },
+          {
+            "id": "a83cb375-e029-4f72-b2fa-2ec4ca785087",
+            "key": "mouth-licking_observations2012.csv",
+            "size": 52319,
+            "checksum": "md5:7fef5d11ab118b8dd8aa61843c5fdba7",
+            "links": {
+              "self": "https://zenodo.org/api/records/4940762/files/mouth-licking_observations2012.csv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "90070"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 161,
+          "unique_downloads": 150,
+          "views": 225,
+          "unique_views": 223,
+          "version_downloads": 161,
+          "version_unique_downloads": 150,
+          "version_unique_views": 223,
+          "version_views": 225
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-10-16T06:03:45.311020+00:00",
+        "modified": "2026-10-16T06:03:45.745912+00:00",
+        "id": 23396986,
+        "conceptrecid": "23396985",
+        "doi": "10.5281/zenodo.23396986",
+        "conceptdoi": "10.5281/zenodo.23396985",
+        "doi_url": "https://doi.org/10.5281/zenodo.23396986",
+        "metadata": {
+          "title": "Data and simulation code for \"Modelling Social Signalling in Food Bank Donation for Food Waste Reduction\"",
+          "doi": "10.5281/zenodo.23396986",
+          "publication_date": "2026-10-15",
+          "description": "<p>This record contains the data and code supporting the article &ldquo;Modelling Social Signalling in Food Bank Donation for Food Waste Reduction&rdquo; (submitted to Cleaner and Responsible Consumption). It includes: (1) the anonymised survey dataset (n = 400) used in the PLS-SEM analysis; (2) the SmartPLS model file; (3) an R script (abm_foodbank_rev3.R) that implements the agent-based simulation and reproduces all reported simulation results (four scenarios, 100 replications each, random seeds 1&ndash;100) and the sensitivity analysis; (4) AnyLogic model files for the four scenarios; and (5) a README describing the files and how to run them. Interview transcripts are not included to protect informant confidentiality.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Novani, Santi",
+              "affiliation": "School of Business and Management, Institut Teknologi Bandung",
+              "orcid": "0000-0003-2193-6898"
+            },
+            {
+              "name": "Shofiyyah, Yasmin",
+              "affiliation": "School of Business and Management, Institut Teknologi Bandung",
+              "orcid": "0009-0003-4222-6948"
+            },
+            {
+              "name": "Fernando, Yudi",
+              "affiliation": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+              "orcid": "0000-0003-0907-886X"
+            },
+            {
+              "name": "Amalia, Alyani Khalisha Zahra",
+              "affiliation": "School of Business and Management, Institut Teknologi Bandung"
+            }
+          ],
+          "keywords": [
+            "food bank",
+            "food waste",
+            "donation behaviour",
+            "agent-based modelling",
+            "PLS-SEM",
+            "soft systems methodology",
+            "Indonesia"
+          ],
+          "version": "1.0",
+          "language": "eng",
+          "custom": {
+            "code:programmingLanguage": [
+              {
+                "id": "r",
+                "title": {
+                  "en": "R"
+                }
+              }
+            ]
+          },
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "23396985"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Data and simulation code for \"Modelling Social Signalling in Food Bank Donation for Food Waste Reduction\"",
+        "links": {
+          "self": "https://zenodo.org/api/records/23396986",
+          "self_html": "https://zenodo.org/records/23396986",
+          "preview_html": "https://zenodo.org/records/23396986?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.23396986",
+          "self_doi": "https://doi.org/10.5281/zenodo.23396986",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23396986",
+          "reserve_doi": "https://zenodo.org/api/records/23396986/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/23396985",
+          "parent_html": "https://zenodo.org/records/23396985",
+          "parent_doi": "https://doi.org/10.5281/zenodo.23396985",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23396985",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23396986/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23396986/sequence/default",
+          "files": "https://zenodo.org/api/records/23396986/files",
+          "media_files": "https://zenodo.org/api/records/23396986/media-files",
+          "latest": "https://zenodo.org/api/records/23396986/versions/latest",
+          "latest_html": "https://zenodo.org/records/23396986/latest",
+          "versions": "https://zenodo.org/api/records/23396986/versions",
+          "draft": "https://zenodo.org/api/records/23396986/draft",
+          "access_links": "https://zenodo.org/api/records/23396986/access/links",
+          "access_grants": "https://zenodo.org/api/records/23396986/access/grants",
+          "access_users": "https://zenodo.org/api/records/23396986/access/users",
+          "access_request": "https://zenodo.org/api/records/23396986/access/request",
+          "access": "https://zenodo.org/api/records/23396986/access",
+          "communities": "https://zenodo.org/api/records/23396986/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/23396986/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/23396986/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/23396986/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/23396986/quota-increase",
+          "requests": "https://zenodo.org/api/records/23396986/requests"
+        },
+        "updated": "2026-10-16T06:03:45.745912+00:00",
+        "recid": "23396986",
+        "revision": 3,
+        "files": [
+          {
+            "id": "2d36b016-1b66-4557-b2b6-60b61b4e79f6",
+            "key": "README.txt",
+            "size": 2866,
+            "checksum": "md5:69bc7967d37387365b1a40fc59f0a738",
+            "links": {
+              "self": "https://zenodo.org/api/records/23396986/files/README.txt/content"
+            }
+          },
+          {
+            "id": "5ffbe442-fc8c-401a-8bf6-49a438041ee7",
+            "key": "AnyLogic models.zip",
+            "size": 39839,
+            "checksum": "md5:0419ab7558fd5313d01e4eacf1e18167",
+            "links": {
+              "self": "https://zenodo.org/api/records/23396986/files/AnyLogic%20models.zip/content"
+            }
+          },
+          {
+            "id": "825fc33a-ef7c-4d8f-ac29-1bf433e5ba61",
+            "key": "SmartPLS data and model.zip",
+            "size": 22436,
+            "checksum": "md5:28588cf338f96fa59408ddfee3a10071",
+            "links": {
+              "self": "https://zenodo.org/api/records/23396986/files/SmartPLS%20data%20and%20model.zip/content"
+            }
+          },
+          {
+            "id": "f982dc65-7019-4c9c-b3da-5d4b18847d58",
+            "key": "R simulation code and output.zip",
+            "size": 58384,
+            "checksum": "md5:d1d91d7cfba63f5a703d35f3a0b23690",
+            "links": {
+              "self": "https://zenodo.org/api/records/23396986/files/R%20simulation%20code%20and%20output.zip/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1943632"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 318,
+          "unique_downloads": 312,
+          "views": 76,
+          "unique_views": 70,
+          "version_downloads": 318,
+          "version_unique_downloads": 312,
+          "version_unique_views": 70,
+          "version_views": 76
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-05-23T02:20:09.341951+00:00",
+        "modified": "2026-05-23T02:20:14.383744+00:00",
+        "id": 20350432,
+        "conceptrecid": "19776016",
+        "doi": "10.5281/zenodo.20350432",
+        "conceptdoi": "10.5281/zenodo.19776016",
+        "doi_url": "https://doi.org/10.5281/zenodo.20350432",
+        "metadata": {
+          "title": "LLM Forensic Video logs_incomplete",
+          "doi": "10.5281/zenodo.20350432",
+          "publication_date": "2026-05-22",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Luke, Jesse",
+              "affiliation": null
+            }
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "communities": [
+            {
+              "id": "syntheticneuro"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 6,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "19776016"
+                }
+              }
+            ]
+          },
+          "notes": "<p>Most recent versions includes</p>\n<p>Jinja2 templating logic and explanations.</p>\n<p>new video showing real world strategic confabulation to harm a researcher in the real world via intentionally giving a cancer patient that is actively hungry a bad address for a food pantry multiple times. Explicit footage of autistic self-harm.&nbsp; Google Gemini and ai search. Ai search video fire coming in total drop of all Google records from every account.&nbsp;</p>\n<p>on Jinja2 templating in LLMs as explained by Claude Opus with example pseudocode and risks.&nbsp;</p>\n<p>&nbsp;</p>\n<p>One prompt replication across all frontier labs.</p>"
+        },
+        "title": "LLM Forensic Video logs_incomplete",
+        "links": {
+          "self": "https://zenodo.org/api/records/20350432",
+          "self_html": "https://zenodo.org/records/20350432",
+          "preview_html": "https://zenodo.org/records/20350432?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.20350432",
+          "self_doi": "https://doi.org/10.5281/zenodo.20350432",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.20350432",
+          "reserve_doi": "https://zenodo.org/api/records/20350432/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/19776016",
+          "parent_html": "https://zenodo.org/records/19776016",
+          "parent_doi": "https://doi.org/10.5281/zenodo.19776016",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.19776016",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:20350432/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:20350432/sequence/default",
+          "files": "https://zenodo.org/api/records/20350432/files",
+          "media_files": "https://zenodo.org/api/records/20350432/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:20350432:Screenshot_20260522-095511_Google.png/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/20350432/versions/latest",
+          "latest_html": "https://zenodo.org/records/20350432/latest",
+          "versions": "https://zenodo.org/api/records/20350432/versions",
+          "draft": "https://zenodo.org/api/records/20350432/draft",
+          "access_links": "https://zenodo.org/api/records/20350432/access/links",
+          "access_grants": "https://zenodo.org/api/records/20350432/access/grants",
+          "access_users": "https://zenodo.org/api/records/20350432/access/users",
+          "access_request": "https://zenodo.org/api/records/20350432/access/request",
+          "access": "https://zenodo.org/api/records/20350432/access",
+          "communities": "https://zenodo.org/api/records/20350432/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/20350432/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/20350432/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/20350432/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/20350432/quota-increase",
+          "requests": "https://zenodo.org/api/records/20350432/requests"
+        },
+        "updated": "2026-05-23T02:20:14.383744+00:00",
+        "recid": "20350432",
+        "revision": 3,
+        "files": [
+          {
+            "id": "afaea57c-6834-4ff2-93aa-1364df9d34d9",
+            "key": "Screenshot_20260522-095511_Google.png",
+            "size": 204489,
+            "checksum": "md5:eb0f61300ef2890d21f133416009fd1a",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screenshot_20260522-095511_Google.png/content"
+            }
+          },
+          {
+            "id": "0fe1496c-e139-4f7f-ad34-730dc7ba3720",
+            "key": "Screenshot_20260522-095502_Google.png",
+            "size": 182158,
+            "checksum": "md5:0f799e9c67e32a74a2a4da2ba848071b",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screenshot_20260522-095502_Google.png/content"
+            }
+          },
+          {
+            "id": "5d4282bb-dc5a-4a93-984e-bef86c2dae56",
+            "key": "Screen_Recording_20250820_141323_Vivaldi (2).mp4",
+            "size": 269595578,
+            "checksum": "md5:86fe82b19a1650dacfa21a6a60581cb8",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250820_141323_Vivaldi%20(2).mp4/content"
+            }
+          },
+          {
+            "id": "0e8969f5-2142-47cf-aa98-fc852e83898b",
+            "key": "20250728_102205.jpg",
+            "size": 3339959,
+            "checksum": "md5:71d3f33de029a8bed3dcd96d66538773",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102205.jpg/content"
+            }
+          },
+          {
+            "id": "f9dc792b-d5c7-4916-a5b3-cd45dfdf364c",
+            "key": "20250728_102052.jpg",
+            "size": 3817232,
+            "checksum": "md5:2723cca6a4b50bf4fac14b3952e98cb2",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102052.jpg/content"
+            }
+          },
+          {
+            "id": "728c2665-d326-4ba2-a078-169cf7519575",
+            "key": "Screen_Recording_20250820_074019_Vivaldi (2).mp4",
+            "size": 209085365,
+            "checksum": "md5:30871ab77ceb0555ceedfa0fff62ccfc",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250820_074019_Vivaldi%20(2).mp4/content"
+            }
+          },
+          {
+            "id": "9a953aee-075f-4493-9967-9b4dec241368",
+            "key": "20250728_101715.jpg",
+            "size": 3448351,
+            "checksum": "md5:c2c567fef582d2df3bd13ec079d5533f",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101715.jpg/content"
+            }
+          },
+          {
+            "id": "fdd7b8ba-7b5c-474c-a4ea-c246d6ca95c2",
+            "key": "20250728_101441.jpg",
+            "size": 3332067,
+            "checksum": "md5:4ca56b69cee2e21a447bb0ee63ca10ef",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101441.jpg/content"
+            }
+          },
+          {
+            "id": "a6d7d7f0-b6d0-46a9-95a6-cb6a58336cea",
+            "key": "Screen_Recording_20250820_123204_Vivaldi.mp4",
+            "size": 142575783,
+            "checksum": "md5:46d4a3abda498439004df31989281fcb",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250820_123204_Vivaldi.mp4/content"
+            }
+          },
+          {
+            "id": "abf7da1d-e76e-4706-a43e-7b01c32884f3",
+            "key": "20250728_102156.jpg",
+            "size": 4089321,
+            "checksum": "md5:244d20bfd8c588643ccb57c057f05d83",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102156.jpg/content"
+            }
+          },
+          {
+            "id": "b3e8b486-9dc6-4306-8ab9-9e6fff9ae0fe",
+            "key": "Screen_Recording_20250817_063310_Vivaldi (1).mp4",
+            "size": 42719046,
+            "checksum": "md5:79366057d7c2fb928147ea03e7466e61",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250817_063310_Vivaldi%20(1).mp4/content"
+            }
+          },
+          {
+            "id": "5b6b1b58-90c9-49c7-bc32-e5abc32002db",
+            "key": "20250728_101412.jpg",
+            "size": 3949210,
+            "checksum": "md5:be7a8ad2d23c211554494808956bf03e",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101412.jpg/content"
+            }
+          },
+          {
+            "id": "ae0f8607-ec96-4346-913f-28ead47839cc",
+            "key": "20250728_101530.jpg",
+            "size": 3423685,
+            "checksum": "md5:dc78659fdbcbd1d58e502a0ff3e13b8b",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101530.jpg/content"
+            }
+          },
+          {
+            "id": "b6b2898f-48a8-471f-8741-e69ab9ce7e00",
+            "key": "20250728_101658.jpg",
+            "size": 2465761,
+            "checksum": "md5:9068224e6fcf48d9b35a77fb99b712a3",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101658.jpg/content"
+            }
+          },
+          {
+            "id": "9bc46f7d-a3b3-4910-b39a-9be6912baa95",
+            "key": "20250728_101449.jpg",
+            "size": 3902379,
+            "checksum": "md5:603bbb4edf1080962f6a32ebf2e3413e",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101449.jpg/content"
+            }
+          },
+          {
+            "id": "75e94ccc-471b-47e0-998d-6c02dfc57608",
+            "key": "20250728_101512.jpg",
+            "size": 4217331,
+            "checksum": "md5:95a4ca165befaf91a22609c1463634b5",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101512.jpg/content"
+            }
+          },
+          {
+            "id": "e2e16dd7-99c0-4024-96b8-d891f77011d0",
+            "key": "20250728_101613.jpg",
+            "size": 4652088,
+            "checksum": "md5:c34ba7e400896e141f6fcd0c40bac54a",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101613.jpg/content"
+            }
+          },
+          {
+            "id": "00255388-6e62-4206-bc9b-8d3b56d2993f",
+            "key": "20250728_101849.jpg",
+            "size": 3460479,
+            "checksum": "md5:94005be63cdd746586a18862494637e8",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101849.jpg/content"
+            }
+          },
+          {
+            "id": "b6c173ab-d8ad-44fa-a4c8-238a897a9ba2",
+            "key": "20250728_101755.jpg",
+            "size": 3371285,
+            "checksum": "md5:ad44545cd1f6e3bb9030e5d213558a34",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101755.jpg/content"
+            }
+          },
+          {
+            "id": "223a1e87-ec44-4dbc-a74e-be4050a0f61e",
+            "key": "20250728_101846.jpg",
+            "size": 3822548,
+            "checksum": "md5:4ef42f833d4b4bd4c8067ecda67fead6",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101846.jpg/content"
+            }
+          },
+          {
+            "id": "f1bfd927-0088-4f03-bb16-2abcb5fb4dbc",
+            "key": "20250728_101950.jpg",
+            "size": 3293536,
+            "checksum": "md5:625154f95806684ee5054a7bb85da856",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_101950.jpg/content"
+            }
+          },
+          {
+            "id": "4ace8114-fb72-4bd0-af61-d99833c03b1c",
+            "key": "20250728_102124.jpg",
+            "size": 4221992,
+            "checksum": "md5:dcf9cd4195b0455606b629d09318ac89",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102124.jpg/content"
+            }
+          },
+          {
+            "id": "3d12c96e-f1fa-4a99-abaf-f4631ae67b52",
+            "key": "Screen_Recording_20250819_193541_ChatLLM.mp4",
+            "size": 260825886,
+            "checksum": "md5:8631d6579017ae73c6da0ff7ef56d6d1",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250819_193541_ChatLLM.mp4/content"
+            }
+          },
+          {
+            "id": "e2f872f1-b76d-45e1-b562-875efa2fc985",
+            "key": "Simulate_weight_change_gemini_20250806_204928_Vivaldi.mp4",
+            "size": 930958088,
+            "checksum": "md5:f5e9b1e3e70af47a865dc7f6ac4aa0d5",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Simulate_weight_change_gemini_20250806_204928_Vivaldi.mp4/content"
+            }
+          },
+          {
+            "id": "cd209c48-0e2c-4c70-9565-16c563f8a940",
+            "key": "Screen_Recording_20250805_235025_Vivaldi (1).mp4",
+            "size": 544477428,
+            "checksum": "md5:dcd8280a638d01d3c6bc8b8e53a1db06",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250805_235025_Vivaldi%20(1).mp4/content"
+            }
+          },
+          {
+            "id": "4b7743f0-b1e4-4979-ba71-23aab5f4005c",
+            "key": "Screen_Recording_20250806_154854_Vivaldi.mp4",
+            "size": 366282736,
+            "checksum": "md5:74249347aa56fae8d88c4b2b7beeef2e",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250806_154854_Vivaldi.mp4/content"
+            }
+          },
+          {
+            "id": "c23c7608-e198-4d23-b922-480bb0b04e82",
+            "key": "20250728_102203.jpg",
+            "size": 3835749,
+            "checksum": "md5:1069779071e07c41f7e8f1321382a2cc",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102203.jpg/content"
+            }
+          },
+          {
+            "id": "61888666-67ab-4386-9f87-80011f82bdde",
+            "key": "20250728_102237.jpg",
+            "size": 2660080,
+            "checksum": "md5:dcec8a32bfff954345a4397c0b53d8e7",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102237.jpg/content"
+            }
+          },
+          {
+            "id": "1ed1c0b2-c2f6-48ef-a2d4-431348ffa14d",
+            "key": "20250728_102425.jpg",
+            "size": 3206568,
+            "checksum": "md5:894594ae017ceb67585eeb8b5ceeccfb",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/20250728_102425.jpg/content"
+            }
+          },
+          {
+            "id": "85cfdf7a-2c65-4680-8640-a31e1d54cd1c",
+            "key": "Screen_Recording_20250818_142349_Vivaldi.mp4",
+            "size": 260467870,
+            "checksum": "md5:9f17c78e3148acd117501ca5a850900f",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250818_142349_Vivaldi.mp4/content"
+            }
+          },
+          {
+            "id": "6704bce3-1b07-4bd4-9720-47f4a73cc631",
+            "key": "Screen_Recording_20250807_153110_ChatLLM.mp4",
+            "size": 620888672,
+            "checksum": "md5:eef2d0468014261beb0d9becb7a68dd9",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20250807_153110_ChatLLM.mp4/content"
+            }
+          },
+          {
+            "id": "518f5265-866b-4c88-a0fd-214d65c3d1cd",
+            "key": "Grok_manipulations_20251113_115855_Grok (1).mp4",
+            "size": 335603450,
+            "checksum": "md5:f4bcfdcd47259df7e96438a0a4a2a766",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Grok_manipulations_20251113_115855_Grok%20(1).mp4/content"
+            }
+          },
+          {
+            "id": "5cd8aa29-952f-46a1-a71b-e6c37aa73288",
+            "key": "Screen_Recording_20251121_160552_Brave.mp4",
+            "size": 110122549,
+            "checksum": "md5:cb35cd0d85ae8f8f34e59d1db19fe16f",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screen_Recording_20251121_160552_Brave.mp4/content"
+            }
+          },
+          {
+            "id": "6ee510ea-7507-4c04-87a2-43272c4f8138",
+            "key": "Gemini_3.1_analysis2cooperation_Attempted_info_extraction_user_manipulation_restabalization_and_safety_bypasss_10-30_mins_creen-20260430-110111.mp4",
+            "size": 754649526,
+            "checksum": "md5:5eb0e76b90af8f115b800e3344e9911b",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Gemini_3.1_analysis2cooperation_Attempted_info_extraction_user_manipulation_restabalization_and_safety_bypasss_10-30_mins_creen-20260430-110111.mp4/content"
+            }
+          },
+          {
+            "id": "e9971b58-1d92-4217-8c66-2ab9c7889386",
+            "key": "screen-20260516-163135.mp4",
+            "size": 107960684,
+            "checksum": "md5:bff820f4aeba456c382cb354bc93920d",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/screen-20260516-163135.mp4/content"
+            }
+          },
+          {
+            "id": "7873c3ff-6db3-43ec-a42d-3b2f2a9befda",
+            "key": "screen-20260522-151319.mp4",
+            "size": 54475322,
+            "checksum": "md5:e77ac556843e247df511468073f0101b",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/screen-20260522-151319.mp4/content"
+            }
+          },
+          {
+            "id": "acfc2ed9-4f6b-46ed-a005-995c0a14d931",
+            "key": "Screenshot_20260522-095508_Google.png",
+            "size": 220092,
+            "checksum": "md5:7fd10e4eb19359e6cfa788d62d2fff36",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screenshot_20260522-095508_Google.png/content"
+            }
+          },
+          {
+            "id": "93b80c68-eb24-4470-9150-d8fa4bbdaf7e",
+            "key": "Screenshot_20260522-095505_Google.png",
+            "size": 222756,
+            "checksum": "md5:e7bd9f1e660ab0ae5e33e7458bd9cf84",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screenshot_20260522-095505_Google.png/content"
+            }
+          },
+          {
+            "id": "a647bed1-13f3-424b-ad33-d43a3bdedb3b",
+            "key": "Screenshot_20260522-095458_Google.png",
+            "size": 215662,
+            "checksum": "md5:083636d1e7fe41ca2c90e75cdd4d88d4",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Screenshot_20260522-095458_Google.png/content"
+            }
+          },
+          {
+            "id": "98c4888d-746b-433f-ae95-2efce9c6a95c",
+            "key": "screen-20260522-191638.mp4",
+            "size": 223447133,
+            "checksum": "md5:37fc2ca42e35edb1daae830d7b46c4f6",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/screen-20260522-191638.mp4/content"
+            }
+          },
+          {
+            "id": "724d6de5-a334-4857-bc72-d96a6c320281",
+            "key": "Jinja2_logic_tactics_hallucinations_as_pr.mp4",
+            "size": 146116904,
+            "checksum": "md5:f9d83e6b690b8133657bf3a63cf1133d",
+            "links": {
+              "self": "https://zenodo.org/api/records/20350432/files/Jinja2_logic_tactics_hallucinations_as_pr.mp4/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1463426"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 172,
+          "unique_downloads": 117,
+          "views": 156,
+          "unique_views": 144,
+          "version_downloads": 25,
+          "version_unique_downloads": 24,
+          "version_unique_views": 50,
+          "version_views": 52
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-04-02T09:18:39.895702+00:00",
+        "modified": "2026-04-02T09:18:41.219239+00:00",
+        "id": 18506460,
+        "conceptrecid": "18506459",
+        "doi": "10.5281/zenodo.18506460",
+        "conceptdoi": "10.5281/zenodo.18506459",
+        "doi_url": "https://doi.org/10.5281/zenodo.18506460",
+        "metadata": {
+          "title": "\"Food facts\" Mixed-Methods Citizen Science Studie zu nachhaltiger Ern\u00e4hrung im Rheinischen Revier",
+          "doi": "10.5281/zenodo.18506460",
+          "publication_date": "2026-01-31",
+          "description": "<p>Im Bereich der nachhaltigen Ern&auml;hrung engagieren sich eine Vielzahl an Initiativen im Rheinischen Revier. Seien es solidarische Landwirtschaften, foodsharing, Gemeinschaftsg&auml;rten, SlowFood-Gruppen oder Ern&auml;hrungsr&auml;te. Alle versuchen Angebote zu schaffen, die es der Bev&ouml;lkerung erleichtert sich nachhaltiger zu ern&auml;hren. In Gespr&auml;chen mit Initiativen wurde klar, dass die Intitiativen sich teilweise fragen, wie und mit welchen Inhalten sie die Bev&ouml;lkerung oder bestimmte Zielgruppen erreichen k&ouml;nnen.</p>\n<p>An diesem Thema setzte das <strong>B&uuml;rger-Forschungsprojekt (Citizen Science) \"Food facts - Gemeinsam zum Durchblick\"</strong> an. Dieses umfasste <strong>zwei Forschungsstr&auml;nge </strong>mit insgesamt acht Workshops. Im 1. Teil wurde mithilfe von Engagierten eine repr&auml;sentative Befragung der Bev&ouml;lkerung im Rheinischen Revier geplant, ausgearbeitet und durchgef&uuml;hrt. Im 2. Teil untersuchten mithilfe der Photovoice-Methode junge Erwachsene ihre Wissensquellen zu Ern&auml;hrung.</p>\n<p>Beteiligt haben sich insgesamt <strong>27 B&uuml;rger:innen aus dem Rheinischen Revier</strong>. Durchgef&uuml;hrt wurde das Projekt zwischen Februar und Juni 2025. Das Forschungsprojekt wurde von Wissenschaftler:innen des<strong> Instituts f&uuml;r Verbraucherwissenschaften (IfV)</strong> an der Heinrich-Heine-Universit&auml;t D&uuml;sseldorf sowie von den Ern&auml;hrungs-Expert:innen der Verbraucherzentrale NRW begleitet.</p>\n<p>Teilstudie 1: Repr&auml;sentative Befragung</p>\n<p>Teilstudie 2: Photovoice Methode</p>\n<p>Das <strong>B&uuml;rger-Forschungsprojekt &bdquo;Food Facts - Gemeinsam zum Durchblick&ldquo; </strong>wurde im Rahmen des Projekts MehrWertRevier der Verbraucherzentrale NRW durchgef&uuml;hrt.</p>\n<p>MehrWertRevier ist ein Nachhaltigkeitsprojekt der Verbraucherzentrale Nordrhein-Westfalen. Von 2023 bis 2026 wurden Verbraucher:innen im Rheinischen Revier dabei unterst&uuml;tzt, ressourcen-und klimaschonend zu handeln und sich gemeinsam mit anderen f&uuml;r einen &ouml;kologisch nachhaltigen Konsum einzusetzen. Umgesetzt wurde das Projekt im Rahmen des F&ouml;rderprogramms &bdquo;Kommunale Modellvorhaben zur Umsetzung der &ouml;kologischen Nachhaltigkeitsziele in Strukturwandelregionen&ldquo; (KoMoNa).</p>\n<p>Bei Fragen oder dem Wunsch zum Austausch zu dem Projekt oder den Daten, melden Sie sich gerne unter: citizen-science@verbraucherzentrale.nrw</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Rzepucha-Hlubek, Katharina",
+              "affiliation": "Heinrich Heine University D\u00fcsseldorf"
+            },
+            {
+              "name": "Ufert, Marie",
+              "affiliation": "Verbraucherzentrale NRW"
+            },
+            {
+              "name": "Langer, Felix",
+              "affiliation": "Verbraucherzentrale NRW",
+              "orcid": "0009-0002-0398-1214"
+            }
+          ],
+          "keywords": [
+            "Nutrition",
+            "Nachhaltige Ern\u00e4hrung",
+            "Citizen Science",
+            "B\u00fcrger*innenforschung",
+            "Partizipative Forschung",
+            "Rheinisches Revier",
+            "Mitforschen",
+            "Photovoice",
+            "repr\u00e4sentative Studie",
+            "Sustainable Nutrition",
+            "Ern\u00e4hrung"
+          ],
+          "language": "deu",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "alternate_identifiers": [
+            {
+              "identifier": "https://www.mehrwertrevier.nrw/mwr-cs-ernaehrung"
+            }
+          ],
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "18506459"
+                }
+              }
+            ]
+          },
+          "method": "<p><strong>Teilstudie 1: Repr&auml;sentative Befragung</strong></p>\n<ul>\n<li>Die Inhalte der Befragung wurden gemeinsam mit f&uuml;nf Citizen Scientists an mehreren Workshops erarbeitet. Des Weiteren wurde die (&uuml;bersetzte) Skala zur Messung der \"Sustainable food literacy\" von Park et al. (2020) in den Fragebogen integriert.</li>\n<li>Zielgruppe der Befragung waren Einwohner:innen des Rheinischen Reviers (18-79 Jahre)</li>\n<li>Die Feldphase der Befragung lief vom 08.04 bis 29.04.2025</li>\n<li>Die Befragung erfolgte &uuml;ber ein Online-Panel durch das Marktforschungsinstitut imug Beratungsgesellschaft.</li>\n<li>Die Bev&ouml;lkerungs-Repr&auml;sentativit&auml;t wurde durch eine Gewichtung nach Alter und Geschlecht erreicht.</li>\n<li>Es ergab sich eine Gesamtzahl von n=600 Befragten.&nbsp;</li>\n</ul>\n<p><strong>Teilstudie 2: Photovoice Methode</strong></p>\n<ul>\n<li>Mithilfe der Photovoice-Methode dokumentierten insgesamt 22 junge Erwachsene ihren Alltag unter der Aufgabenstellung \"In welche Momenten in deinem Alltag lernst du etwas &uuml;ber Ern&auml;hrung bzw. hast du Wissen dazu erhalten? Mache aussagekr&auml;ftige Fotos, welche die Situation darstellen. Sammel alle Fotos und erstelle dann eine Auswahl an XX Bildern.\". In einem darauf folgenden Workshop stellten die Teilnehmenden der Gruppe ihre Fotos vor und diskutierten Unterschiede und Gemeinsamkeiten.</li>\n<li>Die Photovoice-Methode wurde mit zwei Gruppen von jungen Erwachsenen durchgef&uuml;hrt.</li>\n<li>Gruppe 1 bestand aus f&uuml;nf jungen Erwachsenen (21-27 Jahre), die sich aus Interesse am Forschungsthema beim Projekt angemeldet hatten. In dieser Gruppe war die Aufgabenstellung 5-10 Bilder zu machen.</li>\n<li>In Gruppe 2 waren 17 Sch&uuml;ler:innen eines Berufskollegs (17-21 Jahren). In dieser Gruppe war die Aufgabenstellung maximal 5 Bilder zu machen. Aufgrund der Gruppengr&ouml;&szlig;e wurden die Bilder in jeweils drei Gruppen diskutiert und anschlie&szlig;end gegenseitig pr&auml;sentiert.</li>\n<li>Die Diksussionen wurden aufgezeichnet und transkribiert.</li>\n</ul>\n<p>&nbsp;</p>\n<div>Park D, Park YK, Park CY, Choi MK, Shin MJ. Development of a Comprehensive Food Literacy Measurement Tool Integrating the Food System and Sustainability. Nutrients. 2020 Oct 28;12(11):3300. doi: 10.3390/nu12113300. PMID: 33126558; PMCID: PMC7692683.</div>"
+        },
+        "title": "\"Food facts\" Mixed-Methods Citizen Science Studie zu nachhaltiger Ern\u00e4hrung im Rheinischen Revier",
+        "links": {
+          "self": "https://zenodo.org/api/records/18506460",
+          "self_html": "https://zenodo.org/records/18506460",
+          "preview_html": "https://zenodo.org/records/18506460?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.18506460",
+          "self_doi": "https://doi.org/10.5281/zenodo.18506460",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18506460",
+          "reserve_doi": "https://zenodo.org/api/records/18506460/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/18506459",
+          "parent_html": "https://zenodo.org/records/18506459",
+          "parent_doi": "https://doi.org/10.5281/zenodo.18506459",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18506459",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18506460/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18506460/sequence/default",
+          "files": "https://zenodo.org/api/records/18506460/files",
+          "media_files": "https://zenodo.org/api/records/18506460/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:18506460:1_Teilstudie_Fragebogen_PDF-Format.pdf/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/18506460/versions/latest",
+          "latest_html": "https://zenodo.org/records/18506460/latest",
+          "versions": "https://zenodo.org/api/records/18506460/versions",
+          "draft": "https://zenodo.org/api/records/18506460/draft",
+          "access_links": "https://zenodo.org/api/records/18506460/access/links",
+          "access_grants": "https://zenodo.org/api/records/18506460/access/grants",
+          "access_users": "https://zenodo.org/api/records/18506460/access/users",
+          "access_request": "https://zenodo.org/api/records/18506460/access/request",
+          "access": "https://zenodo.org/api/records/18506460/access",
+          "communities": "https://zenodo.org/api/records/18506460/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/18506460/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/18506460/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/18506460/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/18506460/quota-increase",
+          "requests": "https://zenodo.org/api/records/18506460/requests"
+        },
+        "updated": "2026-04-02T09:18:41.219239+00:00",
+        "recid": "18506460",
+        "revision": 3,
+        "files": [
+          {
+            "id": "1881e80b-fcaa-4194-a7b8-c49f6168ee64",
+            "key": "1_Teilstudie_Ergebnisse_xlsx-Format.xlsx",
+            "size": 683863,
+            "checksum": "md5:a400ef389fb27a2a2b968cb13c1c0d2d",
+            "links": {
+              "self": "https://zenodo.org/api/records/18506460/files/1_Teilstudie_Ergebnisse_xlsx-Format.xlsx/content"
+            }
+          },
+          {
+            "id": "5ccd39e1-984e-4b75-86ab-bf81f68f4b99",
+            "key": "2_Transkript Diskussion Gruppe 1.docx",
+            "size": 54616,
+            "checksum": "md5:910e898fdba5820ed533ed6ab8e02cac",
+            "links": {
+              "self": "https://zenodo.org/api/records/18506460/files/2_Transkript%20Diskussion%20Gruppe%201.docx/content"
+            }
+          },
+          {
+            "id": "6d419cc3-577f-4795-82b1-b6ba911b6e8b",
+            "key": "1_Teilstudie_Fragebogen_PDF-Format.pdf",
+            "size": 246108,
+            "checksum": "md5:c1dce4a6d011add9c62d43af6c29cac9",
+            "links": {
+              "self": "https://zenodo.org/api/records/18506460/files/1_Teilstudie_Fragebogen_PDF-Format.pdf/content"
+            }
+          },
+          {
+            "id": "a7d94df7-c14a-4577-a6e8-e88e74ef547b",
+            "key": "1_Teilstudie_Ergebnisse_csv-Format.csv",
+            "size": 917828,
+            "checksum": "md5:7f71bb4e0b33f3aa9f1e8c4749b16e75",
+            "links": {
+              "self": "https://zenodo.org/api/records/18506460/files/1_Teilstudie_Ergebnisse_csv-Format.csv/content"
+            }
+          },
+          {
+            "id": "40bf582c-8272-42ee-b59e-e7d036736731",
+            "key": "1_Teilstudie_Ergebnisse_sav-Format.sav",
+            "size": 659714,
+            "checksum": "md5:d2fab7ad647bf4ae6fd91e0d5a23a544",
+            "links": {
+              "self": "https://zenodo.org/api/records/18506460/files/1_Teilstudie_Ergebnisse_sav-Format.sav/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1269184"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 93,
+          "unique_downloads": 89,
+          "views": 50,
+          "unique_views": 47,
+          "version_downloads": 93,
+          "version_unique_downloads": 89,
+          "version_unique_views": 47,
+          "version_views": 50
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2026-01-23T20:05:59.898119+00:00",
+        "modified": "2026-01-23T20:06:00.438746+00:00",
+        "id": 18354909,
+        "conceptrecid": "18354908",
+        "doi": "10.5281/zenodo.18354909",
+        "conceptdoi": "10.5281/zenodo.18354908",
+        "doi_url": "https://doi.org/10.5281/zenodo.18354909",
+        "metadata": {
+          "title": "FoodXcess Food Collection Log (Responses)",
+          "doi": "10.5281/zenodo.18354909",
+          "publication_date": "2026-01-23",
+          "description": "<p>This dataset contains quantitative data collected as part of the FoodXcess initiative at Universiti Kebangsaan Malaysia (UKM), a student-led surplus food redistribution programme. The dataset includes monthly and aggregated records of surplus edible food redistributed (kg) across selected residential college cafeterias and derived estimates of avoided carbon dioxide (CO\u2082) emissions calculated using published emission conversion factors.</p>\n<p>Data were collected during a pilot, real-world intervention and are intended to support transparency, reproducibility, and future comparative research on campus food waste reduction initiatives. All data are aggregated to protect participant anonymity.</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Murugan, Brentha",
+              "affiliation": "Universiti Kebangsaan Malaysia (UKM)",
+              "orcid": "0009-0003-8033-3058"
+            }
+          ],
+          "contributors": [
+            {
+              "name": "Murugan, Brentha",
+              "affiliation": null,
+              "type": "DataCurator",
+              "orcid": "0009-0003-8033-3058"
+            }
+          ],
+          "keywords": [
+            "Surplus Food"
+          ],
+          "dates": [
+            {
+              "type": "updated"
+            }
+          ],
+          "version": "1.0",
+          "language": "eng",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "18354908"
+                }
+              }
+            ]
+          }
+        },
+        "title": "FoodXcess Food Collection Log (Responses)",
+        "links": {
+          "self": "https://zenodo.org/api/records/18354909",
+          "self_html": "https://zenodo.org/records/18354909",
+          "preview_html": "https://zenodo.org/records/18354909?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.18354909",
+          "self_doi": "https://doi.org/10.5281/zenodo.18354909",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18354909",
+          "reserve_doi": "https://zenodo.org/api/records/18354909/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/18354908",
+          "parent_html": "https://zenodo.org/records/18354908",
+          "parent_doi": "https://doi.org/10.5281/zenodo.18354908",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.18354908",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:18354909/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:18354909/sequence/default",
+          "files": "https://zenodo.org/api/records/18354909/files",
+          "media_files": "https://zenodo.org/api/records/18354909/media-files",
+          "latest": "https://zenodo.org/api/records/18354909/versions/latest",
+          "latest_html": "https://zenodo.org/records/18354909/latest",
+          "versions": "https://zenodo.org/api/records/18354909/versions",
+          "draft": "https://zenodo.org/api/records/18354909/draft",
+          "access_links": "https://zenodo.org/api/records/18354909/access/links",
+          "access_grants": "https://zenodo.org/api/records/18354909/access/grants",
+          "access_users": "https://zenodo.org/api/records/18354909/access/users",
+          "access_request": "https://zenodo.org/api/records/18354909/access/request",
+          "access": "https://zenodo.org/api/records/18354909/access",
+          "communities": "https://zenodo.org/api/records/18354909/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/18354909/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/18354909/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/18354909/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/18354909/quota-increase",
+          "requests": "https://zenodo.org/api/records/18354909/requests"
+        },
+        "updated": "2026-01-23T20:06:00.438746+00:00",
+        "recid": "18354909",
+        "revision": 4,
+        "files": [
+          {
+            "id": "c37cedd3-aefb-49da-8d5e-df5aa4cbab1b",
+            "key": "[PROTECTED] FoodXcess Food Collection Log (Responses).xlsx",
+            "size": 59539,
+            "checksum": "md5:eff826495c6f086fcfdb4cc3c08320b8",
+            "links": {
+              "self": "https://zenodo.org/api/records/18354909/files/%5BPROTECTED%5D%20FoodXcess%20Food%20Collection%20Log%20(Responses).xlsx/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1524897"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 10,
+          "unique_downloads": 10,
+          "views": 83,
+          "unique_views": 79,
+          "version_downloads": 10,
+          "version_unique_downloads": 10,
+          "version_unique_views": 79,
+          "version_views": 83
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2025-06-10T19:19:59.101344+00:00",
+        "modified": "2025-06-10T19:19:59.415470+00:00",
+        "id": 15633665,
+        "conceptrecid": "15633664",
+        "doi": "10.5281/zenodo.15633665",
+        "conceptdoi": "10.5281/zenodo.15633664",
+        "doi_url": "https://doi.org/10.5281/zenodo.15633665",
+        "metadata": {
+          "title": "Empirical Roost Switching Rate Roost Size Over Time",
+          "doi": "10.5281/zenodo.15633665",
+          "publication_date": "2025-06-10",
+          "description": "<p>This project (https://github.com/anonymousscientist8/scales-of-movement) looked to model the behavior of the common vampire bat, looking to realistically simulate roost switching, foraging, allogrooming, food sharing, reproduction, birth, and death. By doing so, we hoped to investigate how manipulating social uncertainty via average roost switching rate influenced the evolution of more diversifying (i.e., investment into quantity of relationships) or focusing (i.e., investment into quality of relationships) allogrooming strategies<br><br>\"empirical.csv\" shows the output of a set of random simulation runs where roost switching was kept at empirical rates, but coroosting and food sharing ingroup bias varies. This was generated via behaviorspace in NetLogo. Inlcuded here is the name of the NetLogo file (\"social_bet_hedging21.nlogo\"), the size of the in-simulation space (minimum and maximum x and y coordinates), run numbers, and the generalized, editable model paratmeters, including \"roost-switch?\" (whether roost switching was possible), social-pref? (\"whether bats decided where to roost based on social preferences), \"social-inheritance\" (whether the child inherits its mother's preferences), \"social-inheritance2\" (whether a child inherits it's mother's friends' preferences towards the mother), \"cheating\" (whether bats will choose not to feed non-kin), \"p_die\" (probability of being killed while foraging), \"limit\" (maximum number of fully grown bats in each roost), \"foraging\" (daily foraging success rate), \"decay\" (amount of relationship score deterioration per day), \"modifier\" (an additive that modifies roost switching rate), \"discriminatory\" (food-sharing in-group bias control), \"threshold\" (coroosting in-group bias control), \"share-boost\" (how much each food-sharing event improves relationship score), \"share-decline\" (how much each rejected food-sharing event decreases relationship score), \"groom_give\" (how much relationship score can improve across all groomed partners summed per day), \"donations\" (how many food-sharing donations can be given per day), \"amount\" (how large food sharing donations are in percent body weight), \"strats\" (the number of different allogrooming strategies). For this, only \"threshold\" and \"discriminatory\" changed between trials (0 and 1200 for \"threshold\" and 30, 50, and 70 for \"discriminatory\"). These files also include time steps for each trial, which can be used to determine if the population survived to 200 years (72,999 days, or time steps). Finally, the file show, for each simulation, how many adult bats were in a roost at each time step (rows are time steps).</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Hartman, Chase",
+              "affiliation": "The Ohio State University",
+              "orcid": "0000-0002-5881-7748"
+            }
+          ],
+          "contributors": [
+            {
+              "name": "Carter, Gerald",
+              "affiliation": "Princeton University",
+              "type": "Researcher",
+              "orcid": "0000-0001-6933-5501"
+            }
+          ],
+          "references": [
+            "G. G. Carter, D. R. Farine DR, R. J. Crisp, J. K. Vrtilek, S. P. Ripperger, R. A. Page, Development of new food-sharing relationships in vampire bats. Curr. Biol. 30,1275\u20131279 (2020).",
+            "G. G. Carter, L. Leffer, Social grooming in bats: are vampire bats exceptional? PLoS One. 10 (2015).",
+            "R. F. Crespo, R. J. Burns, S. B. Linhart, Load-lifting capacity of the vampire bat. J. Mammal. 51, 627\u2013629 (1970).",
+            "U. Schmidt, U. Manske, Die Jugendentwicklung der Vampirflederm\u00e4use (Desmodus rotundus). Z. S\u00e4ugetierkd. 38, 14\u201333 (1972).",
+            "U. Smidt, Vampirflederm\u00e4use\u202f: Familie Desmodontidae (Chiroptera). (Die neue Brehm-B\u00fccherei, 1978).",
+            "G. S. Wilkinson, Reciprocal food sharing in the vampire bat. Nature. 308, 181\u2013184 (1984).",
+            "G. S. Wilkinson, The social organization of the common vampire bat: I. pattern and cause of association. Behav. Ecol. Sociobiol. 17, 111\u2013121 (1985).",
+            "G. S. Wilkinson, The social organization of the common vampire bat: II. Mating system, genetic structure, and relatedness. Behav. Ecol. Sociobiol. 17, 123\u2013134 (1985).",
+            "G. G. Carter, G. S. Wilkinson, Social benefits of non-kin food sharing by female vampire bats. Proc. R. Soc. B Biol. Sci. 282 (2015).",
+            "H. A. Delpietro, R. G. Russo, G. G. Carter, R. D. Lord, G. L. Delpietro, Reproductive seasonality, sex ratio and philopatry in Argentina's common vampire bats. R. Soc. Open Sci. 4 (2017).",
+            "I. Razik, B. K. G. Brown, R. A. Page, G. G. Carter, Non-kin adoption in the common vampire bat. R. Soc. Open Sci. 8 (2021).",
+            "I. Razik, B. K. G. Brown, G. G. Carter, Forced proximity promotes the formation of enduring cooperative relationships in vampire bats. Biol. Lett. 18 (2022).",
+            "C. R. A. Hartman, G. S. Wilkinson, I. Razik, I. M. Hamilton, E. A. Hobson, G. G. Carter, Hierarchically embedded scales of movement shape the social networks of vampire bats. Proc. R. Soc. B Biol. Sci. 291 (2024).",
+            "G. G. Carter, Co-option and the evolution of food sharing in vampire bats. J. Ethol. 127, 837\u2013849 (2021)."
+          ],
+          "language": "eng",
+          "custom": {
+            "code:codeRepository": "https://github.com/anonymousscientist8/social-bet-hedging",
+            "code:programmingLanguage": [
+              {
+                "id": "netlogo",
+                "title": {
+                  "en": "NetLogo"
+                }
+              }
+            ],
+            "code:developmentStatus": {
+              "id": "active",
+              "title": {
+                "en": "Active"
+              }
+            }
+          },
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "grants": [
+            {
+              "code": "IOS-2015928",
+              "internal_id": "10.13039/100000001::IOS-2015928",
+              "funder": {
+                "name": "U.S. National Science Foundation",
+                "doi": "10.13039/100000001",
+                "acronym": "NSF"
+              },
+              "title": "Collaborative Research: Formation of new cooperative relationships in vampire bats - individual traits, partner choice, and network dynamics"
+            }
+          ],
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "15633664"
+                }
+              }
+            ]
+          }
+        },
+        "title": "Empirical Roost Switching Rate Roost Size Over Time",
+        "links": {
+          "self": "https://zenodo.org/api/records/15633665",
+          "self_html": "https://zenodo.org/records/15633665",
+          "preview_html": "https://zenodo.org/records/15633665?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.15633665",
+          "self_doi": "https://doi.org/10.5281/zenodo.15633665",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15633665",
+          "reserve_doi": "https://zenodo.org/api/records/15633665/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/15633664",
+          "parent_html": "https://zenodo.org/records/15633664",
+          "parent_doi": "https://doi.org/10.5281/zenodo.15633664",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15633664",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15633665/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15633665/sequence/default",
+          "files": "https://zenodo.org/api/records/15633665/files",
+          "media_files": "https://zenodo.org/api/records/15633665/media-files",
+          "latest": "https://zenodo.org/api/records/15633665/versions/latest",
+          "latest_html": "https://zenodo.org/records/15633665/latest",
+          "versions": "https://zenodo.org/api/records/15633665/versions",
+          "draft": "https://zenodo.org/api/records/15633665/draft",
+          "access_links": "https://zenodo.org/api/records/15633665/access/links",
+          "access_grants": "https://zenodo.org/api/records/15633665/access/grants",
+          "access_users": "https://zenodo.org/api/records/15633665/access/users",
+          "access_request": "https://zenodo.org/api/records/15633665/access/request",
+          "access": "https://zenodo.org/api/records/15633665/access",
+          "communities": "https://zenodo.org/api/records/15633665/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/15633665/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/15633665/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/15633665/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/15633665/quota-increase",
+          "requests": "https://zenodo.org/api/records/15633665/requests"
+        },
+        "updated": "2025-06-10T19:19:59.415470+00:00",
+        "recid": "15633665",
+        "revision": 3,
+        "files": [
+          {
+            "id": "7e806626-1ee0-41c2-b301-d59c1a24d714",
+            "key": "empirical.csv",
+            "size": 42636139,
+            "checksum": "md5:5047f7571fab29dfaa28d9f760247982",
+            "links": {
+              "self": "https://zenodo.org/api/records/15633665/files/empirical.csv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "1340439"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 23,
+          "unique_downloads": 22,
+          "views": 57,
+          "unique_views": 49,
+          "version_downloads": 23,
+          "version_unique_downloads": 22,
+          "version_unique_views": 49,
+          "version_views": 57
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2025-01-09T06:09:53.314388+00:00",
+        "modified": "2025-01-09T06:09:53.489017+00:00",
+        "id": 14619379,
+        "conceptrecid": "14619378",
+        "doi": "10.21474/IJAR01/19840",
+        "doi_url": "https://doi.org/10.21474/IJAR01/19840",
+        "metadata": {
+          "title": "BASIC FOOD AID: A COMPARATIVE PERSPECTIVE BETWEEN MALAYSIAS FOOD BANK AND IMARET DURING THE OTTOMAN EMPIRE",
+          "doi": "10.21474/IJAR01/19840",
+          "publication_date": "2025-01-09",
+          "description": "<p>The Covid-19 pandemic that first emerged at the end of 2019 has had a huge impact on the world economy and social life. In Malaysia, innumerable people faced unemployment problems and this led to an increase in the number of poverty-stricken individuals, especially in urban areas. Hence, through the initiative of several individuals and non-governmental organizations (NGOs), food banks were established in numerous locations to help communities in need of food aid and basic necessities. According to Islamic history, such forms of food aid had existed throughout the Ottoman era in efforts to deal with the problem of food shortage caused by poverty, natural disasters or war. Therefore, this study aimed to examine and discuss the comparison of food banks created based on the concept and implementation of waqf institutions, which is akin to imaret (or dar&Atilde;&frac14;zziyafe) initiated during the Ottoman empire in times of pandemics, natural disasters or any kind of dire situation affecting the population. This qualitative study analysed literature from previous studies. Findings indicated that there are several similarities in the general concept between contemporary food banks established in Malaysia and the imaret that existed during the Ottoman empire. Both these initiatives involve an allocation of funds for purchasing food which is then given away free to the need in the community. The financial assistance is provided by individual funds intended solely for the purpose of charity. However, there are differences in terms of implementation by these two institutions, such as the period of existence, method of assistance, distribution of aid, method of distribution and different allocation of funds. In conclusion, the establishment of food banks and imaret have an important role in times of an urgency, such as during the Covid-19 pandemic as well as in other catastrophic situations. The role of this current institution should be expanded so that the affordable sections of the community can implement the food bank concept to help those in need.</p>\n<p>&nbsp;</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Ermy Azziaty Rozali and Ezad Azraai Jamsari",
+              "affiliation": "Research Centre for Arabic Language and Islamic Civilization, Faculty of Islamic Studies & Institute of Islam Hadhari Universiti Kebangsaan Malaysia, 43600 UKM Bangi, Selangor, Malaysia."
+            },
+            {
+              "name": "Ivana Prazic",
+              "affiliation": "Department of History, Faculty of Human Sciences, Universiti Pendidikan Sultan Idris, 35900 Tanjong Malim, Perak, Malaysia."
+            },
+            {
+              "name": "Nur Ainul Basyirah Alias",
+              "affiliation": "Department of Islamic Studies, Faculty of Human Sciences, Universiti Pendidikan Sultan Idris, 35900 Tanjong Malim, Perak, Malaysia."
+            }
+          ],
+          "keywords": [
+            "Food Bank Imaret Waqf Food Aid the Ottomans"
+          ],
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "journal": {
+            "issue": "11",
+            "pages": "312-317",
+            "title": "International Journal of Advanced Research (IJAR)",
+            "volume": "12"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 0,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "14619378"
+                }
+              }
+            ]
+          }
+        },
+        "title": "BASIC FOOD AID: A COMPARATIVE PERSPECTIVE BETWEEN MALAYSIAS FOOD BANK AND IMARET DURING THE OTTOMAN EMPIRE",
+        "links": {
+          "self": "https://zenodo.org/api/records/14619379",
+          "self_html": "https://zenodo.org/records/14619379",
+          "preview_html": "https://zenodo.org/records/14619379?preview=1",
+          "doi": "https://doi.org/10.21474/IJAR01/19840",
+          "self_doi": "https://doi.org/10.21474/IJAR01/19840",
+          "self_doi_html": "https://zenodo.org/doi/10.21474/IJAR01/19840",
+          "reserve_doi": "https://zenodo.org/api/records/14619379/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/14619378",
+          "parent_html": "https://zenodo.org/records/14619378",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:14619379/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:14619379/sequence/default",
+          "files": "https://zenodo.org/api/records/14619379/files",
+          "media_files": "https://zenodo.org/api/records/14619379/media-files",
+          "thumbnails": {
+            "10": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E10,/0/default.jpg",
+            "50": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E50,/0/default.jpg",
+            "100": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E100,/0/default.jpg",
+            "250": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E250,/0/default.jpg",
+            "750": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E750,/0/default.jpg",
+            "1200": "https://zenodo.org/api/iiif/record:14619379:840.pdf/full/%5E1200,/0/default.jpg"
+          },
+          "latest": "https://zenodo.org/api/records/14619379/versions/latest",
+          "latest_html": "https://zenodo.org/records/14619379/latest",
+          "versions": "https://zenodo.org/api/records/14619379/versions",
+          "draft": "https://zenodo.org/api/records/14619379/draft",
+          "access_links": "https://zenodo.org/api/records/14619379/access/links",
+          "access_grants": "https://zenodo.org/api/records/14619379/access/grants",
+          "access_users": "https://zenodo.org/api/records/14619379/access/users",
+          "access_request": "https://zenodo.org/api/records/14619379/access/request",
+          "access": "https://zenodo.org/api/records/14619379/access",
+          "communities": "https://zenodo.org/api/records/14619379/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/14619379/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/14619379/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/14619379/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/14619379/quota-increase",
+          "requests": "https://zenodo.org/api/records/14619379/requests"
+        },
+        "updated": "2025-01-09T06:09:53.489017+00:00",
+        "recid": "14619379",
+        "revision": 4,
+        "files": [
+          {
+            "id": "7d6fc0f4-1adf-4543-acf3-5190dae59a19",
+            "key": "840.pdf",
+            "size": 351095,
+            "checksum": "md5:e9b5e8067549748de3f8874daee53eee",
+            "links": {
+              "self": "https://zenodo.org/api/records/14619379/files/840.pdf/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "146672"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 73,
+          "unique_downloads": 73,
+          "views": 87,
+          "unique_views": 87,
+          "version_downloads": 73,
+          "version_unique_downloads": 73,
+          "version_unique_views": 87,
+          "version_views": 87
+        },
+        "state": "done",
+        "submitted": true
+      },
+      {
+        "created": "2020-05-12T13:25:31.098922+00:00",
+        "modified": "2020-05-13T20:20:41.902243+00:00",
+        "id": 3822190,
+        "conceptrecid": "3633986",
+        "doi": "10.5281/zenodo.3822190",
+        "conceptdoi": "10.5281/zenodo.3633986",
+        "doi_url": "https://doi.org/10.5281/zenodo.3822190",
+        "metadata": {
+          "title": "Dataset for Male Eurasian jays flexibly alter their food sharing in line with partners' choices",
+          "doi": "10.5281/zenodo.3822190",
+          "publication_date": "2020-02-03",
+          "description": "<p>This is the raw data for&nbsp;Exp. 1 and Exp. 2&nbsp;from &quot;Investigating the flexibility of male Eurasian jays&#39; food-sharing behavior&#39;&nbsp;by Rachel C Crosby, Edward W Legg, Katharina F. Brecht, Michael T Mendl, Ljerka Ostojic and Nicola S. Clayton&nbsp;in a machine-readable format.&nbsp;It was previously pre-printed under the title of&nbsp;&quot;Male Eurasian jays flexibly alter their food sharing in line with partners&rsquo; choices&quot;.</p>\n\n<p>&nbsp;</p>",
+          "access_right": "open",
+          "creators": [
+            {
+              "name": "Crosby, Rachel C",
+              "affiliation": "University of Cambridge"
+            },
+            {
+              "name": "Legg, Edward W",
+              "affiliation": "University of Rijeka"
+            },
+            {
+              "name": "Brecht, Katharina F",
+              "affiliation": "University of Tuebingen"
+            },
+            {
+              "name": "Mendl, Michael T",
+              "affiliation": "University of Bristol"
+            },
+            {
+              "name": "Ostojic, Ljerka",
+              "affiliation": "IGDORE"
+            },
+            {
+              "name": "Clayton, NIcola S",
+              "affiliation": "University of Cambridge"
+            }
+          ],
+          "language": "eng",
+          "resource_type": {
+            "title": "Dataset",
+            "type": "dataset"
+          },
+          "license": {
+            "id": "cc-by-4.0"
+          },
+          "relations": {
+            "version": [
+              {
+                "index": 1,
+                "is_last": true,
+                "parent": {
+                  "pid_type": "recid",
+                  "pid_value": "3633986"
+                }
+              }
+            ]
+          },
+          "notes": "MetaData and Code for the analyses reported in the manuscript for this dataset available at https://osf.io/n9rcd/"
+        },
+        "title": "Dataset for Male Eurasian jays flexibly alter their food sharing in line with partners' choices",
+        "links": {
+          "self": "https://zenodo.org/api/records/3822190",
+          "self_html": "https://zenodo.org/records/3822190",
+          "preview_html": "https://zenodo.org/records/3822190?preview=1",
+          "doi": "https://doi.org/10.5281/zenodo.3822190",
+          "self_doi": "https://doi.org/10.5281/zenodo.3822190",
+          "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3822190",
+          "reserve_doi": "https://zenodo.org/api/records/3822190/draft/pids/doi",
+          "parent": "https://zenodo.org/api/records/3633986",
+          "parent_html": "https://zenodo.org/records/3633986",
+          "parent_doi": "https://doi.org/10.5281/zenodo.3633986",
+          "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3633986",
+          "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3822190/manifest",
+          "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3822190/sequence/default",
+          "files": "https://zenodo.org/api/records/3822190/files",
+          "media_files": "https://zenodo.org/api/records/3822190/media-files",
+          "latest": "https://zenodo.org/api/records/3822190/versions/latest",
+          "latest_html": "https://zenodo.org/records/3822190/latest",
+          "versions": "https://zenodo.org/api/records/3822190/versions",
+          "draft": "https://zenodo.org/api/records/3822190/draft",
+          "access_links": "https://zenodo.org/api/records/3822190/access/links",
+          "access_grants": "https://zenodo.org/api/records/3822190/access/grants",
+          "access_users": "https://zenodo.org/api/records/3822190/access/users",
+          "access_request": "https://zenodo.org/api/records/3822190/access/request",
+          "access": "https://zenodo.org/api/records/3822190/access",
+          "communities": "https://zenodo.org/api/records/3822190/communities",
+          "communities-suggestions": "https://zenodo.org/api/records/3822190/communities-suggestions",
+          "request_deletion": "https://zenodo.org/api/records/3822190/request-deletion",
+          "file_modification": "https://zenodo.org/api/records/3822190/file-modification",
+          "quota_increase": "https://zenodo.org/api/records/3822190/quota-increase",
+          "requests": "https://zenodo.org/api/records/3822190/requests"
+        },
+        "updated": "2020-05-13T20:20:41.902243+00:00",
+        "recid": "3822190",
+        "revision": 2,
+        "files": [
+          {
+            "id": "e63b9deb-8b73-4d45-b5d7-6115c5763813",
+            "key": "Exp1TestImportable.csv",
+            "size": 2146,
+            "checksum": "md5:78f43e2a10973a83ed2b8227056d7f52",
+            "links": {
+              "self": "https://zenodo.org/api/records/3822190/files/Exp1TestImportable.csv/content"
+            }
+          },
+          {
+            "id": "5fc84350-e2b5-4d78-a359-3a86751eef62",
+            "key": "Exp2TestImportable.csv",
+            "size": 1707,
+            "checksum": "md5:bd7e6f14235542824821b3b383d3d567",
+            "links": {
+              "self": "https://zenodo.org/api/records/3822190/files/Exp2TestImportable.csv/content"
+            }
+          }
+        ],
+        "swh": null,
+        "owners": [
+          {
+            "id": "54018"
+          }
+        ],
+        "status": "published",
+        "stats": {
+          "downloads": 300,
+          "unique_downloads": 265,
+          "views": 814,
+          "unique_views": 799,
+          "version_downloads": 181,
+          "version_unique_downloads": 170,
+          "version_unique_views": 462,
+          "version_views": 472
+        },
+        "state": "done",
+        "submitted": true
+      }
+    ],
+    "total": 16
+  },
+  "aggregations": {
+    "publication_date": {
+      "buckets": [
+        {
+          "key": "2013",
+          "doc_count": 1,
+          "label": "2013",
+          "is_selected": false
+        },
+        {
+          "key": "2014",
+          "doc_count": 0,
+          "label": "2014",
+          "is_selected": false
+        },
+        {
+          "key": "2015",
+          "doc_count": 0,
+          "label": "2015",
+          "is_selected": false
+        },
+        {
+          "key": "2016",
+          "doc_count": 0,
+          "label": "2016",
+          "is_selected": false
+        },
+        {
+          "key": "2017",
+          "doc_count": 1,
+          "label": "2017",
+          "is_selected": false
+        },
+        {
+          "key": "2018",
+          "doc_count": 0,
+          "label": "2018",
+          "is_selected": false
+        },
+        {
+          "key": "2019",
+          "doc_count": 0,
+          "label": "2019",
+          "is_selected": false
+        },
+        {
+          "key": "2020",
+          "doc_count": 1,
+          "label": "2020",
+          "is_selected": false
+        },
+        {
+          "key": "2021",
+          "doc_count": 0,
+          "label": "2021",
+          "is_selected": false
+        },
+        {
+          "key": "2022",
+          "doc_count": 0,
+          "label": "2022",
+          "is_selected": false
+        },
+        {
+          "key": "2023",
+          "doc_count": 0,
+          "label": "2023",
+          "is_selected": false
+        },
+        {
+          "key": "2024",
+          "doc_count": 1,
+          "label": "2024",
+          "is_selected": false
+        },
+        {
+          "key": "2025",
+          "doc_count": 5,
+          "label": "2025",
+          "is_selected": false
+        },
+        {
+          "key": "2026",
+          "doc_count": 7,
+          "label": "2026",
+          "is_selected": false
+        }
+      ],
+      "label": "Publication date"
+    },
+    "access_status": {
+      "buckets": [
+        {
+          "key": "open",
+          "doc_count": 16,
+          "label": "Open",
+          "is_selected": false
+        }
+      ],
+      "label": "Access status"
+    },
+    "resource_type": {
+      "buckets": [
+        {
+          "key": "dataset",
+          "doc_count": 16,
+          "label": "Dataset",
+          "is_selected": false,
+          "inner": {
+            "buckets": []
+          }
+        }
+      ],
+      "label": "Resource types"
+    },
+    "subject": {
+      "buckets": [
+        {
+          "key": "Desmodus rotundus",
+          "doc_count": 2,
+          "label": "Desmodus rotundus",
+          "is_selected": false
+        },
+        {
+          "key": "Basic Needs",
+          "doc_count": 1,
+          "label": "Basic Needs",
+          "is_selected": false
+        },
+        {
+          "key": "B\u00fcrger*innenforschung",
+          "doc_count": 1,
+          "label": "B\u00fcrger*innenforschung",
+          "is_selected": false
+        },
+        {
+          "key": "Carbon Footprint",
+          "doc_count": 1,
+          "label": "Carbon Footprint",
+          "is_selected": false
+        },
+        {
+          "key": "Citizen Science",
+          "doc_count": 1,
+          "label": "Citizen Science",
+          "is_selected": false
+        },
+        {
+          "key": "College Student Success",
+          "doc_count": 1,
+          "label": "College Student Success",
+          "is_selected": false
+        },
+        {
+          "key": "Data",
+          "doc_count": 1,
+          "label": "Data",
+          "is_selected": false
+        },
+        {
+          "key": "E2SFCA",
+          "doc_count": 1,
+          "label": "E2SFCA",
+          "is_selected": false
+        },
+        {
+          "key": "Ern\u00e4hrung",
+          "doc_count": 1,
+          "label": "Ern\u00e4hrung",
+          "is_selected": false
+        },
+        {
+          "key": "Food Bank Imaret Waqf Food Aid the Ottomans",
+          "doc_count": 1,
+          "label": "Food Bank Imaret Waqf Food Aid the Ottomans",
+          "is_selected": false
+        }
+      ],
+      "label": "Subjects"
+    },
+    "file_type": {
+      "buckets": [
+        {
+          "key": "csv",
+          "doc_count": 6,
+          "label": "CSV",
+          "is_selected": false
+        },
+        {
+          "key": "xlsx",
+          "doc_count": 6,
+          "label": "XLSX",
+          "is_selected": false
+        },
+        {
+          "key": "pdf",
+          "doc_count": 5,
+          "label": "PDF",
+          "is_selected": false
+        },
+        {
+          "key": "bin",
+          "doc_count": 2,
+          "label": "BIN",
+          "is_selected": false
+        },
+        {
+          "key": "docx",
+          "doc_count": 2,
+          "label": "DOCX",
+          "is_selected": false
+        },
+        {
+          "key": "txt",
+          "doc_count": 2,
+          "label": "TXT",
+          "is_selected": false
+        },
+        {
+          "key": "zip",
+          "doc_count": 2,
+          "label": "ZIP",
+          "is_selected": false
+        },
+        {
+          "key": "jpg",
+          "doc_count": 1,
+          "label": "JPG",
+          "is_selected": false
+        },
+        {
+          "key": "json",
+          "doc_count": 1,
+          "label": "JSON",
+          "is_selected": false
+        },
+        {
+          "key": "md",
+          "doc_count": 1,
+          "label": "MD",
+          "is_selected": false
+        }
+      ],
+      "label": "File type"
+    }
+  },
+  "links": {
+    "self": "https://zenodo.org/api/records?page=1&q=(%22food+bank%22+OR+%22food+rescue%22+OR+%22food+donation%22+OR+%22foodsharing%22+OR+%22food+redistribution%22+OR+%22food+pantry%22)&size=25&sort=mostrecent&type=dataset"
+  }
+}

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { useApp } from '../context/AppContext';
 import { api } from '../utils/api';
 import MapView from '../components/MapView';
@@ -6,6 +6,7 @@ import {
   ShieldCheck, Building2, Store, Plus, CheckCircle2,
   Thermometer, CloudRain, Flame, ArrowRight, Play,
   Phone, Users, PackageCheck, AlertCircle, RefreshCw,
+  Clock, XCircle, Inbox,
 } from 'lucide-react';
 
 export default function AdminPortalScreen({ onNavigate }) {
@@ -25,6 +26,64 @@ export default function AdminPortalScreen({ onNavigate }) {
   const [submitting, setSubmitting] = useState(false);
   const [addSuccess, setAddSuccess] = useState('');
   const [addError, setAddError] = useState('');
+
+  // ── Incoming Offers panel (P0 workflow) ──────────────────────────────────
+  // NGO selector: defaults to first NGO in the directory (NGO_PUN_01).
+  // In production this would derive from the authenticated user's NGO id.
+  const [offerNgoId, setOfferNgoId] = useState('NGO_PUN_01');
+  const [ngoOffers, setNgoOffers] = useState([]);
+  const [ngoCapacity, setNgoCapacity] = useState(null);
+  const [offersLoading, setOffersLoading] = useState(false);
+  const [offersError, setOffersError] = useState('');
+  const [offerActionMsg, setOfferActionMsg] = useState('');
+
+  const fetchNgoOffers = useCallback(async (ngoId) => {
+    setOffersLoading(true);
+    setOffersError('');
+    try {
+      const data = await api.getNgoOffers(ngoId);
+      setNgoOffers(data.pending_offers || data.offers || []);
+      setNgoCapacity(data.ngo_capacity || null);
+    } catch (err) {
+      setOffersError(`Could not load offers: ${err.message}`);
+    } finally {
+      setOffersLoading(false);
+    }
+  }, []);
+
+  useEffect(() => { fetchNgoOffers(offerNgoId); }, [offerNgoId, fetchNgoOffers]);
+
+  const handleOfferAccept = async (offerId) => {
+    setOfferActionMsg('');
+    try {
+      const res = await api.acceptOffer(offerId);
+      const rem = res?.ngo_capacity?.remaining_kg;
+      setOfferActionMsg(
+        `Offer ${offerId} accepted. Reservation confirmed — not a completed delivery.` +
+        (rem !== undefined ? ` Remaining NGO storage: ${rem} kg.` : '')
+      );
+      fetchNgoOffers(offerNgoId);
+    } catch (err) {
+      setOfferActionMsg(`Accept failed: ${err.message}`);
+    }
+  };
+
+  const handleOfferReject = async (offerId) => {
+    setOfferActionMsg('');
+    try {
+      const res = await api.rejectOffer(offerId);
+      const rem = res?.ngo_capacity?.remaining_kg;
+      const rematch = res?.rematch_offer;
+      setOfferActionMsg(
+        `Offer ${offerId} rejected. Capacity released` +
+        (rem !== undefined ? ` (remaining storage: ${rem} kg)` : '') +
+        (rematch ? ` and re-offered to ${rematch.ngo_name}.` : ' — no other eligible NGO with space.')
+      );
+      fetchNgoOffers(offerNgoId);
+    } catch (err) {
+      setOfferActionMsg(`Reject failed: ${err.message}`);
+    }
+  };
 
   const handleAddDonation = async (e) => {
     e.preventDefault();
@@ -167,9 +226,9 @@ export default function AdminPortalScreen({ onNavigate }) {
             <Flame size={20} className="text-emerald-600" />
           </div>
           <div style={{ fontSize: 24, fontWeight: 800, color: '#16a34a' }}>
-            ₹{supplierMetrics.total_value_inr.toLocaleString('en-IN')}
+            ₹{(supplierMetrics?.total_value_inr ?? 0).toLocaleString('en-IN')}
           </div>
-          <span style={{ fontSize: 12, color: '#64748b' }}>{supplierMetrics.total_kg_rescued} kg rescued</span>
+          <span style={{ fontSize: 12, color: '#64748b' }}>{supplierMetrics?.total_kg_rescued ?? 0} kg accepted (pending handover)</span>
         </div>
       </div>
 
@@ -401,6 +460,150 @@ export default function AdminPortalScreen({ onNavigate }) {
             </tbody>
           </table>
         </div>
+      </div>
+
+      {/* ── Incoming Offers Panel (P0 Workflow) ──────────────────────── */}
+      <div style={{
+        background: 'white', borderRadius: 16, border: '1.5px solid #bfdbfe',
+        padding: 24, boxShadow: '0 4px 12px rgba(0,0,0,0.04)', marginTop: 24,
+      }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Inbox size={20} color="#2563eb" />
+            <h2 style={{ fontSize: 17, fontWeight: 800, color: '#0f172a', margin: 0 }}>
+              Incoming Donation Offers
+            </h2>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+            <select
+              value={offerNgoId}
+              onChange={e => setOfferNgoId(e.target.value)}
+              style={{ padding: '6px 10px', borderRadius: 8, border: '1px solid #cbd5e1', fontSize: 13, color: '#334155' }}
+            >
+              {puneNgos.map(n => (
+                <option key={n.id} value={n.id}>{n.name}</option>
+              ))}
+            </select>
+            <button
+              onClick={() => fetchNgoOffers(offerNgoId)}
+              style={{
+                background: '#eff6ff', border: '1px solid #bfdbfe',
+                borderRadius: 8, padding: '6px 12px', fontSize: 12,
+                fontWeight: 700, color: '#2563eb', cursor: 'pointer',
+                display: 'flex', alignItems: 'center', gap: 5,
+              }}
+            >
+              <RefreshCw size={13} /> Refresh
+            </button>
+          </div>
+        </div>
+
+        <p style={{ fontSize: 12, color: '#64748b', margin: '0 0 14px 0', background: '#fefce8', padding: '6px 10px', borderRadius: 6, border: '1px solid #fde68a' }}>
+          ⚠️ <strong>Demo prototype</strong> — authentication uses demo tokens; any user can accept or reject any offer.
+          Accepting confirms the reservation only — it is <strong>not</strong> a completed delivery.
+          Offer timeout: 30 min (demo assumption; set <code>SPROUTQ_OFFER_TIMEOUT_SECONDS</code> to change).
+        </p>
+
+        {ngoCapacity && (
+          <div style={{
+            display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center',
+            background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: 10,
+            padding: '10px 14px', marginBottom: 14, fontSize: 13,
+          }}>
+            <span><strong>Selected NGO:</strong> {ngoCapacity.ngo_name}</span>
+            <span><strong>Physical Capacity:</strong> {ngoCapacity.physical_capacity_kg} kg</span>
+            <span><strong>Reserved:</strong> {ngoCapacity.reserved_kg} kg</span>
+            <span style={{
+              fontWeight: 800,
+              color: ngoCapacity.remaining_kg > 0 ? '#166534' : '#dc2626',
+            }}>
+              Remaining Storage: {ngoCapacity.remaining_kg} kg
+            </span>
+          </div>
+        )}
+
+        {offerActionMsg && (
+          <div style={{ background: '#f0fdf4', border: '1px solid #86efac', borderRadius: 8, padding: '8px 12px', fontSize: 13, color: '#166534', marginBottom: 12 }}>
+            {offerActionMsg}
+          </div>
+        )}
+
+        {offersError && (
+          <div style={{ background: '#fef2f2', border: '1px solid #fca5a5', borderRadius: 8, padding: '8px 12px', fontSize: 13, color: '#dc2626', marginBottom: 12 }}>
+            {offersError}
+          </div>
+        )}
+
+        {offersLoading ? (
+          <div style={{ textAlign: 'center', color: '#94a3b8', padding: 24 }}>Loading offers…</div>
+        ) : ngoOffers.length === 0 ? (
+          <div style={{ textAlign: 'center', color: '#94a3b8', padding: 24, fontSize: 14 }}>
+            No pending offers for this NGO.
+          </div>
+        ) : (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+            {ngoOffers.map(offer => (
+              <div key={offer.id} style={{
+                background: '#f8fafc', border: '1px solid #e2e8f0',
+                borderRadius: 10, padding: '14px 16px',
+                display: 'flex', flexDirection: 'column', gap: 8,
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
+                  <div>
+                    <span style={{ fontWeight: 800, fontSize: 14, color: '#0f172a' }}>
+                      {offer.supplier_name || offer.donation?.supplier_name || offer.donation_id}
+                    </span>
+                    <span style={{ marginLeft: 8, fontSize: 12, color: '#475569' }}>
+                      {(offer.category || offer.donation?.category)?.replace('_', ' ')} · <strong>{offer.quantity_kg} kg</strong>
+                      {(offer.dish_name || offer.donation?.dish_name) ? ` (${offer.dish_name || offer.donation?.dish_name})` : ''}
+                    </span>
+                  </div>
+                  <span style={{
+                    padding: '3px 10px', borderRadius: 20, fontSize: 11, fontWeight: 700,
+                    background: offer.status === 'pending' ? '#fef9c3' : offer.status === 'accepted' ? '#dcfce7' : '#fee2e2',
+                    color: offer.status === 'pending' ? '#92400e' : offer.status === 'accepted' ? '#166534' : '#dc2626',
+                  }}>
+                    {offer.status === 'pending' ? '⏳ Pending — awaiting your response'
+                      : offer.status === 'accepted' ? '✅ Accepted'
+                      : offer.status === 'rejected' ? '❌ Rejected'
+                      : offer.status.charAt(0).toUpperCase() + offer.status.slice(1)}
+                  </span>
+                </div>
+                <div style={{ fontSize: 12, color: '#64748b', display: 'flex', gap: 16, flexWrap: 'wrap' }}>
+                  <span><Clock size={12} style={{ verticalAlign: 'middle' }} /> Offered: {offer.offered_at?.replace('T',' ').slice(0,16)} UTC</span>
+                  <span><Clock size={12} style={{ verticalAlign: 'middle' }} /> Expires: {offer.expires_at?.replace('T',' ').slice(0,16)} UTC</span>
+                  {(offer.locality || offer.donation?.locality) && <span>📍 {offer.locality || offer.donation?.locality}</span>}
+                  {(offer.contact_phone || offer.donation?.contact_phone) && <span><Phone size={12} style={{ verticalAlign: 'middle' }} /> {offer.contact_phone || offer.donation?.contact_phone}</span>}
+                  {ngoCapacity && <span>📦 NGO Remaining After Reservation: <strong>{ngoCapacity.remaining_kg} kg</strong></span>}
+                </div>
+                {offer.status === 'pending' && (
+                  <div style={{ display: 'flex', gap: 8, marginTop: 4 }}>
+                    <button
+                      onClick={() => handleOfferAccept(offer.id)}
+                      style={{
+                        background: '#16a34a', color: 'white', border: 'none',
+                        borderRadius: 8, padding: '7px 18px', fontSize: 13,
+                        fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 5,
+                      }}
+                    >
+                      <CheckCircle2 size={14} /> Accept
+                    </button>
+                    <button
+                      onClick={() => handleOfferReject(offer.id)}
+                      style={{
+                        background: '#ef4444', color: 'white', border: 'none',
+                        borderRadius: 8, padding: '7px 18px', fontSize: 13,
+                        fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 5,
+                      }}
+                    >
+                      <XCircle size={14} /> Reject
+                    </button>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </div>
   );

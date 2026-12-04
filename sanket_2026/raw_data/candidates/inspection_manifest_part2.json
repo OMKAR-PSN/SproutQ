@@ -1,0 +1,137 @@
+[
+  {
+    "name": "de_wbsg_xczp_meta.json",
+    "url": "https://data.delaware.gov/api/views/wbsg-xczp.json",
+    "retrieved_utc": "2026-11-10T05:11:54.518330+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 23522,
+    "sha256": "3be74dc3acca1a9c9dea8b9ed4f73f0b0d1fd4a82c624aacb92523a36e80f339"
+  },
+  {
+    "name": "de_wbsg_xczp_rows.json",
+    "url": "https://data.delaware.gov/resource/wbsg-xczp.json?$limit=1000",
+    "retrieved_utc": "2026-11-10T05:11:56.330661+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 13996,
+    "sha256": "5d8e218a0021ea33a6baface6266d3c429ded4bebe20fde9068c509c93b4d029"
+  },
+  {
+    "name": "de_6jxt_rimh_meta.json",
+    "url": "https://data.delaware.gov/api/views/6jxt-rimh.json",
+    "retrieved_utc": "2026-11-10T05:11:57.812084+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 12892,
+    "sha256": "b4c4817622dc65e4f5594823ebfa2205f1419d368ccb1b15f766b3537ddadb63"
+  },
+  {
+    "name": "de_6jxt_rimh_rows.json",
+    "url": "https://data.delaware.gov/resource/6jxt-rimh.json?$limit=1000",
+    "retrieved_utc": "2026-11-10T05:12:00.737738+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 318695,
+    "sha256": "a2dee6e1cef8acd5b27f14006e45169af2951f97bb63207143b72150c980bd03"
+  },
+  {
+    "name": "de_n977_zz2f_meta.json",
+    "url": "https://data.delaware.gov/api/views/n977-zz2f.json",
+    "retrieved_utc": "2026-11-10T05:12:02.554456+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 25370,
+    "sha256": "41f3ea6e5944bbc2f7686050aff76ad4181ff623a7e67c225b7cf86ed1875e79"
+  },
+  {
+    "name": "de_n977_zz2f_rows.json",
+    "url": "https://data.delaware.gov/resource/n977-zz2f.json?$limit=1000",
+    "retrieved_utc": "2026-11-10T05:12:20.336548+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 341204,
+    "sha256": "ab5e295b4513940c278a711b5f7776a8ae79fc718028f36732b79604689ca1c2"
+  },
+  {
+    "name": "zenodo_23105385_README.md",
+    "url": "https://zenodo.org/api/records/23105385/files/README.md/content",
+    "retrieved_utc": "2026-11-10T05:12:20.945731+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 3742,
+    "sha256": "5a78c79c04f5d681da1d71a7b251fd3cd93d49cd3814a71b6de565cedf1587e4"
+  },
+  {
+    "name": "dataverse_laurpz.json",
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/LAURPZ",
+    "retrieved_utc": "2026-11-10T05:12:22.290178+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 5128,
+    "sha256": "82bbaf20e8dc466dc49d272b71b68f59aec2b1fc4243f4032d5d2607fe8a8ac0"
+  },
+  {
+    "name": "dataverse_qv7h9d.json",
+    "url": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/QV7H9D",
+    "retrieved_utc": "2026-11-10T05:12:23.642500+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 10376,
+    "sha256": "c825726396581ee979d9f28bba8952594a6e599653877fad88f9030279208555"
+  },
+  {
+    "name": "datacite_ghl06p.json",
+    "url": "https://api.datacite.org/dois/10.34990/FK2/GHL06P",
+    "retrieved_utc": "2026-11-10T05:12:24.482694+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 3981,
+    "sha256": "1e63898ed3b46e565965826beb7375ff9406f5696f55b7a3451182b912c52ebd"
+  },
+  {
+    "name": "openmeteo_pune_archive_2025_2026.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.5204&longitude=73.8567&start_date=2025-10-01&end_date=2026-11-01&hourly=temperature_2m,relative_humidity_2m,precipitation,rain&daily=temperature_2m_max,temperature_2m_mean,precipitation_sum,rain_sum&timezone=Asia/Kolkata",
+    "retrieved_utc": "2026-11-10T05:12:29.576913+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 366319,
+    "sha256": "b09370d026a41c24c727b2aee11335cf446260052ef1a0cb60b16838604f0aea"
+  },
+  {
+    "name": "openmeteo_pune_prevruns_seasons.json",
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=18.5204&longitude=73.8567&start_date=2025-04-24&end_date=2026-09-30&hourly=temperature_2m,temperature_2m_previous_day1,relative_humidity_2m,relative_humidity_2m_previous_day1,precipitation,precipitation_previous_day1,rain,rain_previous_day1&timezone=Asia/Kolkata",
+    "retrieved_utc": "2026-11-10T05:12:42.702133+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 693714,
+    "sha256": "a10e58b778c996daaf8bc85ef9f6097db563c484faa9b3da5838a629cf5e8ccd"
+  },
+  {
+    "name": "openmeteo_delaware_archive_2025.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=39.1582&longitude=-75.5244&start_date=2025-01-01&end_date=2025-12-31&hourly=temperature_2m,relative_humidity_2m,precipitation,rain&daily=temperature_2m_max,temperature_2m_mean,precipitation_sum&timezone=America/New_York",
+    "retrieved_utc": "2026-11-10T05:12:44.380050+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 332711,
+    "sha256": "b9246f09066acf02995ab52ec1d6b74db2f19ff9cb0997be77c748ccc4cf80dd"
+  },
+  {
+    "name": "openmeteo_delaware_prevruns_2025.json",
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=39.1582&longitude=-75.5244&start_date=2025-07-01&end_date=2025-07-31&hourly=temperature_2m,temperature_2m_previous_day1,relative_humidity_2m,relative_humidity_2m_previous_day1,precipitation,precipitation_previous_day1&timezone=America/New_York",
+    "retrieved_utc": "2026-11-10T05:12:45.437062+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 34090,
+    "sha256": "d807a19cfd7691f37545144fb2ce4973d17a7efcdf053abcc70b65cb47839137"
+  },
+  {
+    "name": "openmeteo_seattle_prevruns_2025.json",
+    "url": "https://previous-runs-api.open-meteo.com/v1/forecast?latitude=47.6062&longitude=-122.3321&start_date=2025-10-01&end_date=2025-10-31&hourly=temperature_2m,temperature_2m_previous_day1,relative_humidity_2m,relative_humidity_2m_previous_day1,precipitation,precipitation_previous_day1&timezone=America/Los_Angeles",
+    "retrieved_utc": "2026-11-10T05:12:46.396836+00:00",
+    "ok": true,
+    "error": null,
+    "bytes": 33436,
+    "sha256": "4193aff7c7bb34e7f23d096436c62b2d9dad16664ebf834af1018681f63d87ce"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "experiment": "lp_validated",
+  "timestamp_utc": "20261105T053853Z",
+  "model_type": "continuous LP (not integer/binary)",
+  "note": "Feasible space differs from binary QAOA model \u2014 results are not directly comparable",
+  "instance_sha256": "2ac1d47b6510a8e6300386120c9496d6e4337625dd3d5c6c4bf02232574b7bfc",
+  "lp_config": {
+    "w_demand": 10.0,
+    "w_urgency": 5.0,
+    "w_cost": 1.0,
+    "max_transfer_kg": 150.0,
+    "weather": null
+  },
+  "urgency_scores": {
+    "SRC_PUN_01": 0.90625,
+    "SRC_PUN_02": 0.875,
+    "SRC_PUN_03": 0.8958333333333334,
+    "SRC_PUN_04": 0.6666666666666667
+  },
+  "n_eligible_pairs": 15,
+  "lp_status": "Optimal",
+  "lp_wall_sec": 0.7795309000066482,
+  "objective_pulp": 11288.21319931442,
+  "objective_reeval": 11288.213199314421,
+  "total_kg_full_precision": 535.0,
+  "demand_satisfaction_pct": 93.85964912280701,
+  "supply_utilisation_pct": 100.0,
+  "supply_feasible": true,
+  "demand_feasible": true,
+  "allocations_full_precision": [
+    {
+      "source": "SRC_PUN_01",
+      "ngo": "NGO_PUN_01",
+      "kg_full_precision": 35.0,
+      "kg_rounded_2dp": 35.0,
+      "per_kg_coef": 23.109193251244946,
+      "contribution": 808.8217637935732,
+      "distance_km": 4.845567487550535
+    },
+    {
+      "source": "SRC_PUN_01",
+      "ngo": "NGO_PUN_02",
+      "kg_full_precision": 145.0,
+      "kg_rounded_2dp": 145.0,
+      "per_kg_coef": 23.029944396506473,
+      "contribution": 3339.3419374934383,
+      "distance_km": 5.638056034935259
+    },
+    {
+      "source": "SRC_PUN_02",
+      "ngo": "NGO_PUN_01",
+      "kg_full_precision": 75.0,
+      "kg_rounded_2dp": 75.0,
+      "per_kg_coef": 23.083759229669766,
+      "contribution": 1731.2819422252326,
+      "distance_km": 0.4124077033023369
+    },
+    {
+      "source": "SRC_PUN_02",
+      "ngo": "NGO_PUN_04",
+      "kg_full_precision": 10.0,
+      "kg_rounded_2dp": 10.0,
+      "per_kg_coef": 21.579287302605124,
+      "contribution": 215.79287302605124,
+      "distance_km": 15.457126973948748
+    },
+    {
+      "source": "SRC_PUN_03",
+      "ngo": "NGO_PUN_01",
+      "kg_full_precision": 10.0,
+      "kg_rounded_2dp": 10.0,
+      "per_kg_coef": 22.115367117274715,
+      "contribution": 221.15367117274715,
+      "distance_km": 13.221328827252828
+    },
+    {
+      "source": "SRC_PUN_03",
+      "ngo": "NGO_PUN_04",
+      "kg_full_precision": 150.0,
+      "kg_rounded_2dp": 150.0,
+      "per_kg_coef": 20.89192262665704,
+      "contribution": 3133.788393998556,
+      "distance_km": 25.45577373342962
+    },
+    {
+      "source": "SRC_PUN_04",
+      "ngo": "NGO_PUN_02",
+      "kg_full_precision": 5.0,
+      "kg_rounded_2dp": 5.0,
+      "per_kg_coef": 19.09121820949124,
+      "contribution": 95.45609104745621,
+      "distance_km": 9.087817905087597
+    },
+    {
+      "source": "SRC_PUN_04",
+      "ngo": "NGO_PUN_03",
+      "kg_full_precision": 105.0,
+      "kg_rounded_2dp": 105.0,
+      "per_kg_coef": 16.59596691959397,
+      "contribution": 1742.5765265573668,
+      "distance_km": 0.7069974707269818
+    }
+  ],
+  "pulp_version": "3.3.2"
+}

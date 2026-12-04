@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:8000';
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000').replace(/\/$/, '');
 
 async function request(path, options = {}) {
   const res = await fetch(`${API_BASE}${path}`, {
@@ -7,9 +7,11 @@ async function request(path, options = {}) {
   });
   if (!res.ok) {
     const err = await res.json().catch(() => ({ detail: res.statusText }));
-    throw new Error(err.detail || `HTTP ${res.status}`);
+    throw new Error(typeof err.detail === "string" ? err.detail : `HTTP ${res.status}: invalid request`);
   }
-  return res.json();
+  const result = await res.json();
+  if (["INVALID_INPUT", "SOLVER_FAILED", "EXECUTION_ERROR", "INFEASIBLE_RESULT", "Infeasible"].includes(result.status)) throw new Error(result.error || "No feasible allocation returned.");
+  return result;
 }
 
 export const api = {
@@ -85,10 +87,10 @@ export const api = {
   getWeatherPresets: () => request('/weather/presets'),
 
   /** POST /solve/classical */
-  solveClassical: (instance_id, weather = null) =>
-    request('/solve/classical', {
+  solveClassical: (instance_id, weather = null, model = 'continuous') =>
+    request('/solve/classical?model=' + encodeURIComponent(model), {
       method: 'POST',
-      body: JSON.stringify({ instance_id, weather }),
+      body: JSON.stringify({ instance_id, weather, model_type: model }),
     }),
 
   /** POST /solve/quantum */
@@ -104,6 +106,9 @@ export const api = {
       method: 'POST',
       body: JSON.stringify({ instance_id, weather }),
     }),
+
+  /** GET /benchmarks */
+  getBenchmarks: () => request('/benchmarks'),
 
   /** POST /needy/request */
   submitNeedyRequest: (payload) =>
@@ -165,4 +170,48 @@ export const api = {
 
   /** GET /health */
   health: () => request('/health'),
+
+  // -------------------------------------------------------------------------
+  // Offer / reservation workflow (P0)
+  // -------------------------------------------------------------------------
+
+  /** POST /supplier/donate — persistent donation + automatic offer attempt */
+  donateSupplierSurplusPersistent: (payload) =>
+    request('/supplier/donate', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    }),
+
+  /** GET /supplier/donations/:id — single donation + full offer history */
+  getSupplierDonation: (id) => request(`/supplier/donations/${id}`),
+
+  /** POST /supplier/donations/:id/cancel */
+  cancelDonation: (id) =>
+    request(`/supplier/donations/${id}/cancel`, { method: 'POST' }),
+
+  /** GET /offers/:id */
+  getOffer: (id) => request(`/offers/${id}`),
+
+  /** POST /offers/:id/accept — idempotent; NGO accepts its pending offer */
+  acceptOffer: (id) =>
+    request(`/offers/${id}/accept`, { method: 'POST' }),
+
+  /** POST /offers/:id/reject — idempotent; releases reservation; triggers re-match */
+  rejectOffer: (id, notes = '') =>
+    request(`/offers/${id}/reject`, {
+      method: 'POST',
+      body: JSON.stringify({ notes }),
+    }),
+
+  /** GET /ngo/:ngoId/offers — pending offers for a given NGO */
+  getNgoOffers: (ngoId) => request(`/ngo/${ngoId}/offers`),
+
+  /** GET /ngo/capacities — all NGO physical + remaining capacities */
+  getNgoCapacities: () => request('/ngo/capacities'),
+
+  /** GET /supplier/nearest-ngos — compatible NGOs with capacity info */
+  getNearestNgosFiltered: (lat = 18.5204, lon = 73.8567, category = 'cooked_meals', quantityKg = 0, limit = 5) => {
+    const q = new URLSearchParams({ lat, lon, category, quantity_kg: quantityKg, limit });
+    return request(`/supplier/nearest-ngos?${q.toString()}`);
+  },
 };

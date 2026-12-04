@@ -1,0 +1,73 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.0.1, pluggy-1.6.0 -- C:\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Omkar\Desktop\Hack4Hummanity
+plugins: anyio-4.14.2
+collecting ... collected 48 items
+
+tests/test_allocation_edge_cases.py::test_no_compatible_ngo PASSED       [  2%]
+tests/test_allocation_edge_cases.py::test_insufficient_recipient_capacity PASSED [  4%]
+tests/test_allocation_edge_cases.py::test_batch_too_large_for_every_recipient PASSED [  6%]
+tests/test_allocation_edge_cases.py::test_zero_supply_or_demand PASSED   [  8%]
+tests/test_allocation_edge_cases.py::test_expired_food_rejection PASSED  [ 10%]
+tests/test_allocation_edge_cases.py::test_negative_assignment_rewards PASSED [ 12%]
+tests/test_allocation_edge_cases.py::test_missing_or_stale_weather PASSED [ 14%]
+tests/test_allocation_edge_cases.py::test_validator_detects_violations PASSED [ 16%]
+tests/test_allocation_edge_cases.py::test_qaoa_clean_failure_without_qiskit PASSED [ 18%]
+tests/test_allocation_edge_cases.py::test_validator_rejects_nan_and_inf_inputs_and_allocations PASSED [ 20%]
+tests/test_allocation_edge_cases.py::test_validator_rejects_fractional_binary_indicators PASSED [ 22%]
+tests/test_allocation_edge_cases.py::test_validator_enforces_indicator_quantity_consistency PASSED [ 25%]
+tests/test_allocation_edge_cases.py::test_validator_enforces_whole_source_atomic_batches PASSED [ 27%]
+tests/test_allocation_edge_cases.py::test_validation_before_rounding_unrounded_precision PASSED [ 29%]
+tests/test_allocation_edge_cases.py::test_validator_indicator_zero_with_omitted_kg_represents_zero_allocation PASSED [ 31%]
+tests/test_allocation_edge_cases.py::test_validator_rejects_negative_quantities_and_invalid_coordinates PASSED [ 33%]
+tests/test_allocation_edge_cases.py::test_build_qubo_handles_none_expiry_safely PASSED [ 35%]
+tests/test_api_integration.py::test_backend_handler_classical_solver_selection PASSED [ 37%]
+tests/test_api_integration.py::test_backend_handler_quantum_unavailable_handling PASSED [ 39%]
+tests/test_api_integration.py::test_backend_handler_comparison_flow PASSED [ 41%]
+tests/test_api_integration.py::test_backend_handler_validation_error_on_invalid_instance PASSED [ 43%]
+tests/test_api_integration.py::test_real_http_requests_integration SKIPPED [ 45%]
+tests/test_integration_weather.py::test_missing_weather PASSED           [ 47%]
+tests/test_integration_weather.py::test_stale_weather PASSED             [ 50%]
+tests/test_live_semantics.py::test_negative_utility_not_absolute PASSED  [ 52%]
+tests/test_live_semantics.py::test_failure_not_missing[error0-SOLVER_FAILED] PASSED [ 54%]
+tests/test_live_semantics.py::test_failure_not_missing[error1-EXECUTION_ERROR] PASSED [ 56%]
+tests/test_live_semantics.py::test_unknown_model PASSED                  [ 58%]
+tests/test_live_semantics.py::test_binary_boundary[0.5-10] PASSED        [ 60%]
+tests/test_live_semantics.py::test_binary_boundary[1-5] PASSED           [ 62%]
+tests/test_live_semantics.py::test_binary_boundary[2-10] PASSED          [ 64%]
+tests/test_live_semantics.py::test_capacity_blocks_whole_batch PASSED    [ 66%]
+tests/test_live_semantics.py::test_empty_allocations[expired] PASSED     [ 68%]
+tests/test_live_semantics.py::test_empty_allocations[no_pairs] PASSED    [ 70%]
+tests/test_live_semantics.py::test_empty_allocations[zero] PASSED        [ 72%]
+tests/test_offer_workflow.py::test_basic_offer_and_accept PASSED         [ 75%]
+tests/test_offer_workflow.py::test_basic_offer_and_reject PASSED         [ 77%]
+tests/test_offer_workflow.py::test_concurrent_two_donors_one_ngo PASSED  [ 79%]
+tests/test_offer_workflow.py::test_restart_persistence PASSED            [ 81%]
+tests/test_offer_workflow.py::test_reject_idempotent PASSED              [ 83%]
+tests/test_offer_workflow.py::test_accept_no_double_deduction PASSED     [ 85%]
+tests/test_offer_workflow.py::test_timeout_expiry PASSED                 [ 87%]
+tests/test_offer_workflow.py::test_late_acceptance_raises PASSED         [ 89%]
+tests/test_offer_workflow.py::test_second_donor_after_reject PASSED      [ 91%]
+tests/test_offer_workflow.py::test_capacity_read PASSED                  [ 93%]
+tests/test_offer_workflow.py::test_rejected_ngo_blocked PASSED           [ 95%]
+tests/test_offer_workflow.py::test_pending_offers_for_ngo PASSED         [ 97%]
+tests/test_offer_workflow.py::test_accept_idempotent PASSED              [100%]
+
+============================== warnings summary ===============================
+..\..\AppData\Roaming\Python\Python313\site-packages\pulp\pulp.py:318: 60 warnings
+tests/test_allocation_edge_cases.py: 72 warnings
+tests/test_api_integration.py: 60 warnings
+tests/test_live_semantics.py: 2 warnings
+  C:\Users\Omkar\AppData\Roaming\Python\Python313\site-packages\pulp\pulp.py:318: DeprecationWarning: Constructing LpVariable(name, ...) directly is deprecated; in PuLP 4.0 use prob.add_variable(name, lowBound, upBound, cat=...). Variables are then attached to the model when created.
+    _v4_deprecation(msg, stacklevel=2)
+
+..\..\AppData\Roaming\Python\Python313\site-packages\pulp\apis\coin_api.py:70: 4 warnings
+tests/test_allocation_edge_cases.py: 12 warnings
+tests/test_api_integration.py: 4 warnings
+tests/test_live_semantics.py: 2 warnings
+  C:\Users\Omkar\AppData\Roaming\Python\Python313\site-packages\pulp\apis\coin_api.py:70: DeprecationWarning: PULP_CBC_CMD is deprecated and will be removed in PuLP 4.0. Install CBC with `pip install pulp[cbc]` and use COIN_CMD instead.
+    v4_deprecation(PULP_CBC_CMD_DEPRECATION_MSG, stacklevel=stacklevel)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 47 passed, 1 skipped, 216 warnings in 2.59s =================

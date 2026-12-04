@@ -1,0 +1,60 @@
+{
+  "status": "Optimal",
+  "objective_value": 11288.21,
+  "runtime_sec": 0.0796,
+  "assignments": [
+    {
+      "source": "SRC_PUN_01",
+      "ngo": "NGO_PUN_01",
+      "kg": 35.0,
+      "distance_km": 4.85
+    },
+    {
+      "source": "SRC_PUN_01",
+      "ngo": "NGO_PUN_02",
+      "kg": 145.0,
+      "distance_km": 5.64
+    },
+    {
+      "source": "SRC_PUN_02",
+      "ngo": "NGO_PUN_01",
+      "kg": 75.0,
+      "distance_km": 0.41
+    },
+    {
+      "source": "SRC_PUN_02",
+      "ngo": "NGO_PUN_04",
+      "kg": 10.0,
+      "distance_km": 15.46
+    },
+    {
+      "source": "SRC_PUN_03",
+      "ngo": "NGO_PUN_01",
+      "kg": 10.0,
+      "distance_km": 13.22
+    },
+    {
+      "source": "SRC_PUN_03",
+      "ngo": "NGO_PUN_04",
+      "kg": 150.0,
+      "distance_km": 25.46
+    },
+    {
+      "source": "SRC_PUN_04",
+      "ngo": "NGO_PUN_02",
+      "kg": 5.0,
+      "distance_km": 9.09
+    },
+    {
+      "source": "SRC_PUN_04",
+      "ngo": "NGO_PUN_03",
+      "kg": 105.0,
+      "distance_km": 0.71
+    }
+  ],
+  "total_shipped_kg": 535.0,
+  "demand_satisfaction_pct": 93.9,
+  "supply_utilization_pct": 100.0,
+  "n_variables": 15,
+  "weather_applied": false
+}

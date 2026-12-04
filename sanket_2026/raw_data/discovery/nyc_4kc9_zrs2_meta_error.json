@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "url": "https://data.cityofnewyork.us/api/views/4kc9-zrs2.json",
+  "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+}

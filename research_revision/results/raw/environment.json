@@ -1,0 +1,17 @@
+{
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 16,
+  "commit": "0f6882986168b30e89129c7cce00c3fbcd539f07",
+  "working_tree": " M frontend/src/App.jsx\n M src/quantum_solver.py\n?? SproutQ_IEEE_Research_Paper.docx\n?? research_revision/\n",
+  "versions": {
+    "numpy": "2.5.2",
+    "scipy": "1.16.3",
+    "pulp": "3.3.2",
+    "matplotlib": "3.11.1",
+    "qiskit": "not installed",
+    "qiskit-aer": "not installed",
+    "qiskit-algorithms": "not installed",
+    "qiskit-optimization": "not installed"
+  }
+}

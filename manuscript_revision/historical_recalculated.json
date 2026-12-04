@@ -1,0 +1,13 @@
+{
+  "n": 20,
+  "utility_mean": 100.6495082906334,
+  "utility_sd": 0.5830448824567452,
+  "gap_mean": 0.32194894009732544,
+  "gap_sd": 0.5774174017415129,
+  "gap_median": 0.0,
+  "runtime_mean": 927.8108999999997,
+  "runtime_median": 157.93750000001455,
+  "runtime_sd": 3459.232395741135,
+  "runtime_mean_excluding_run11": 154.34947368420973,
+  "hits": 13
+}

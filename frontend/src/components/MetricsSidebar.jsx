@@ -24,7 +24,7 @@ export default function MetricsSidebar({ classicalResult, quantumResult }) {
         <div>
           <h3 className="text-lg font-bold text-forest-700 mb-3 flex items-center gap-2">
             <span className="w-3 h-3 rounded-full bg-forest-600 inline-block" />
-            Classical ILP
+            {classicalResult.solver?.includes('binary') ? 'Classical Binary' : 'Continuous LP'}
           </h3>
           <div className="grid grid-cols-2 gap-3">
             <Metric
@@ -77,7 +77,7 @@ export default function MetricsSidebar({ classicalResult, quantumResult }) {
             <Metric
               icon={Clock}
               label="Runtime"
-              value={quantumResult.runtime_sec != null ? `${quantumResult.runtime_sec.toFixed(2)}s` : null}
+              value={quantumResult.objective_value != null && quantumResult.runtime_sec != null ? `${quantumResult.runtime_sec.toFixed(2)}s` : null}
               color="brand"
             />
             <Metric

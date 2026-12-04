@@ -1,0 +1,812 @@
+{
+  "id" : "ykhe-m9et",
+  "name" : "Food Bank of Delaware Mobile Pantries",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1756224520,
+  "description" : "The Food Bank of Delaware offers mobile food pantries to those in need. This dataset shares how many families are served, the partner name, and the pounds/boxes distributed by quarter.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 16,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41550856,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1756224522,
+  "publicationGroup" : 20033108,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1756224523,
+  "rowsUpdatedBy" : "2cg8-ezyw",
+  "tableId" : 20033108,
+  "totalTimesRated" : 0,
+  "viewCount" : 496,
+  "viewLastModified" : 1756224522,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1756224522,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7053587,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1756224522,
+    "targetAudience" : "public",
+    "workflowId" : 627,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1756224522,
+      "failureCount" : 0,
+      "startedAt" : 1756224522,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "2cg8-ezyw",
+      "displayName" : "Delaware FirstMap"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 616381373,
+    "name" : "the_geom",
+    "dataTypeName" : "point",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "point",
+    "tableColumnId" : 161107180,
+    "cachedContents" : {
+      "non_null" : "164",
+      "null" : "0",
+      "top" : [ {
+        "item" : {
+          "coordinates" : [ -75.527446500034, 39.745853999804 ],
+          "type" : "Point"
+        },
+        "count" : "5"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.583610999669, 38.80115999971 ],
+          "type" : "Point"
+        },
+        "count" : "5"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.551958000047, 39.746447999863 ],
+          "type" : "Point"
+        },
+        "count" : "5"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.543763499753, 39.72749399968 ],
+          "type" : "Point"
+        },
+        "count" : "5"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.529462500093, 39.163284000002 ],
+          "type" : "Point"
+        },
+        "count" : "4"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.728411999791, 39.638987999911 ],
+          "type" : "Point"
+        },
+        "count" : "3"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.661537499675, 39.64915800011 ],
+          "type" : "Point"
+        },
+        "count" : "3"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.602497500002, 39.740921999679 ],
+          "type" : "Point"
+        },
+        "count" : "3"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.499830000191, 39.144320999924 ],
+          "type" : "Point"
+        },
+        "count" : "3"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.613981499712, 39.66443100019 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.532940999655, 39.067011000206 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.541833000445, 39.727736999743 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.709930500412, 39.452571000338 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.579811335324, 38.924021882103 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.728159999896, 39.675329999681 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.201522637632, 38.614028455746 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.550936499686, 39.701646000178 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.404438999708, 38.522609999787 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.688379177433, 39.623896429065 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      }, {
+        "item" : {
+          "coordinates" : [ -75.593875500448, 38.63582999981 ],
+          "type" : "Point"
+        },
+        "count" : "2"
+      } ],
+      "count" : "164",
+      "cardinality" : "104"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381375,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107182,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "164",
+      "null" : "0",
+      "top" : [ {
+        "item" : "117",
+        "count" : "1"
+      }, {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "124",
+        "count" : "1"
+      }, {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "91",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "82",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "112",
+        "count" : "1"
+      }, {
+        "item" : "142",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "92",
+        "count" : "1"
+      }, {
+        "item" : "148",
+        "count" : "1"
+      }, {
+        "item" : "134",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "164",
+      "cardinality" : "164"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381376,
+    "name" : "Partner Name",
+    "dataTypeName" : "text",
+    "fieldName" : "partner_name",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107183,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "Yahweh's Hands and Feet",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Kingswood Community Center",
+        "count" : "5"
+      }, {
+        "item" : "Grace Church",
+        "count" : "5"
+      }, {
+        "item" : "HJMC",
+        "count" : "4"
+      }, {
+        "item" : "Greenwood Cheer",
+        "count" : "4"
+      }, {
+        "item" : "Elsmere Town Hall",
+        "count" : "3"
+      }, {
+        "item" : "DSU Wesley College",
+        "count" : "2"
+      }, {
+        "item" : "Louis Redding Middle School",
+        "count" : "2"
+      }, {
+        "item" : "Long Neck Methodist Church",
+        "count" : "2"
+      }, {
+        "item" : "Calvary Church",
+        "count" : "2"
+      }, {
+        "item" : "Church of God of the Prophecy Light House",
+        "count" : "2"
+      }, {
+        "item" : "Del-Tech",
+        "count" : "2"
+      }, {
+        "item" : "Seaford Church of Naz",
+        "count" : "2"
+      }, {
+        "item" : "Brandywine Counseling",
+        "count" : "2"
+      }, {
+        "item" : "Cornerstone Ministries",
+        "count" : "2"
+      }, {
+        "item" : "Union Baptist Church",
+        "count" : "2"
+      }, {
+        "item" : "Word Alive Worship",
+        "count" : "2"
+      }, {
+        "item" : "Coleman Memorial UMC",
+        "count" : "2"
+      }, {
+        "item" : "Delaware State Univeristay Capitial Park",
+        "count" : "2"
+      }, {
+        "item" : "Gods House of Delverance",
+        "count" : "2"
+      }, {
+        "item" : "Georgetown Presbyterian Church",
+        "count" : "2"
+      } ],
+      "smallest" : "Absolom Jones Community Center",
+      "count" : "164",
+      "cardinality" : "118"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381378,
+    "name" : "Address",
+    "dataTypeName" : "text",
+    "fieldName" : "address",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107185,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "Dover Downs",
+      "null" : "0",
+      "top" : [ {
+        "item" : "601 New Castle Ave",
+        "count" : "5"
+      }, {
+        "item" : "2300 Bowers St.",
+        "count" : "5"
+      }, {
+        "item" : "128 N. Governors Ave",
+        "count" : "4"
+      }, {
+        "item" : "41 Schulze Rd",
+        "count" : "4"
+      }, {
+        "item" : "2042 Sunset Lake Rd",
+        "count" : "3"
+      }, {
+        "item" : "116 Mario Dr.",
+        "count" : "3"
+      }, {
+        "item" : "11 Poplar Ave #2",
+        "count" : "3"
+      }, {
+        "item" : "900 Washington St.",
+        "count" : "3"
+      }, {
+        "item" : "506 E. 5th St.",
+        "count" : "2"
+      }, {
+        "item" : "3241 Main Street",
+        "count" : "2"
+      }, {
+        "item" : "510 Duncan Rd",
+        "count" : "2"
+      }, {
+        "item" : "1362 Barney Jenkins rd",
+        "count" : "2"
+      }, {
+        "item" : "3210 Philadephia Pike",
+        "count" : "2"
+      }, {
+        "item" : "201 New Street",
+        "count" : "2"
+      }, {
+        "item" : "501 N. Madison St.",
+        "count" : "2"
+      }, {
+        "item" : "883 Lincoln Street",
+        "count" : "2"
+      }, {
+        "item" : "3022 New Castle Ave",
+        "count" : "2"
+      }, {
+        "item" : "103 Mechanic Street",
+        "count" : "2"
+      }, {
+        "item" : "87 Christina Rd",
+        "count" : "2"
+      }, {
+        "item" : "500 Findley Way",
+        "count" : "2"
+      } ],
+      "smallest" : "100 Camus Drive",
+      "count" : "164",
+      "cardinality" : "110"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381380,
+    "name" : "City",
+    "dataTypeName" : "text",
+    "fieldName" : "city",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107187,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "Wilmington",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Wilmington",
+        "count" : "38"
+      }, {
+        "item" : "Dover",
+        "count" : "20"
+      }, {
+        "item" : "Newark",
+        "count" : "14"
+      }, {
+        "item" : "Georgetown",
+        "count" : "9"
+      }, {
+        "item" : "New Castle",
+        "count" : "8"
+      }, {
+        "item" : "Millsboro",
+        "count" : "6"
+      }, {
+        "item" : "Milford",
+        "count" : "6"
+      }, {
+        "item" : "Seaford",
+        "count" : "6"
+      }, {
+        "item" : "Smyrna",
+        "count" : "6"
+      }, {
+        "item" : "Claymont",
+        "count" : "5"
+      }, {
+        "item" : "Frederica",
+        "count" : "5"
+      }, {
+        "item" : "Bridgeville",
+        "count" : "5"
+      }, {
+        "item" : "Bear",
+        "count" : "5"
+      }, {
+        "item" : "Middletown",
+        "count" : "4"
+      }, {
+        "item" : "Magnolia",
+        "count" : "4"
+      }, {
+        "item" : "Harrington",
+        "count" : "3"
+      }, {
+        "item" : "Felton",
+        "count" : "3"
+      }, {
+        "item" : "Greenwood",
+        "count" : "3"
+      }, {
+        "item" : "Laurel",
+        "count" : "3"
+      }, {
+        "item" : "Frankford",
+        "count" : "2"
+      } ],
+      "smallest" : "Bear",
+      "count" : "164",
+      "cardinality" : "26"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381382,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107189,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "Delaware",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Delaware",
+        "count" : "164"
+      } ],
+      "smallest" : "Delaware",
+      "count" : "164",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381383,
+    "name" : "Zip Code",
+    "dataTypeName" : "number",
+    "fieldName" : "zip_code",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107190,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "19977",
+      "null" : "0",
+      "top" : [ {
+        "item" : "19801",
+        "count" : "20"
+      }, {
+        "item" : "19901",
+        "count" : "14"
+      }, {
+        "item" : "19802",
+        "count" : "9"
+      }, {
+        "item" : "19720",
+        "count" : "8"
+      }, {
+        "item" : "19702",
+        "count" : "8"
+      }, {
+        "item" : "19904",
+        "count" : "8"
+      }, {
+        "item" : "19977",
+        "count" : "7"
+      }, {
+        "item" : "19950",
+        "count" : "6"
+      }, {
+        "item" : "19947",
+        "count" : "6"
+      }, {
+        "item" : "19963",
+        "count" : "6"
+      }, {
+        "item" : "19701",
+        "count" : "6"
+      }, {
+        "item" : "19966",
+        "count" : "6"
+      }, {
+        "item" : "19973",
+        "count" : "6"
+      }, {
+        "item" : "19713",
+        "count" : "5"
+      }, {
+        "item" : "19933",
+        "count" : "5"
+      }, {
+        "item" : "19946",
+        "count" : "5"
+      }, {
+        "item" : "19703",
+        "count" : "4"
+      }, {
+        "item" : "19962",
+        "count" : "4"
+      }, {
+        "item" : "19709",
+        "count" : "4"
+      }, {
+        "item" : "19943",
+        "count" : "3"
+      } ],
+      "smallest" : "19701",
+      "count" : "164",
+      "cardinality" : "32"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381386,
+    "name" : "Families Served",
+    "dataTypeName" : "text",
+    "fieldName" : "families_served",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107193,
+    "cachedContents" : {
+      "non_null" : "76",
+      "largest" : "99",
+      "null" : "88",
+      "top" : [ {
+        "item" : "99",
+        "count" : "4"
+      }, {
+        "item" : "76",
+        "count" : "3"
+      }, {
+        "item" : "95",
+        "count" : "3"
+      }, {
+        "item" : "111",
+        "count" : "3"
+      }, {
+        "item" : "152",
+        "count" : "2"
+      }, {
+        "item" : "81",
+        "count" : "2"
+      }, {
+        "item" : "112",
+        "count" : "2"
+      }, {
+        "item" : "105",
+        "count" : "2"
+      }, {
+        "item" : "58",
+        "count" : "2"
+      }, {
+        "item" : "122",
+        "count" : "2"
+      }, {
+        "item" : "127",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "104",
+        "count" : "1"
+      }, {
+        "item" : "115",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "323",
+        "count" : "1"
+      }, {
+        "item" : "125",
+        "count" : "1"
+      }, {
+        "item" : "33",
+        "count" : "1"
+      }, {
+        "item" : "30",
+        "count" : "1"
+      } ],
+      "smallest" : "101",
+      "count" : "164",
+      "cardinality" : "59"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381387,
+    "name" : "Pounds/Boxes Distributed",
+    "dataTypeName" : "number",
+    "fieldName" : "pounds_boxes_distributed",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107194,
+    "cachedContents" : {
+      "non_null" : "163",
+      "largest" : "98898.68",
+      "null" : "1",
+      "top" : [ {
+        "item" : "5093",
+        "count" : "4"
+      }, {
+        "item" : "4530.92",
+        "count" : "2"
+      }, {
+        "item" : "5163",
+        "count" : "2"
+      }, {
+        "item" : "10066.92",
+        "count" : "1"
+      }, {
+        "item" : "5107.5",
+        "count" : "1"
+      }, {
+        "item" : "14227.92",
+        "count" : "1"
+      }, {
+        "item" : "12514.4",
+        "count" : "1"
+      }, {
+        "item" : "24849.92",
+        "count" : "1"
+      }, {
+        "item" : "7606.4",
+        "count" : "1"
+      }, {
+        "item" : "13063.92",
+        "count" : "1"
+      }, {
+        "item" : "7975.92",
+        "count" : "1"
+      }, {
+        "item" : "11174",
+        "count" : "1"
+      }, {
+        "item" : "4605",
+        "count" : "1"
+      }, {
+        "item" : "6430.5",
+        "count" : "1"
+      }, {
+        "item" : "7991.71",
+        "count" : "1"
+      }, {
+        "item" : "8060.92",
+        "count" : "1"
+      }, {
+        "item" : "8113.5",
+        "count" : "1"
+      }, {
+        "item" : "8453.92",
+        "count" : "1"
+      }, {
+        "item" : "3197",
+        "count" : "1"
+      }, {
+        "item" : "5602.92",
+        "count" : "1"
+      } ],
+      "smallest" : "6.483",
+      "count" : "164",
+      "cardinality" : "158"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381388,
+    "name" : "Quarter",
+    "dataTypeName" : "text",
+    "fieldName" : "quarter",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107195,
+    "cachedContents" : {
+      "non_null" : "164",
+      "largest" : "Q2 - FY25",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Q1 - FY25",
+        "count" : "87"
+      }, {
+        "item" : "Q2 - FY25",
+        "count" : "77"
+      } ],
+      "smallest" : "Q1 - FY25",
+      "count" : "164",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "arcgis_connection" : {
+      "url" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/5"
+    }
+  },
+  "owner" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

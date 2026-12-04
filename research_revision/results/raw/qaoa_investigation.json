@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-11-07T09:12:24.730551+00:00",
+    "qiskit_version": "0.45.3",
+    "instance": "instance_4x4.json (15 qubits)",
+    "exact_optimum": 100.97459492877417,
+    "default_penalty": 373.31031901493935,
+    "tight_penalty": 46.66378987686742,
+    "description": "Bounded empirical investigation into penalty tuning, evaluation budgets, and circuit depth for 15-qubit SproutQ QAOA."
+  },
+  "runs": [
+    {
+      "config_name": "Baseline (P=373.31, p=2, maxiter=100)",
+      "seed": 42,
+      "penalty": 373.3103,
+      "reps": 2,
+      "maxiter": 100,
+      "wall_sec": 282.8,
+      "optimizer_evals": 58,
+      "final_expectation": -691.7681,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.020791,
+      "exact_optimum_probability": 1.7974494117e-06,
+      "most_probable_candidate": {
+        "state_int": 824,
+        "probability": 0.018218,
+        "utility": 128.3942,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 1.7974494117e-06,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        4.442342,
+        -0.770105,
+        4.507248,
+        2.480558
+      ]
+    },
+    {
+      "config_name": "Tight Penalty (P=46.66, p=2, maxiter=100)",
+      "seed": 42,
+      "penalty": 46.6638,
+      "reps": 2,
+      "maxiter": 100,
+      "wall_sec": 393.61,
+      "optimizer_evals": 100,
+      "final_expectation": -63.1411,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.01113,
+      "exact_optimum_probability": 3.7923723562e-06,
+      "most_probable_candidate": {
+        "state_int": 19660,
+        "probability": 0.0096,
+        "utility": 159.3532,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 3.7923723562e-06,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        4.418663,
+        -0.759415,
+        4.506026,
+        2.46888
+      ]
+    },
+    {
+      "config_name": "Increased Budget (P=373.31, p=2, maxiter=200)",
+      "seed": 42,
+      "penalty": 373.3103,
+      "reps": 2,
+      "maxiter": 200,
+      "wall_sec": 174.72,
+      "optimizer_evals": 58,
+      "final_expectation": -691.7681,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.020791,
+      "exact_optimum_probability": 1.7974494117e-06,
+      "most_probable_candidate": {
+        "state_int": 824,
+        "probability": 0.018218,
+        "utility": 128.3942,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 1.7974494117e-06,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        4.442342,
+        -0.770105,
+        4.507248,
+        2.480558
+      ]
+    },
+    {
+      "config_name": "Tight Penalty + Budget (P=46.66, p=2, maxiter=200)",
+      "seed": 42,
+      "penalty": 46.6638,
+      "reps": 2,
+      "maxiter": 200,
+      "wall_sec": 546.74,
+      "optimizer_evals": 200,
+      "final_expectation": -63.425,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.011372,
+      "exact_optimum_probability": 4.1499069826e-06,
+      "most_probable_candidate": {
+        "state_int": 17612,
+        "probability": 0.009009,
+        "utility": 132.4613,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 4.1499069826e-06,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        4.41032,
+        -0.758068,
+        4.505875,
+        2.468771
+      ]
+    },
+    {
+      "config_name": "Depth Scaling (P=46.66, p=3, maxiter=100)",
+      "seed": 42,
+      "penalty": 46.6638,
+      "reps": 3,
+      "maxiter": 100,
+      "wall_sec": 280.59,
+      "optimizer_evals": 100,
+      "final_expectation": -67.9384,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.061458,
+      "exact_optimum_probability": 0.0006304698588545,
+      "most_probable_candidate": {
+        "state_int": 4916,
+        "probability": 0.00503,
+        "utility": 144.695,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 0.0006304698588545,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        4.695693,
+        0.401956,
+        5.156603,
+        2.523753,
+        -5.196522,
+        5.876458
+      ]
+    },
+    {
+      "config_name": "Baseline Cross-Check (Seed 101)",
+      "seed": 101,
+      "penalty": 373.3103,
+      "reps": 2,
+      "maxiter": 100,
+      "wall_sec": 160.38,
+      "optimizer_evals": 53,
+      "final_expectation": -1189.242,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.234712,
+      "exact_optimum_probability": 1.76557475862e-05,
+      "most_probable_candidate": {
+        "state_int": 17472,
+        "probability": 0.008843,
+        "utility": 57.0387,
+        "is_feasible": true,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 1.76557475862e-05,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        6.573527,
+        -1.763174,
+        4.576562,
+        1.146815
+      ]
+    },
+    {
+      "config_name": "Tight Penalty Cross-Check (Seed 101)",
+      "seed": 101,
+      "penalty": 46.6638,
+      "reps": 2,
+      "maxiter": 100,
+      "wall_sec": 279.0,
+      "optimizer_evals": 100,
+      "final_expectation": -75.5348,
+      "total_probability_norm": 1.0,
+      "feasible_probability": 0.101781,
+      "exact_optimum_probability": 3.16512538328e-05,
+      "most_probable_candidate": {
+        "state_int": 2856,
+        "probability": 0.006982,
+        "utility": 133.7024,
+        "is_feasible": false,
+        "is_optimal": false
+      },
+      "optimizer_returned_candidate": {
+        "state_int": 4369,
+        "probability": 3.16512538328e-05,
+        "utility": 100.9746,
+        "is_feasible": true,
+        "is_optimal": true
+      },
+      "final_angles": [
+        6.626911,
+        -1.770776,
+        4.583009,
+        1.142741
+      ]
+    }
+  ]
+}

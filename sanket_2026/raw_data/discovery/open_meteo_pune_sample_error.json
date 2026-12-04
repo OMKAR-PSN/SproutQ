@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.5204&longitude=73.8567&start_date=2025-05-01&end_date=2025-05-07&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation%2Cwind_speed_10m%2Cpressure_msl&timezone=Asia%2FKolkata",
+  "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+}

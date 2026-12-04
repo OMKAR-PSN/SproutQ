@@ -1,0 +1,1137 @@
+{
+  "metadata": {
+    "timestamp_utc": "2026-11-09T03:01:43.696712+00:00",
+    "python_version": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+    "pulp_version": "3.3.2",
+    "numpy_version": "2.5.2",
+    "description": "Comprehensive practical evaluations addressing reviewer concerns: weather ablation with actual solver, LP scaling with actual status and variable counts, and shared-capacity binary evaluation."
+  },
+  "weather_urgency_ablation": {
+    "notes": [
+      "Continuous LP solved via application's classical_solver.solve (PuLP/CBC).",
+      "Urgency-weighted delivered mass (UWDM) evaluates sum(x_ij * u_i^actual) under identical actual conditions.",
+      "Urgency is a heuristic priority score in the objective function; it does not measure laboratory food spoilage reduction.",
+      "Transport friction is held fixed at 1.00 during urgency comparisons; rain/friction is evaluated separately."
+    ],
+    "canonical_4x4": {
+      "instance_path": "data/instance_4x4.json",
+      "raw_file_sha256": "fa1fa153061c72b819cc0f518f37a2dd9921b2fc74b95b0cc45c63c793b56edb",
+      "canonical_json_sha256": "7d2033516a46c91c8310e4fd29fc79bad4d14192754be157598b1b32b199b25f",
+      "observations": "Because supply (535 kg) < demand (570 kg) and vehicle capacities are non-binding, changing urgency alone under fixed friction produces 0.0 kg allocation shift.",
+      "urgency_comparison_friction_fixed": {
+        "actual_weather": {
+          "temperature_c": 38.5,
+          "rainfall_mm": 0.0,
+          "humidity_pct": 35.0,
+          "spoilage_multiplier": 2.0125,
+          "transit_delay_multiplier": 1.0
+        },
+        "policy_fixed_urgency": {
+          "solver_objective": 11288.2132,
+          "evaluation_under_actual_heat": {
+            "total_shipped_kg": 535.0,
+            "total_unmet_demand_kg": 35.0,
+            "perishable_shipped_kg": 425.0,
+            "shelf_stable_shipped_kg": 110.0,
+            "urgency_weighted_delivered_mass": 487.8642,
+            "average_distance_km": 9.8,
+            "num_active_shipments": 8
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_01",
+              "kg": 35.0,
+              "distance_km": 4.85
+            },
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_02",
+              "kg": 145.0,
+              "distance_km": 5.64
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_01",
+              "kg": 75.0,
+              "distance_km": 0.41
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_04",
+              "kg": 10.0,
+              "distance_km": 15.46
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_01",
+              "kg": 10.0,
+              "distance_km": 13.22
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_04",
+              "kg": 150.0,
+              "distance_km": 25.46
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_02",
+              "kg": 5.0,
+              "distance_km": 9.09
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_03",
+              "kg": 105.0,
+              "distance_km": 0.71
+            }
+          ]
+        },
+        "policy_weather_aware_urgency": {
+          "solver_objective": 11738.8994,
+          "evaluation_under_actual_heat": {
+            "total_shipped_kg": 535.0,
+            "total_unmet_demand_kg": 35.0,
+            "perishable_shipped_kg": 425.0,
+            "shelf_stable_shipped_kg": 110.0,
+            "urgency_weighted_delivered_mass": 487.8642,
+            "average_distance_km": 9.8,
+            "num_active_shipments": 8
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_01",
+              "kg": 35.0,
+              "distance_km": 4.85
+            },
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_02",
+              "kg": 145.0,
+              "distance_km": 5.64
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_01",
+              "kg": 75.0,
+              "distance_km": 0.41
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_04",
+              "kg": 10.0,
+              "distance_km": 15.46
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_01",
+              "kg": 10.0,
+              "distance_km": 13.22
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_04",
+              "kg": 150.0,
+              "distance_km": 25.46
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_02",
+              "kg": 5.0,
+              "distance_km": 9.09
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_03",
+              "kg": 105.0,
+              "distance_km": 0.71
+            }
+          ]
+        },
+        "delta_shipped_kg": 0.0,
+        "delta_uwdm": 0.0
+      },
+      "rain_friction_evaluated_separately": {
+        "nominal_friction_1_00": {
+          "solver_objective": 11288.2132,
+          "evaluation": {
+            "total_shipped_kg": 535.0,
+            "total_unmet_demand_kg": 35.0,
+            "perishable_shipped_kg": 425.0,
+            "shelf_stable_shipped_kg": 110.0,
+            "urgency_weighted_delivered_mass": 454.1667,
+            "average_distance_km": 9.8,
+            "num_active_shipments": 8
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_01",
+              "kg": 35.0,
+              "distance_km": 4.85
+            },
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_02",
+              "kg": 145.0,
+              "distance_km": 5.64
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_01",
+              "kg": 75.0,
+              "distance_km": 0.41
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_04",
+              "kg": 10.0,
+              "distance_km": 15.46
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_01",
+              "kg": 10.0,
+              "distance_km": 13.22
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_04",
+              "kg": 150.0,
+              "distance_km": 25.46
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_02",
+              "kg": 5.0,
+              "distance_km": 9.09
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_03",
+              "kg": 105.0,
+              "distance_km": 0.71
+            }
+          ]
+        },
+        "monsoon_friction_1_54": {
+          "solver_objective": 11005.8591,
+          "evaluation": {
+            "total_shipped_kg": 535.0,
+            "total_unmet_demand_kg": 35.0,
+            "perishable_shipped_kg": 425.0,
+            "shelf_stable_shipped_kg": 110.0,
+            "urgency_weighted_delivered_mass": 454.1667,
+            "average_distance_km": 9.59,
+            "num_active_shipments": 7
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_01",
+              "kg": 30.0,
+              "distance_km": 4.85
+            },
+            {
+              "source": "SRC_PUN_01",
+              "ngo": "NGO_PUN_02",
+              "kg": 150.0,
+              "distance_km": 5.64
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_01",
+              "kg": 80.0,
+              "distance_km": 0.41
+            },
+            {
+              "source": "SRC_PUN_02",
+              "ngo": "NGO_PUN_04",
+              "kg": 5.0,
+              "distance_km": 15.46
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_01",
+              "kg": 10.0,
+              "distance_km": 13.22
+            },
+            {
+              "source": "SRC_PUN_03",
+              "ngo": "NGO_PUN_04",
+              "kg": 150.0,
+              "distance_km": 25.46
+            },
+            {
+              "source": "SRC_PUN_04",
+              "ngo": "NGO_PUN_03",
+              "kg": 110.0,
+              "distance_km": 0.71
+            }
+          ]
+        }
+      }
+    },
+    "capacity_bottleneck": {
+      "instance_path": "data/instance_bottleneck.json",
+      "raw_file_sha256": "2c6e3662db0c4b1d1646c0b12c938b0324c9c9329c4d42b99debd598610c4017",
+      "canonical_json_sha256": "9e2046c65ae68378f2013de06e6089cd498440dd3a678f0b896202538b20d800",
+      "methodology_classification": "Constructed prioritization example (illustrates algorithmic re-prioritization under thermal decay; does NOT represent measured food-waste reduction)",
+      "weather_parameters": {
+        "temperature_c": 38.5,
+        "spoilage_multiplier": 2.0125,
+        "transit_delay_multiplier": 1.0
+      },
+      "metrics_summary": {
+        "allocated_mass_fixed_policy_kg": 100.0,
+        "allocated_mass_weather_aware_policy_kg": 100.0,
+        "cooked_meals_shipped_fixed_policy_kg": 0.0,
+        "cooked_meals_shipped_weather_aware_kg": 100.0,
+        "cooked_meals_increase_kg": 100.0,
+        "uwdm_fixed_policy": 10.0,
+        "uwdm_weather_aware_policy": 81.3665,
+        "uwdm_increase": 71.3665,
+        "distance_km_fixed_policy": 0.69,
+        "distance_km_weather_aware_policy": 30.58,
+        "distance_increase_km": 29.89
+      },
+      "urgency_comparison_friction_fixed": {
+        "actual_weather": {
+          "temperature_c": 38.5,
+          "rainfall_mm": 0.0,
+          "humidity_pct": 35.0,
+          "spoilage_multiplier": 2.0125,
+          "transit_delay_multiplier": 1.0
+        },
+        "policy_fixed_urgency": {
+          "solver_objective": 1043.1044,
+          "evaluation_under_actual_heat": {
+            "total_shipped_kg": 100.0,
+            "total_unmet_demand_kg": 0.0,
+            "perishable_shipped_kg": 0.0,
+            "shelf_stable_shipped_kg": 100.0,
+            "urgency_weighted_delivered_mass": 10.0,
+            "average_distance_km": 0.69,
+            "num_active_shipments": 1
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_STABLE",
+              "ngo": "NGO_BOTTLENECK",
+              "kg": 100.0,
+              "distance_km": 0.69
+            }
+          ]
+        },
+        "policy_weather_aware_urgency": {
+          "solver_objective": 1101.0007,
+          "evaluation_under_actual_heat": {
+            "total_shipped_kg": 100.0,
+            "total_unmet_demand_kg": 0.0,
+            "perishable_shipped_kg": 100.0,
+            "shelf_stable_shipped_kg": 0.0,
+            "urgency_weighted_delivered_mass": 81.3665,
+            "average_distance_km": 30.58,
+            "num_active_shipments": 1
+          },
+          "allocation_vector": [
+            {
+              "source": "SRC_PERISHABLE",
+              "ngo": "NGO_BOTTLENECK",
+              "kg": 100.0,
+              "distance_km": 30.58
+            }
+          ]
+        },
+        "delta_perishable_kg": 100.0,
+        "delta_uwdm": 71.3665
+      }
+    }
+  },
+  "classical_lp_scaling": [
+    {
+      "label": "4x4",
+      "n_sources": 4,
+      "n_ngos": 4,
+      "cartesian_pairs": 16,
+      "compatible_variables_count": 15,
+      "is_frozen_input": true,
+      "raw_file_sha256": "fa1fa153061c72b819cc0f518f37a2dd9921b2fc74b95b0cc45c63c793b56edb",
+      "canonical_json_sha256": "7d2033516a46c91c8310e4fd29fc79bad4d14192754be157598b1b32b199b25f",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 0.121498,
+      "runtime_std_sec": 0.085132,
+      "runtime_median_sec": 0.109868,
+      "runtime_min_sec": 0.029573,
+      "runtime_max_sec": 0.284844,
+      "objective_mean": 11432.7417,
+      "total_shipped_mean_kg": 535.0,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.144237,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.036778,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.029573,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.216869,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.284844,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.054062,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.059293,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.145428,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.0755,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 11432.7417,
+          "total_shipped_kg": 535.0,
+          "num_shipments": 8,
+          "runtime_sec": 0.168391,
+          "is_valid": true
+        }
+      ]
+    },
+    {
+      "label": "8x8",
+      "n_sources": 8,
+      "n_ngos": 8,
+      "cartesian_pairs": 64,
+      "compatible_variables_count": 54,
+      "is_frozen_input": false,
+      "raw_file_sha256": "261f479e18aa0010c677e5e2cad89b16de2429d01e8f517a47375ab6d1a80e0b",
+      "canonical_json_sha256": "7550012b453bb0d135dcf2e671cc363b6d2da9ea0a442aba7fb922f263736dc6",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 0.183205,
+      "runtime_std_sec": 0.096709,
+      "runtime_median_sec": 0.195232,
+      "runtime_min_sec": 0.061303,
+      "runtime_max_sec": 0.379174,
+      "objective_mean": 20564.1787,
+      "total_shipped_mean_kg": 990.0,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.212564,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.064017,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.211838,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.193133,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.077513,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.194797,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.061303,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.242049,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.379174,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 20564.1787,
+          "total_shipped_kg": 990.0,
+          "num_shipments": 13,
+          "runtime_sec": 0.195667,
+          "is_valid": true
+        }
+      ]
+    },
+    {
+      "label": "16x16",
+      "n_sources": 16,
+      "n_ngos": 16,
+      "cartesian_pairs": 256,
+      "compatible_variables_count": 202,
+      "is_frozen_input": false,
+      "raw_file_sha256": "dedb53cb1d2d50ed398308b34bcf1ff8acd6adbf3b35626835b480a04dc01098",
+      "canonical_json_sha256": "f642e2098e820b55b7337d168ea0cb6bd8e697926f889a3b46f71a10a6dfb03c",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 0.236646,
+      "runtime_std_sec": 0.087711,
+      "runtime_median_sec": 0.223733,
+      "runtime_min_sec": 0.111963,
+      "runtime_max_sec": 0.419944,
+      "objective_mean": 37231.3377,
+      "total_shipped_mean_kg": 1945.0,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.16046,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.206992,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.19205,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.181523,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.111963,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.306127,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.240473,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.293839,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.253087,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 37231.3377,
+          "total_shipped_kg": 1945.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.419944,
+          "is_valid": true
+        }
+      ]
+    },
+    {
+      "label": "25x15",
+      "n_sources": 25,
+      "n_ngos": 15,
+      "cartesian_pairs": 375,
+      "compatible_variables_count": 285,
+      "is_frozen_input": false,
+      "raw_file_sha256": "ea77534477a3435cd7723bbb87ca57cfdf41e2d4859acc0a4bd75985ccbf8d33",
+      "canonical_json_sha256": "cefefe7771fe1666646d30866543baaaee3d6a68b929dbbbd7141bc73f158a79",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 0.225678,
+      "runtime_std_sec": 0.086995,
+      "runtime_median_sec": 0.214804,
+      "runtime_min_sec": 0.106902,
+      "runtime_max_sec": 0.366727,
+      "objective_mean": 37699.0308,
+      "total_shipped_mean_kg": 1820.0,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.261775,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.216256,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.187437,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.111146,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.243322,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.355006,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.106902,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.366727,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.194854,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 37699.0308,
+          "total_shipped_kg": 1820.0,
+          "num_shipments": 30,
+          "runtime_sec": 0.213352,
+          "is_valid": true
+        }
+      ]
+    },
+    {
+      "label": "50x30",
+      "n_sources": 50,
+      "n_ngos": 30,
+      "cartesian_pairs": 1500,
+      "compatible_variables_count": 1103,
+      "is_frozen_input": false,
+      "raw_file_sha256": "67e29cb56190079a26aa9010cd0e7fd60bb56acd7146635c5a727c8f40d0033c",
+      "canonical_json_sha256": "2797c5857cd200063b265b1280aafb68a53e92fdc24f098c44feb03cce6e8891",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 0.603884,
+      "runtime_std_sec": 0.323444,
+      "runtime_median_sec": 0.523234,
+      "runtime_min_sec": 0.295606,
+      "runtime_max_sec": 1.309159,
+      "objective_mean": 62385.5062,
+      "total_shipped_mean_kg": 3221.5,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.406495,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.323519,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.399691,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 1.309159,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.81028,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.662603,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.862546,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.639974,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.295606,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 62385.5062,
+          "total_shipped_kg": 3221.5,
+          "num_shipments": 57,
+          "runtime_sec": 0.328967,
+          "is_valid": true
+        }
+      ]
+    },
+    {
+      "label": "100x50",
+      "n_sources": 100,
+      "n_ngos": 50,
+      "cartesian_pairs": 5000,
+      "compatible_variables_count": 3471,
+      "is_frozen_input": false,
+      "raw_file_sha256": "83d537e76ae8fb7ee8e7b6e7441c8aa62c7f46aa88b511c6fc43d46c5dd5ac68",
+      "canonical_json_sha256": "b87b87871069a395a43462f7e5e09cc9b613b92b163c96ee67311ef18cd17d1d",
+      "status_distribution": {
+        "Optimal": 10
+      },
+      "runtime_mean_sec": 1.048182,
+      "runtime_std_sec": 0.433992,
+      "runtime_median_sec": 0.859421,
+      "runtime_min_sec": 0.655497,
+      "runtime_max_sec": 2.095522,
+      "objective_mean": 101073.0709,
+      "total_shipped_mean_kg": 5292.8,
+      "repetitions": [
+        {
+          "repetition": 0,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.74684,
+          "is_valid": true
+        },
+        {
+          "repetition": 1,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.822955,
+          "is_valid": true
+        },
+        {
+          "repetition": 2,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.655497,
+          "is_valid": true
+        },
+        {
+          "repetition": 3,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 1.026181,
+          "is_valid": true
+        },
+        {
+          "repetition": 4,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 2.095522,
+          "is_valid": true
+        },
+        {
+          "repetition": 5,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 1.463579,
+          "is_valid": true
+        },
+        {
+          "repetition": 6,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.823106,
+          "is_valid": true
+        },
+        {
+          "repetition": 7,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.88121,
+          "is_valid": true
+        },
+        {
+          "repetition": 8,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 0.837633,
+          "is_valid": true
+        },
+        {
+          "repetition": 9,
+          "status": "Optimal",
+          "objective_value": 101073.0709,
+          "total_shipped_kg": 5292.8,
+          "num_shipments": 96,
+          "runtime_sec": 1.129296,
+          "is_valid": true
+        }
+      ]
+    }
+  ],
+  "shared_capacity_binary_evaluation": [
+    {
+      "instance_name": "4x4 Canonical Instance",
+      "instance_sha256": "7d2033516a46c91c8310e4fd29fc79bad4d14192754be157598b1b32b199b25f",
+      "n_sources": 4,
+      "n_ngos": 4,
+      "baseline_separable": {
+        "objective_value": 102.4978,
+        "runtime_sec": 0.000151,
+        "n_assignments": 4,
+        "total_shipped_kg": 535.0,
+        "overload_excess_kg": 315.0,
+        "overloaded_ngos_count": 1,
+        "overloaded_ngos": [
+          {
+            "ngo_id": "NGO_PUN_01",
+            "received_kg": 535.0,
+            "capacity_kg": 220.0,
+            "excess_kg": 315.0
+          }
+        ],
+        "is_capacity_feasible": false
+      },
+      "capacity_constrained": {
+        "objective_value": 101.1951,
+        "runtime_sec": 0.0554,
+        "n_assignments": 4,
+        "total_shipped_kg": 535.0,
+        "overload_excess_kg": 0.0,
+        "overloaded_ngos_count": 0,
+        "is_capacity_feasible": true
+      },
+      "objective_gap": 1.3027,
+      "storage_protection_gain_kg": 315.0
+    },
+    {
+      "instance_name": "6x4 Capacity-Binding Instance",
+      "instance_sha256": "bd53c9c2884673367395d3c7fae4ca8486ed360b92ee7f775eb55275483c64c7",
+      "n_sources": 6,
+      "n_ngos": 4,
+      "baseline_separable": {
+        "objective_value": 156.6214,
+        "runtime_sec": 0.000155,
+        "n_assignments": 6,
+        "total_shipped_kg": 905.0,
+        "overload_excess_kg": 555.0,
+        "overloaded_ngos_count": 1,
+        "overloaded_ngos": [
+          {
+            "ngo_id": "NGO_PUN_01",
+            "received_kg": 775.0,
+            "capacity_kg": 220.0,
+            "excess_kg": 555.0
+          }
+        ],
+        "is_capacity_feasible": false
+      },
+      "capacity_constrained": {
+        "objective_value": 129.9992,
+        "runtime_sec": 0.1889,
+        "n_assignments": 5,
+        "total_shipped_kg": 795.0,
+        "overload_excess_kg": 0.0,
+        "overloaded_ngos_count": 0,
+        "is_capacity_feasible": true
+      },
+      "objective_gap": 26.6222,
+      "storage_protection_gain_kg": 555.0
+    },
+    {
+      "instance_name": "8x6 Capacity-Binding Instance",
+      "instance_sha256": "da148680e8a1069dc0182bb37ee9f5aad7c774f2fd6e1e4221be222e7c7eefc8",
+      "n_sources": 8,
+      "n_ngos": 6,
+      "baseline_separable": {
+        "objective_value": 210.6669,
+        "runtime_sec": 0.000152,
+        "n_assignments": 8,
+        "total_shipped_kg": 1175.0,
+        "overload_excess_kg": 705.0,
+        "overloaded_ngos_count": 2,
+        "overloaded_ngos": [
+          {
+            "ngo_id": "NGO_PUN_01",
+            "received_kg": 850.0,
+            "capacity_kg": 220.0,
+            "excess_kg": 630.0
+          },
+          {
+            "ngo_id": "NGO_PUN_02",
+            "received_kg": 325.0,
+            "capacity_kg": 250.0,
+            "excess_kg": 75.0
+          }
+        ],
+        "is_capacity_feasible": false
+      },
+      "capacity_constrained": {
+        "objective_value": 178.3745,
+        "runtime_sec": 0.2011,
+        "n_assignments": 7,
+        "total_shipped_kg": 1100.0,
+        "overload_excess_kg": 0.0,
+        "overloaded_ngos_count": 0,
+        "is_capacity_feasible": true
+      },
+      "objective_gap": 32.2924,
+      "storage_protection_gain_kg": 705.0
+    }
+  ]
+}

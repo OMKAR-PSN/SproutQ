@@ -416,6 +416,9 @@ def fetch_live_weather(
                         pressure_hpa=pressure
                     )
                     
+                    impact["observed_at"] = data.get("dt")
+                    impact["age_seconds"] = max(0, time.time() - data["dt"]) if data.get("dt") else None
+                    impact["stale"] = not data.get("dt") or time.time() - data["dt"] > 1800
                     impact["source"] = "live_openweathermap"
                     impact["source_label"] = "Live OpenWeatherMap API"
                     impact["city"] = data.get("name", city.title())
@@ -471,8 +474,11 @@ def fetch_live_weather(
         pressure_hpa=pressure
     )
     
-    impact["source"] = "live_pune_diurnal_feed"
-    impact["source_label"] = "Pune Real-Time Diurnal Sensor Model"
+    impact["observed_at"] = None
+    impact["generated_at"] = time.time()
+    impact["age_seconds"] = None
+    impact["source"] = "synthetic_diurnal_fallback"
+    impact["source_label"] = "Synthetic diurnal fallback (not observed weather)"
     impact["city"] = city.title()
     impact["lat"] = target_lat
     impact["lon"] = target_lon

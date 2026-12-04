@@ -1,0 +1,5 @@
+{
+  "ok": false,
+  "url": "https://api.us.socrata.com/api/catalog/v1?q=%22food+pantry%22+OR+%22emergency+food%22+OR+%22food+rescue%22+OR+%22food+bank%22&only=datasets&limit=30",
+  "error": "URLError: <urlopen error [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions>"
+}

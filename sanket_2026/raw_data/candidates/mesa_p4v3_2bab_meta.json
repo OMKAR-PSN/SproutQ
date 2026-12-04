@@ -1,0 +1,986 @@
+{
+  "id" : "p4v3-2bab",
+  "name" : "Feeding Mesa - United Food Bank Distribution",
+  "assetType" : "dataset",
+  "attribution" : "Parks, Recreation and Community Facilities",
+  "averageRating" : 0,
+  "category" : "Mesa CARES",
+  "createdAt" : 1594248516,
+  "description" : "Information about meals distributed at food distribution events at the Mesa Convention Center in partnership with United Food Bank, as part of the Mesa Cares Feeding Mesa Program. More information about Feeding Mesa program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mesa. This dataset is used to source the Feeding Mesa - Pounds of Food Distributed dataset (https://citydata.mesaaz.gov/Mesa-CARES/Feeding-Mesa-Pounds-of-Food-Distributed/dukk-kkwn). Information about meals distributed at food distribution events at the Mesa Convention Center in partnership with United Food Bank, as part of the Mesa Cares Feeding Mesa Program. More information about Feeding Mesa program is available at https://www.mesaaz.gov/government/mesa-cares/feeding-mes",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 115,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 35060041,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1598481784,
+  "publicationGroup" : 17311984,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1626277452,
+  "tableId" : 17488888,
+  "totalTimesRated" : 0,
+  "viewCount" : 434,
+  "viewLastModified" : 1713286193,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1600959502,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 2727453,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1600959502,
+    "targetAudience" : "public",
+    "workflowId" : 514,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1600959502,
+      "failureCount" : 0,
+      "startedAt" : 1600959502,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "nr65-e9cs",
+      "displayName" : "Evan Allred"
+    }
+  }, {
+    "state" : "submittable",
+    "submissionObject" : "internal_audience_request",
+    "submissionOutcome" : "change_audience",
+    "targetAudience" : "internal",
+    "workflowId" : 4612,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 490939522,
+    "name" : "Row ID",
+    "dataTypeName" : "text",
+    "description" : "Unique row identifier",
+    "fieldName" : "row_id",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 111673326,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "9",
+      "null" : "0",
+      "top" : [ {
+        "item" : "8",
+        "count" : "1"
+      }, {
+        "item" : "12",
+        "count" : "1"
+      }, {
+        "item" : "10",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      }, {
+        "item" : "13",
+        "count" : "1"
+      }, {
+        "item" : "47",
+        "count" : "1"
+      }, {
+        "item" : "28",
+        "count" : "1"
+      }, {
+        "item" : "15",
+        "count" : "1"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      }, {
+        "item" : "40",
+        "count" : "1"
+      }, {
+        "item" : "39",
+        "count" : "1"
+      }, {
+        "item" : "19",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      }, {
+        "item" : "20",
+        "count" : "1"
+      }, {
+        "item" : "25",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "44",
+        "count" : "1"
+      }, {
+        "item" : "34",
+        "count" : "1"
+      }, {
+        "item" : "6",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "48",
+      "cardinality" : "48"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939523,
+    "name" : "Week Beginning Year",
+    "dataTypeName" : "text",
+    "description" : "Year of the week of distribution",
+    "fieldName" : "week_beginning_year",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 107908203,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "2021",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020",
+        "count" : "47"
+      }, {
+        "item" : "2021",
+        "count" : "1"
+      } ],
+      "smallest" : "2020",
+      "count" : "48",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939524,
+    "name" : "Week Beginning Month",
+    "dataTypeName" : "text",
+    "description" : "Month name of the week of distribution",
+    "fieldName" : "week_beginning_month",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 107805150,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "September",
+      "null" : "0",
+      "top" : [ {
+        "item" : "June",
+        "count" : "9"
+      }, {
+        "item" : "May",
+        "count" : "8"
+      }, {
+        "item" : "August",
+        "count" : "5"
+      }, {
+        "item" : "November",
+        "count" : "5"
+      }, {
+        "item" : "September",
+        "count" : "4"
+      }, {
+        "item" : "April",
+        "count" : "4"
+      }, {
+        "item" : "July",
+        "count" : "4"
+      }, {
+        "item" : "October",
+        "count" : "4"
+      }, {
+        "item" : "December",
+        "count" : "2"
+      }, {
+        "item" : "March",
+        "count" : "2"
+      }, {
+        "item" : "January",
+        "count" : "1"
+      } ],
+      "smallest" : "April",
+      "count" : "48",
+      "cardinality" : "11"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939525,
+    "name" : "Week Beginning Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "First Monday of the week of distribution",
+    "fieldName" : "week_beginning_date",
+    "position" : 4,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 107805148,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "2021-01-04T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020-06-01T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-05-11T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-06-08T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-05-18T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-05-04T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-06-22T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-06-15T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-05-25T00:00:00.000",
+        "count" : "2"
+      }, {
+        "item" : "2020-07-06T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-03-23T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-08-24T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-09-14T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-04-20T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-06-29T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-10-12T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-11-09T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-07-27T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-12-07T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-09-21T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-04-06T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2020-03-23T00:00:00.000",
+      "count" : "48",
+      "cardinality" : "40"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 490939526,
+    "name" : "Year",
+    "dataTypeName" : "text",
+    "description" : "Year of distribution",
+    "fieldName" : "year",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 107908204,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "2021",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020",
+        "count" : "47"
+      }, {
+        "item" : "2021",
+        "count" : "1"
+      } ],
+      "smallest" : "2020",
+      "count" : "48",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939527,
+    "name" : "Month",
+    "dataTypeName" : "text",
+    "description" : "Month name of distribution",
+    "fieldName" : "month",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 107805152,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "September",
+      "null" : "0",
+      "top" : [ {
+        "item" : "May",
+        "count" : "9"
+      }, {
+        "item" : "June",
+        "count" : "8"
+      }, {
+        "item" : "July",
+        "count" : "5"
+      }, {
+        "item" : "October",
+        "count" : "5"
+      }, {
+        "item" : "April",
+        "count" : "4"
+      }, {
+        "item" : "August",
+        "count" : "4"
+      }, {
+        "item" : "September",
+        "count" : "4"
+      }, {
+        "item" : "November",
+        "count" : "4"
+      }, {
+        "item" : "December",
+        "count" : "3"
+      }, {
+        "item" : "January",
+        "count" : "1"
+      }, {
+        "item" : "March",
+        "count" : "1"
+      } ],
+      "smallest" : "April",
+      "count" : "48",
+      "cardinality" : "11"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939528,
+    "name" : "Date",
+    "dataTypeName" : "calendar_date",
+    "description" : "Date of distribution",
+    "fieldName" : "date",
+    "position" : 7,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 107805147,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "2021-01-08T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2020-06-17T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-06-03T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-12-11T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-11-06T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-05-09T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-09-11T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-10-30T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-10-16T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-07-24T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-04-24T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-05-22T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-08-21T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-06-12T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-11-27T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-05-29T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-05-15T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-10-23T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-06-19T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-04-03T00:00:00.000",
+        "count" : "1"
+      }, {
+        "item" : "2020-06-24T00:00:00.000",
+        "count" : "1"
+      } ],
+      "smallest" : "2020-03-27T00:00:00.000",
+      "count" : "48",
+      "cardinality" : "48"
+    },
+    "format" : {
+      "view" : "date"
+    }
+  }, {
+    "id" : 490939535,
+    "name" : "Total Households",
+    "dataTypeName" : "number",
+    "description" : "Number of households receiving food",
+    "fieldName" : "total_households",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 113391801,
+    "cachedContents" : {
+      "non_null" : "47",
+      "largest" : "2778",
+      "null" : "1",
+      "top" : [ {
+        "item" : "1523",
+        "count" : "1"
+      }, {
+        "item" : "1659",
+        "count" : "1"
+      }, {
+        "item" : "939",
+        "count" : "1"
+      }, {
+        "item" : "2203",
+        "count" : "1"
+      }, {
+        "item" : "1375",
+        "count" : "1"
+      }, {
+        "item" : "1585",
+        "count" : "1"
+      }, {
+        "item" : "0",
+        "count" : "1"
+      }, {
+        "item" : "2778",
+        "count" : "1"
+      }, {
+        "item" : "1356",
+        "count" : "1"
+      }, {
+        "item" : "1692",
+        "count" : "1"
+      }, {
+        "item" : "966",
+        "count" : "1"
+      }, {
+        "item" : "670",
+        "count" : "1"
+      }, {
+        "item" : "1536",
+        "count" : "1"
+      }, {
+        "item" : "834",
+        "count" : "1"
+      }, {
+        "item" : "1522",
+        "count" : "1"
+      }, {
+        "item" : "1463",
+        "count" : "1"
+      }, {
+        "item" : "974",
+        "count" : "1"
+      }, {
+        "item" : "955",
+        "count" : "1"
+      }, {
+        "item" : "1487",
+        "count" : "1"
+      }, {
+        "item" : "1427",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "47"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939530,
+    "name" : "Individuals",
+    "dataTypeName" : "number",
+    "description" : "Number of individuals in each household receiving food",
+    "fieldName" : "individuals",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 107805154,
+    "cachedContents" : {
+      "non_null" : "47",
+      "largest" : "11567",
+      "null" : "1",
+      "top" : [ {
+        "item" : "5779",
+        "count" : "2"
+      }, {
+        "item" : "8912",
+        "count" : "1"
+      }, {
+        "item" : "3260",
+        "count" : "1"
+      }, {
+        "item" : "9296",
+        "count" : "1"
+      }, {
+        "item" : "7469",
+        "count" : "1"
+      }, {
+        "item" : "11567",
+        "count" : "1"
+      }, {
+        "item" : "0",
+        "count" : "1"
+      }, {
+        "item" : "3773",
+        "count" : "1"
+      }, {
+        "item" : "5900",
+        "count" : "1"
+      }, {
+        "item" : "3857",
+        "count" : "1"
+      }, {
+        "item" : "6309",
+        "count" : "1"
+      }, {
+        "item" : "6803",
+        "count" : "1"
+      }, {
+        "item" : "6590",
+        "count" : "1"
+      }, {
+        "item" : "2780",
+        "count" : "1"
+      }, {
+        "item" : "5886",
+        "count" : "1"
+      }, {
+        "item" : "9888",
+        "count" : "1"
+      }, {
+        "item" : "5232",
+        "count" : "1"
+      }, {
+        "item" : "3731",
+        "count" : "1"
+      }, {
+        "item" : "3476",
+        "count" : "1"
+      }, {
+        "item" : "3848",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "46"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939531,
+    "name" : "Pounds",
+    "dataTypeName" : "number",
+    "description" : "Pounds of food distributed in partnership with United Food Bank at the Mesa Convention Center",
+    "fieldName" : "pounds",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 107805155,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "332098",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2"
+      }, {
+        "item" : "117623",
+        "count" : "1"
+      }, {
+        "item" : "100272",
+        "count" : "1"
+      }, {
+        "item" : "120198",
+        "count" : "1"
+      }, {
+        "item" : "35510",
+        "count" : "1"
+      }, {
+        "item" : "72126",
+        "count" : "1"
+      }, {
+        "item" : "108493",
+        "count" : "1"
+      }, {
+        "item" : "85386",
+        "count" : "1"
+      }, {
+        "item" : "112968",
+        "count" : "1"
+      }, {
+        "item" : "112240",
+        "count" : "1"
+      }, {
+        "item" : "83714",
+        "count" : "1"
+      }, {
+        "item" : "58630",
+        "count" : "1"
+      }, {
+        "item" : "46950",
+        "count" : "1"
+      }, {
+        "item" : "35904",
+        "count" : "1"
+      }, {
+        "item" : "109203",
+        "count" : "1"
+      }, {
+        "item" : "244464",
+        "count" : "1"
+      }, {
+        "item" : "60967",
+        "count" : "1"
+      }, {
+        "item" : "137854",
+        "count" : "1"
+      }, {
+        "item" : "27438",
+        "count" : "1"
+      }, {
+        "item" : "100842",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "47"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939532,
+    "name" : "Pounds per Household",
+    "dataTypeName" : "number",
+    "description" : "Pounds of food distributed to each household in partnership with United Food Bank at the Mesa Convention Center",
+    "fieldName" : "pounds_per_household",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 107805156,
+    "cachedContents" : {
+      "non_null" : "47",
+      "largest" : "136",
+      "null" : "1",
+      "top" : [ {
+        "item" : "42",
+        "count" : "3"
+      }, {
+        "item" : "79",
+        "count" : "3"
+      }, {
+        "item" : "58",
+        "count" : "3"
+      }, {
+        "item" : "78",
+        "count" : "3"
+      }, {
+        "item" : "55",
+        "count" : "2"
+      }, {
+        "item" : "37",
+        "count" : "2"
+      }, {
+        "item" : "82",
+        "count" : "2"
+      }, {
+        "item" : "67",
+        "count" : "2"
+      }, {
+        "item" : "50",
+        "count" : "2"
+      }, {
+        "item" : "53",
+        "count" : "2"
+      }, {
+        "item" : "54",
+        "count" : "1"
+      }, {
+        "item" : "63",
+        "count" : "1"
+      }, {
+        "item" : "0",
+        "count" : "1"
+      }, {
+        "item" : "90",
+        "count" : "1"
+      }, {
+        "item" : "68",
+        "count" : "1"
+      }, {
+        "item" : "88",
+        "count" : "1"
+      }, {
+        "item" : "75",
+        "count" : "1"
+      }, {
+        "item" : "102",
+        "count" : "1"
+      }, {
+        "item" : "25",
+        "count" : "1"
+      }, {
+        "item" : "41",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "33"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939533,
+    "name" : "Mesa Households",
+    "dataTypeName" : "number",
+    "description" : "Number of households receiving food that are Mesa residents",
+    "fieldName" : "mesa_households",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 107805157,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "1760.46",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2"
+      }, {
+        "item" : "711.02",
+        "count" : "1"
+      }, {
+        "item" : "475.7",
+        "count" : "1"
+      }, {
+        "item" : "1269",
+        "count" : "1"
+      }, {
+        "item" : "1760.46",
+        "count" : "1"
+      }, {
+        "item" : "1058.75",
+        "count" : "1"
+      }, {
+        "item" : "1040.9",
+        "count" : "1"
+      }, {
+        "item" : "1750.14",
+        "count" : "1"
+      }, {
+        "item" : "674.25",
+        "count" : "1"
+      }, {
+        "item" : "1166.2",
+        "count" : "1"
+      }, {
+        "item" : "1187.25",
+        "count" : "1"
+      }, {
+        "item" : "668.5",
+        "count" : "1"
+      }, {
+        "item" : "1630.22",
+        "count" : "1"
+      }, {
+        "item" : "657.3",
+        "count" : "1"
+      }, {
+        "item" : "1119.09",
+        "count" : "1"
+      }, {
+        "item" : "732.27",
+        "count" : "1"
+      }, {
+        "item" : "728.28",
+        "count" : "1"
+      }, {
+        "item" : "659.2",
+        "count" : "1"
+      }, {
+        "item" : "529.1",
+        "count" : "1"
+      }, {
+        "item" : "1244.25",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "47"
+    },
+    "format" : { }
+  }, {
+    "id" : 490939534,
+    "name" : "Meals",
+    "dataTypeName" : "number",
+    "description" : "Number of meals distributed (1.2 lbs of food = 1 meal)",
+    "fieldName" : "meals",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 107805158,
+    "cachedContents" : {
+      "non_null" : "48",
+      "largest" : "276748.33",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "2"
+      }, {
+        "item" : "53283.33",
+        "count" : "1"
+      }, {
+        "item" : "110358.33",
+        "count" : "1"
+      }, {
+        "item" : "78225",
+        "count" : "1"
+      }, {
+        "item" : "106365",
+        "count" : "1"
+      }, {
+        "item" : "114878.33",
+        "count" : "1"
+      }, {
+        "item" : "50805.83",
+        "count" : "1"
+      }, {
+        "item" : "29920",
+        "count" : "1"
+      }, {
+        "item" : "203720",
+        "count" : "1"
+      }, {
+        "item" : "60105.03",
+        "count" : "1"
+      }, {
+        "item" : "90410.83",
+        "count" : "1"
+      }, {
+        "item" : "103157.5",
+        "count" : "1"
+      }, {
+        "item" : "42917.5",
+        "count" : "1"
+      }, {
+        "item" : "38328.33",
+        "count" : "1"
+      }, {
+        "item" : "29591.67",
+        "count" : "1"
+      }, {
+        "item" : "39125",
+        "count" : "1"
+      }, {
+        "item" : "54660.83",
+        "count" : "1"
+      }, {
+        "item" : "69313.33",
+        "count" : "1"
+      }, {
+        "item" : "98019.25",
+        "count" : "1"
+      }, {
+        "item" : "56040.83",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "48",
+      "cardinality" : "47"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "Data Quality" : {
+        "Max Expected Data Age" : "0"
+      },
+      "Terms of Use" : {
+        "Terms of Use" : "https://data.mesaaz.gov/stories/s/2dcd-j2nx/"
+      },
+      "Frequency" : {
+        "Publishing" : "Daily",
+        "Data Change" : "Daily",
+        "Scheduled Data Update" : "Daily  at 8:44:00 AM on day(s): Every day"
+      },
+      "Public Access" : {
+        "Public Access Level" : "Public"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "pxyu-mdaq",
+    "displayName" : "City of Mesa",
+    "profileImageUrlLarge" : "/api/users/pxyu-mdaq/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/pxyu-mdaq/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/pxyu-mdaq/profile_images/TINY",
+    "screenName" : "City of Mesa",
+    "type" : "interactive"
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "pxyu-mdaq",
+    "displayName" : "City of Mesa",
+    "profileImageUrlLarge" : "/api/users/pxyu-mdaq/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/pxyu-mdaq/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/pxyu-mdaq/profile_images/TINY",
+    "screenName" : "City of Mesa",
+    "type" : "interactive"
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

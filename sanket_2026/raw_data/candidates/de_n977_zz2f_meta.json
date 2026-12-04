@@ -1,0 +1,1162 @@
+{
+  "id" : "n977-zz2f",
+  "name" : "Food Bank of Delaware Meal Gaps",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "createdAt" : 1756224519,
+  "description" : "As part of the 2023 release, Map the Meal Gap includes food insecurity estimates disaggregated by race and ethnicity for some groups: people who identified themselves as Black (all ethnicities), Latino or Hispanic (all races), and white non-Hispanic in the federal data used in the study. Due to constraints with the available federal data, we assumed that the race or ethnicity of the household respondent matched the race/ethnicity of all household members when calculating these numbers. We have included these estimates to illuminate further the relationship that food insecurity has to racism and structural oppression, and we believe developing effective strategies to reach people at risk of hunger requires access to the numbers that reflect the experiences of specific populations.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 26,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41550855,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1756224521,
+  "publicationGroup" : 20033107,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1756224524,
+  "rowsUpdatedBy" : "2cg8-ezyw",
+  "tableId" : 20033107,
+  "totalTimesRated" : 0,
+  "viewCount" : 428,
+  "viewLastModified" : 1791987692,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1756224522,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7053586,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1756224522,
+    "targetAudience" : "public",
+    "workflowId" : 627,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1756224522,
+      "failureCount" : 0,
+      "startedAt" : 1756224522,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "2cg8-ezyw",
+      "displayName" : "Delaware FirstMap"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 616381362,
+    "name" : "the_geom",
+    "dataTypeName" : "multipolygon",
+    "fieldName" : "the_geom",
+    "position" : 1,
+    "renderTypeName" : "multipolygon",
+    "tableColumnId" : 161107169,
+    "format" : { }
+  }, {
+    "id" : 616381363,
+    "name" : "OBJECTID",
+    "dataTypeName" : "number",
+    "fieldName" : "objectid",
+    "position" : 2,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107170,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "3",
+        "count" : "1"
+      }, {
+        "item" : "14",
+        "count" : "1"
+      }, {
+        "item" : "74",
+        "count" : "1"
+      }, {
+        "item" : "91",
+        "count" : "1"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "52",
+        "count" : "1"
+      }, {
+        "item" : "77",
+        "count" : "1"
+      }, {
+        "item" : "37",
+        "count" : "1"
+      }, {
+        "item" : "82",
+        "count" : "1"
+      }, {
+        "item" : "84",
+        "count" : "1"
+      }, {
+        "item" : "92",
+        "count" : "1"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "21",
+        "count" : "1"
+      }, {
+        "item" : "60",
+        "count" : "1"
+      }, {
+        "item" : "31",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      }, {
+        "item" : "26",
+        "count" : "1"
+      }, {
+        "item" : "24",
+        "count" : "1"
+      }, {
+        "item" : "47",
+        "count" : "1"
+      } ],
+      "smallest" : "1",
+      "count" : "100",
+      "cardinality" : "100"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381364,
+    "name" : "Geography",
+    "dataTypeName" : "text",
+    "fieldName" : "geography",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107171,
+    "cachedContents" : {
+      "non_null" : "81",
+      "largest" : "ZCTA5 19980",
+      "null" : "19",
+      "top" : [ {
+        "item" : "ZCTA5 19977",
+        "count" : "4"
+      }, {
+        "item" : "ZCTA5 19706",
+        "count" : "3"
+      }, {
+        "item" : "ZCTA5 19945",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19939",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19904",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19971",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19941",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19975",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19709",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19720",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19958",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19901",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19801",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19966",
+        "count" : "2"
+      }, {
+        "item" : "ZCTA5 19805",
+        "count" : "1"
+      }, {
+        "item" : "ZCTA5 19973",
+        "count" : "1"
+      }, {
+        "item" : "ZCTA5 19967",
+        "count" : "1"
+      }, {
+        "item" : "ZCTA5 19701",
+        "count" : "1"
+      }, {
+        "item" : "ZCTA5 19968",
+        "count" : "1"
+      }, {
+        "item" : "ZCTA5 19940",
+        "count" : "1"
+      } ],
+      "smallest" : "ZCTA5 19701",
+      "count" : "100",
+      "cardinality" : "64"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381365,
+    "name" : "Zip Code",
+    "dataTypeName" : "text",
+    "fieldName" : "zipcode",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107172,
+    "cachedContents" : {
+      "non_null" : "81",
+      "largest" : "19980",
+      "null" : "19",
+      "top" : [ {
+        "item" : "19977",
+        "count" : "4"
+      }, {
+        "item" : "19706",
+        "count" : "3"
+      }, {
+        "item" : "19709",
+        "count" : "2"
+      }, {
+        "item" : "19939",
+        "count" : "2"
+      }, {
+        "item" : "19945",
+        "count" : "2"
+      }, {
+        "item" : "19966",
+        "count" : "2"
+      }, {
+        "item" : "19904",
+        "count" : "2"
+      }, {
+        "item" : "19720",
+        "count" : "2"
+      }, {
+        "item" : "19971",
+        "count" : "2"
+      }, {
+        "item" : "19801",
+        "count" : "2"
+      }, {
+        "item" : "19941",
+        "count" : "2"
+      }, {
+        "item" : "19975",
+        "count" : "2"
+      }, {
+        "item" : "19901",
+        "count" : "2"
+      }, {
+        "item" : "19958",
+        "count" : "2"
+      }, {
+        "item" : "19810",
+        "count" : "1"
+      }, {
+        "item" : "19713",
+        "count" : "1"
+      }, {
+        "item" : "19804",
+        "count" : "1"
+      }, {
+        "item" : "19808",
+        "count" : "1"
+      }, {
+        "item" : "19953",
+        "count" : "1"
+      }, {
+        "item" : "19940",
+        "count" : "1"
+      } ],
+      "smallest" : "19701",
+      "count" : "100",
+      "cardinality" : "64"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381366,
+    "name" : "County",
+    "dataTypeName" : "text",
+    "fieldName" : "county",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107173,
+    "cachedContents" : {
+      "non_null" : "81",
+      "largest" : "Sussex County, Delaware",
+      "null" : "19",
+      "top" : [ {
+        "item" : "New Castle County, Delaware",
+        "count" : "35"
+      }, {
+        "item" : "Sussex County, Delaware",
+        "count" : "29"
+      }, {
+        "item" : "Kent County, Delaware",
+        "count" : "17"
+      } ],
+      "smallest" : "Kent County, Delaware",
+      "count" : "100",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381367,
+    "name" : "State",
+    "dataTypeName" : "text",
+    "fieldName" : "state",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 161107174,
+    "cachedContents" : {
+      "non_null" : "81",
+      "largest" : "DE",
+      "null" : "19",
+      "top" : [ {
+        "item" : "DE",
+        "count" : "81"
+      } ],
+      "smallest" : "DE",
+      "count" : "100",
+      "cardinality" : "1"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381368,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "fieldName" : "year",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107175,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "2022",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2022",
+        "count" : "81"
+      }, {
+        "item" : "0",
+        "count" : "19"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "2"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381369,
+    "name" : "Total Population",
+    "dataTypeName" : "number",
+    "fieldName" : "totpopulation",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107176,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "60514",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "19"
+      }, {
+        "item" : "26204",
+        "count" : "4"
+      }, {
+        "item" : "1984",
+        "count" : "3"
+      }, {
+        "item" : "28761",
+        "count" : "2"
+      }, {
+        "item" : "60514",
+        "count" : "2"
+      }, {
+        "item" : "7668",
+        "count" : "2"
+      }, {
+        "item" : "3109",
+        "count" : "2"
+      }, {
+        "item" : "37387",
+        "count" : "2"
+      }, {
+        "item" : "15043",
+        "count" : "2"
+      }, {
+        "item" : "9693",
+        "count" : "2"
+      }, {
+        "item" : "8519",
+        "count" : "2"
+      }, {
+        "item" : "16545",
+        "count" : "2"
+      }, {
+        "item" : "32513",
+        "count" : "2"
+      }, {
+        "item" : "39097",
+        "count" : "2"
+      }, {
+        "item" : "48954",
+        "count" : "2"
+      }, {
+        "item" : "15822",
+        "count" : "1"
+      }, {
+        "item" : "49746",
+        "count" : "1"
+      }, {
+        "item" : "26065",
+        "count" : "1"
+      }, {
+        "item" : "2173",
+        "count" : "1"
+      }, {
+        "item" : "6863",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "65"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381370,
+    "name" : "Number of Food Insecure",
+    "dataTypeName" : "number",
+    "fieldName" : "number_food_insecure",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107177,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "7090",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "28"
+      }, {
+        "item" : "2830",
+        "count" : "4"
+      }, {
+        "item" : "800",
+        "count" : "3"
+      }, {
+        "item" : "340",
+        "count" : "3"
+      }, {
+        "item" : "4730",
+        "count" : "2"
+      }, {
+        "item" : "3400",
+        "count" : "2"
+      }, {
+        "item" : "1780",
+        "count" : "2"
+      }, {
+        "item" : "300",
+        "count" : "2"
+      }, {
+        "item" : "1440",
+        "count" : "2"
+      }, {
+        "item" : "3550",
+        "count" : "2"
+      }, {
+        "item" : "1240",
+        "count" : "2"
+      }, {
+        "item" : "490",
+        "count" : "2"
+      }, {
+        "item" : "4680",
+        "count" : "2"
+      }, {
+        "item" : "1020",
+        "count" : "2"
+      }, {
+        "item" : "6820",
+        "count" : "2"
+      }, {
+        "item" : "5780",
+        "count" : "2"
+      }, {
+        "item" : "1050",
+        "count" : "2"
+      }, {
+        "item" : "40",
+        "count" : "2"
+      }, {
+        "item" : "6700",
+        "count" : "2"
+      }, {
+        "item" : "1680",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "51"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381371,
+    "name" : "Percent Food Insecure",
+    "dataTypeName" : "number",
+    "fieldName" : "pct_food_insecure",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107178,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "21",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "28"
+      }, {
+        "item" : "12",
+        "count" : "12"
+      }, {
+        "item" : "11",
+        "count" : "10"
+      }, {
+        "item" : "10",
+        "count" : "8"
+      }, {
+        "item" : "15",
+        "count" : "8"
+      }, {
+        "item" : "13",
+        "count" : "8"
+      }, {
+        "item" : "14",
+        "count" : "7"
+      }, {
+        "item" : "17",
+        "count" : "7"
+      }, {
+        "item" : "16",
+        "count" : "4"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      }, {
+        "item" : "21",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "18",
+        "count" : "1"
+      }, {
+        "item" : "7",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "14"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381372,
+    "name" : "Percent Homeowner",
+    "dataTypeName" : "number",
+    "fieldName" : "pcthomeowner",
+    "position" : 11,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107179,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "100",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "20"
+      }, {
+        "item" : "79.3",
+        "count" : "4"
+      }, {
+        "item" : "74.5",
+        "count" : "3"
+      }, {
+        "item" : "68.1",
+        "count" : "3"
+      }, {
+        "item" : "69.7",
+        "count" : "3"
+      }, {
+        "item" : "100",
+        "count" : "3"
+      }, {
+        "item" : "82.9",
+        "count" : "3"
+      }, {
+        "item" : "73.8",
+        "count" : "2"
+      }, {
+        "item" : "55.5",
+        "count" : "2"
+      }, {
+        "item" : "88.2",
+        "count" : "2"
+      }, {
+        "item" : "83.3",
+        "count" : "2"
+      }, {
+        "item" : "84.5",
+        "count" : "2"
+      }, {
+        "item" : "89.2",
+        "count" : "2"
+      }, {
+        "item" : "28",
+        "count" : "2"
+      }, {
+        "item" : "93.1",
+        "count" : "2"
+      }, {
+        "item" : "89",
+        "count" : "2"
+      }, {
+        "item" : "90.8",
+        "count" : "2"
+      }, {
+        "item" : "78.5",
+        "count" : "2"
+      }, {
+        "item" : "63.2",
+        "count" : "2"
+      }, {
+        "item" : "71.1",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "56"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381374,
+    "name" : "Percent on Disability",
+    "dataTypeName" : "number",
+    "fieldName" : "pctdisability",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107181,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "29.1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "22"
+      }, {
+        "item" : "12.1",
+        "count" : "4"
+      }, {
+        "item" : "10.9",
+        "count" : "3"
+      }, {
+        "item" : "18.1",
+        "count" : "3"
+      }, {
+        "item" : "12.7",
+        "count" : "3"
+      }, {
+        "item" : "18.4",
+        "count" : "3"
+      }, {
+        "item" : "13.4",
+        "count" : "2"
+      }, {
+        "item" : "17.4",
+        "count" : "2"
+      }, {
+        "item" : "15.4",
+        "count" : "2"
+      }, {
+        "item" : "14.3",
+        "count" : "2"
+      }, {
+        "item" : "15.8",
+        "count" : "2"
+      }, {
+        "item" : "17.2",
+        "count" : "2"
+      }, {
+        "item" : "11.8",
+        "count" : "2"
+      }, {
+        "item" : "14.4",
+        "count" : "2"
+      }, {
+        "item" : "15.1",
+        "count" : "2"
+      }, {
+        "item" : "14.9",
+        "count" : "2"
+      }, {
+        "item" : "15.7",
+        "count" : "2"
+      }, {
+        "item" : "15",
+        "count" : "2"
+      }, {
+        "item" : "19.5",
+        "count" : "2"
+      }, {
+        "item" : "16.3",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "54"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381377,
+    "name" : "Percent Unemployed",
+    "dataTypeName" : "number",
+    "fieldName" : "unemployed",
+    "position" : 13,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107184,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "33",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "24"
+      }, {
+        "item" : "6.2",
+        "count" : "6"
+      }, {
+        "item" : "4.3",
+        "count" : "5"
+      }, {
+        "item" : "4.7",
+        "count" : "5"
+      }, {
+        "item" : "4.1",
+        "count" : "4"
+      }, {
+        "item" : "8.9",
+        "count" : "3"
+      }, {
+        "item" : "5.2",
+        "count" : "2"
+      }, {
+        "item" : "6.8",
+        "count" : "2"
+      }, {
+        "item" : "7",
+        "count" : "2"
+      }, {
+        "item" : "2.1",
+        "count" : "2"
+      }, {
+        "item" : "1.4",
+        "count" : "2"
+      }, {
+        "item" : "7.5",
+        "count" : "2"
+      }, {
+        "item" : "5.9",
+        "count" : "2"
+      }, {
+        "item" : "6.3",
+        "count" : "2"
+      }, {
+        "item" : "4.5",
+        "count" : "2"
+      }, {
+        "item" : "2.7",
+        "count" : "2"
+      }, {
+        "item" : "9.7",
+        "count" : "2"
+      }, {
+        "item" : "5.8",
+        "count" : "2"
+      }, {
+        "item" : "2.6",
+        "count" : "2"
+      }, {
+        "item" : "5",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "46"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381379,
+    "name" : "Percent Poverty",
+    "dataTypeName" : "number",
+    "fieldName" : "pctpoverty",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107186,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "32.1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "24"
+      }, {
+        "item" : "8",
+        "count" : "4"
+      }, {
+        "item" : "6.8",
+        "count" : "4"
+      }, {
+        "item" : "13.2",
+        "count" : "3"
+      }, {
+        "item" : "5",
+        "count" : "3"
+      }, {
+        "item" : "11",
+        "count" : "3"
+      }, {
+        "item" : "6.5",
+        "count" : "2"
+      }, {
+        "item" : "2.1",
+        "count" : "2"
+      }, {
+        "item" : "4.9",
+        "count" : "2"
+      }, {
+        "item" : "16.1",
+        "count" : "2"
+      }, {
+        "item" : "20.3",
+        "count" : "2"
+      }, {
+        "item" : "29.5",
+        "count" : "2"
+      }, {
+        "item" : "8.7",
+        "count" : "2"
+      }, {
+        "item" : "4.7",
+        "count" : "2"
+      }, {
+        "item" : "9.6",
+        "count" : "2"
+      }, {
+        "item" : "16",
+        "count" : "2"
+      }, {
+        "item" : "10.6",
+        "count" : "2"
+      }, {
+        "item" : "5.9",
+        "count" : "2"
+      }, {
+        "item" : "2.6",
+        "count" : "2"
+      }, {
+        "item" : "9.4",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "51"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381381,
+    "name" : "Percent Black",
+    "dataTypeName" : "number",
+    "fieldName" : "pblack",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107188,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "73.3",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "26"
+      }, {
+        "item" : "38.4",
+        "count" : "4"
+      }, {
+        "item" : "3.2",
+        "count" : "3"
+      }, {
+        "item" : "11.9",
+        "count" : "3"
+      }, {
+        "item" : "10",
+        "count" : "3"
+      }, {
+        "item" : "73.3",
+        "count" : "3"
+      }, {
+        "item" : "45.1",
+        "count" : "2"
+      }, {
+        "item" : "5.8",
+        "count" : "2"
+      }, {
+        "item" : "8.5",
+        "count" : "2"
+      }, {
+        "item" : "25.4",
+        "count" : "2"
+      }, {
+        "item" : "27.1",
+        "count" : "2"
+      }, {
+        "item" : "13.8",
+        "count" : "2"
+      }, {
+        "item" : "26.7",
+        "count" : "2"
+      }, {
+        "item" : "37",
+        "count" : "2"
+      }, {
+        "item" : "1.2",
+        "count" : "2"
+      }, {
+        "item" : "38.7",
+        "count" : "2"
+      }, {
+        "item" : "4",
+        "count" : "2"
+      }, {
+        "item" : "19",
+        "count" : "1"
+      }, {
+        "item" : "11.8",
+        "count" : "1"
+      }, {
+        "item" : "16.8",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "53"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381384,
+    "name" : "Percent Hispanic",
+    "dataTypeName" : "number",
+    "fieldName" : "pcthispanic",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107191,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "60.1",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "23"
+      }, {
+        "item" : "7.2",
+        "count" : "5"
+      }, {
+        "item" : "7",
+        "count" : "4"
+      }, {
+        "item" : "6.3",
+        "count" : "3"
+      }, {
+        "item" : "3.8",
+        "count" : "3"
+      }, {
+        "item" : "1.9",
+        "count" : "2"
+      }, {
+        "item" : "6.7",
+        "count" : "2"
+      }, {
+        "item" : "13.2",
+        "count" : "2"
+      }, {
+        "item" : "8.1",
+        "count" : "2"
+      }, {
+        "item" : "11.9",
+        "count" : "2"
+      }, {
+        "item" : "7.8",
+        "count" : "2"
+      }, {
+        "item" : "1.8",
+        "count" : "2"
+      }, {
+        "item" : "8",
+        "count" : "2"
+      }, {
+        "item" : "5.7",
+        "count" : "2"
+      }, {
+        "item" : "6.8",
+        "count" : "2"
+      }, {
+        "item" : "1.3",
+        "count" : "2"
+      }, {
+        "item" : "16.8",
+        "count" : "2"
+      }, {
+        "item" : "3.1",
+        "count" : "2"
+      }, {
+        "item" : "2.7",
+        "count" : "2"
+      }, {
+        "item" : "9",
+        "count" : "2"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "50"
+    },
+    "format" : { }
+  }, {
+    "id" : 616381385,
+    "name" : "Median Household Income",
+    "dataTypeName" : "number",
+    "fieldName" : "median_income",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 161107192,
+    "cachedContents" : {
+      "non_null" : "100",
+      "largest" : "171528",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0",
+        "count" : "23"
+      }, {
+        "item" : "72279",
+        "count" : "4"
+      }, {
+        "item" : "69875",
+        "count" : "3"
+      }, {
+        "item" : "101181",
+        "count" : "2"
+      }, {
+        "item" : "84673",
+        "count" : "2"
+      }, {
+        "item" : "71577",
+        "count" : "2"
+      }, {
+        "item" : "90772",
+        "count" : "2"
+      }, {
+        "item" : "83732",
+        "count" : "2"
+      }, {
+        "item" : "119790",
+        "count" : "2"
+      }, {
+        "item" : "42453",
+        "count" : "2"
+      }, {
+        "item" : "80538",
+        "count" : "2"
+      }, {
+        "item" : "63815",
+        "count" : "2"
+      }, {
+        "item" : "72424",
+        "count" : "2"
+      }, {
+        "item" : "64261",
+        "count" : "2"
+      }, {
+        "item" : "61809",
+        "count" : "2"
+      }, {
+        "item" : "83923",
+        "count" : "1"
+      }, {
+        "item" : "71610",
+        "count" : "1"
+      }, {
+        "item" : "62596",
+        "count" : "1"
+      }, {
+        "item" : "67022",
+        "count" : "1"
+      }, {
+        "item" : "94471",
+        "count" : "1"
+      } ],
+      "smallest" : "0",
+      "count" : "100",
+      "cardinality" : "61"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "arcgis_connection" : {
+      "url" : "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Society/DE_Food_Resources/FeatureServer/4"
+    }
+  },
+  "owner" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "2cg8-ezyw",
+    "displayName" : "Delaware FirstMap",
+    "screenName" : "Delaware FirstMap",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,31 @@
+﻿=== System Python (App & Classical) ===
+Python 3.13.7
+
+fastapi                   0.135.3
+httpx                     0.28.1
+numpy                     2.5.2
+PuLP                      3.3.2
+pydantic                  2.13.5
+pydantic_core             2.46.5
+pytest                    9.0.1
+requests                  2.34.2
+safehttpx                 0.1.7
+scipy                     1.16.3
+uvicorn                   0.44.0
+
+=== Isolated QAOA Environment ===
+Python 3.11.6
+numpy               1.26.4
+PuLP                2.8.0
+qiskit              0.45.3
+qiskit-aer          0.13.3
+qiskit-algorithms   0.2.2
+qiskit-optimization 0.6.1
+qiskit-terra        0.45.3
+scipy               1.11.4
+
+=== Node / Frontend ===
+v22.19.0
+11.14.1
+
+

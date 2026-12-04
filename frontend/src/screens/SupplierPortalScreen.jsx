@@ -281,12 +281,39 @@ export default function SupplierPortalScreen() {
       };
 
       const res = await api.donateSupplierSurplus(payload);
-      addSupplierDonation(res.donation);
+      addSupplierDonation({ ...res.donation, latest_offer: res.active_offer });
       setSuccessResult(res);
+      refreshSupplierDonations();
     } catch (err) {
       alert(`Donation registration failed: ${err.message}`);
     } finally {
       setSubmitting(false);
+    }
+  };
+
+  const refreshBannerStatus = async () => {
+    if (!successResult?.donation_id) return;
+    try {
+      const detail = await api.getSupplierDonation(successResult.donation_id);
+      const latest = detail.offers?.[0] || null;
+      const prevRejected = (detail.offers || []).filter(o => o.status === 'rejected');
+      setSuccessResult(prev => ({
+        ...prev,
+        donation: detail.donation,
+        active_offer: latest && (latest.status === 'pending' || latest.status === 'accepted') ? latest : null,
+        offers: detail.offers || [],
+        message:
+          detail.donation?.status === 'accepted'
+            ? `Accepted by ${latest?.ngo_name}. Coordinate handover — reservation confirmed (not a completed delivery).`
+            : detail.donation?.status === 'offered' && latest
+              ? `Pending offer with ${latest.ngo_name}. Expires ${latest.expires_at?.replace('T', ' ').slice(0, 16)} UTC.`
+              : prevRejected.length > 0
+                ? `Rejected by ${prevRejected.map(o => o.ngo_name).join(', ')}. No other compatible NGO with remaining capacity is available.`
+                : prev.message,
+      }));
+      refreshSupplierDonations();
+    } catch (err) {
+      alert(`Could not refresh donation status: ${err.message}`);
     }
   };
 
@@ -311,7 +338,9 @@ export default function SupplierPortalScreen() {
         const matchesName = d.supplier_name?.toLowerCase().includes(q);
         const matchesDish = d.dish_name?.toLowerCase().includes(q);
         const matchesLoc = d.locality?.toLowerCase().includes(q);
-        const matchesNgo = d.assigned_ngo?.name?.toLowerCase().includes(q);
+        const matchesNgo =
+          d.assigned_ngo?.name?.toLowerCase().includes(q) ||
+          d.latest_offer?.ngo_name?.toLowerCase().includes(q);
         if (!matchesName && !matchesDish && !matchesLoc && !matchesNgo) return false;
       }
       return true;
@@ -356,9 +385,9 @@ export default function SupplierPortalScreen() {
               border: '1px solid rgba(255, 255, 255, 0.25)', borderRadius: 12,
               padding: '12px 18px', textAlign: 'center', minWidth: 120,
             }}>
-              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Total Rescued</div>
+              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Total Accepted</div>
               <div style={{ fontSize: 22, fontWeight: 800, color: 'white', marginTop: 2 }}>
-                {supplierMetrics.total_kg_rescued.toLocaleString()} kg
+                {(supplierMetrics?.total_kg_rescued ?? 0).toLocaleString()} kg
               </div>
             </div>
             <div style={{
@@ -366,9 +395,9 @@ export default function SupplierPortalScreen() {
               border: '1px solid rgba(255, 255, 255, 0.25)', borderRadius: 12,
               padding: '12px 18px', textAlign: 'center', minWidth: 120,
             }}>
-              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Meals Fed</div>
+              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Est. Servings</div>
               <div style={{ fontSize: 22, fontWeight: 800, color: 'white', marginTop: 2 }}>
-                {supplierMetrics.total_servings_fed.toLocaleString()}
+                {(supplierMetrics?.total_servings_fed ?? 0).toLocaleString()}
               </div>
             </div>
             <div style={{
@@ -376,9 +405,9 @@ export default function SupplierPortalScreen() {
               border: '1px solid rgba(255, 255, 255, 0.25)', borderRadius: 12,
               padding: '12px 18px', textAlign: 'center', minWidth: 120,
             }}>
-              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Value Saved</div>
+              <div style={{ fontSize: 11, fontWeight: 600, color: 'rgba(255,255,255,0.85)' }}>Est. Value</div>
               <div style={{ fontSize: 22, fontWeight: 800, color: 'white', marginTop: 2 }}>
-                ₹{supplierMetrics.total_value_inr.toLocaleString('en-IN')}
+                ₹{(supplierMetrics?.total_value_inr ?? 0).toLocaleString('en-IN')}
               </div>
             </div>
           </div>
@@ -774,23 +803,107 @@ export default function SupplierPortalScreen() {
             </button>
           </form>
 
-          {/* Success Confirmation Modal / Banner */}
+          {/* Success Confirmation / Offer Status Banner */}
           {successResult && (
             <div style={{
-              marginTop: 18, background: '#f0fdf4', border: '1.5px solid #86efac',
+              marginTop: 18,
+              background: successResult.donation?.status === 'accepted'
+                ? '#f0fdf4'
+                : successResult.active_offer
+                  ? '#eff6ff'
+                  : '#fef2f2',
+              border: `1.5px solid ${
+                successResult.donation?.status === 'accepted'
+                  ? '#86efac'
+                  : successResult.active_offer
+                    ? '#93c5fd'
+                    : '#fca5a5'
+              }`,
               borderRadius: 12, padding: '16px 20px',
             }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#166534', fontWeight: 800, fontSize: 15, marginBottom: 4 }}>
-                <CheckCircle2 size={20} />
-                <span>Surplus Donation Successfully Dispatched to NGO!</span>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8, marginBottom: 4 }}>
+                <div style={{
+                  display: 'flex', alignItems: 'center', gap: 8,
+                  color: successResult.donation?.status === 'accepted'
+                    ? '#166534'
+                    : successResult.active_offer
+                      ? '#1d4ed8'
+                      : '#b91c1c',
+                  fontWeight: 800, fontSize: 15,
+                }}>
+                  <CheckCircle2 size={20} />
+                  <span>
+                    {successResult.donation?.status === 'accepted'
+                      ? 'Donation Offer Accepted by NGO'
+                      : successResult.active_offer
+                        ? 'Donation Registered — Offer Pending NGO Acceptance'
+                        : 'Donation Registered — No Compatible NGO Available'}
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={refreshBannerStatus}
+                  style={{
+                    background: 'white', border: '1px solid #cbd5e1', borderRadius: 8,
+                    padding: '4px 10px', fontSize: 11, fontWeight: 700, color: '#334155',
+                    cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 4,
+                  }}
+                >
+                  <RefreshCw size={12} /> Refresh Status
+                </button>
               </div>
-              <p style={{ margin: '0 0 10px 0', fontSize: 13, color: '#15803d', lineHeight: 1.4 }}>
-                Donation <strong>{successResult.donation.id}</strong> has been allocated to <strong>{successResult.assigned_ngo.name}</strong> ({successResult.assigned_ngo.distance_km} km away).
+              <p style={{ margin: '0 0 10px 0', fontSize: 13, color: '#334155', lineHeight: 1.4 }}>
+                {successResult.message}
               </p>
-              <div style={{ background: 'white', padding: '10px 14px', borderRadius: 8, border: '1px solid #bbf7d0', fontSize: 12, color: '#334155' }}>
-                <div><strong>Assigned NGO Desk:</strong> {successResult.assigned_ngo.name}</div>
-                <div><strong>Relief Center Address:</strong> {successResult.assigned_ngo.address || 'Pune Network Center'}</div>
-                <div><strong>Direct Contact:</strong> {successResult.assigned_ngo.contact}</div>
+              <div style={{ background: 'white', padding: '10px 14px', borderRadius: 8, border: '1px solid #e2e8f0', fontSize: 12, color: '#334155', display: 'flex', flexDirection: 'column', gap: 4 }}>
+                <div><strong>Donation ID:</strong> {successResult.donation_id}</div>
+                <div>
+                  <strong>Status:</strong>{' '}
+                  <span style={{
+                    padding: '2px 8px', borderRadius: 12, fontSize: 11, fontWeight: 700,
+                    background: successResult.donation?.status === 'offered'
+                      ? '#fef9c3'
+                      : successResult.donation?.status === 'accepted'
+                        ? '#dcfce7'
+                        : '#fee2e2',
+                    color: successResult.donation?.status === 'offered'
+                      ? '#92400e'
+                      : successResult.donation?.status === 'accepted'
+                        ? '#166534'
+                        : '#b91c1c',
+                  }}>
+                    {successResult.donation?.status === 'offered' ? '⏳ Offer Pending'
+                      : successResult.donation?.status === 'accepted' ? '✅ Accepted'
+                      : successResult.donation?.status === 'listed' ? '📋 Listed (no NGO available)'
+                      : successResult.donation?.status || 'registered'}
+                  </span>
+                </div>
+                {successResult.active_offer && (
+                  <>
+                    <div><strong>{successResult.donation?.status === 'accepted' ? 'Accepted By:' : 'Offered To:'}</strong> {successResult.active_offer.ngo_name}</div>
+                    <div><strong>Quantity:</strong> {successResult.active_offer.quantity_kg} kg</div>
+                    {successResult.donation?.status === 'offered' && (
+                      <div><strong>Offer Expires:</strong> {successResult.active_offer.expires_at?.replace('T', ' ').slice(0, 16)} UTC
+                        {' '}<em style={{ color: '#94a3b8' }}>(30 min — demo assumption)</em>
+                      </div>
+                    )}
+                    <div style={{
+                      marginTop: 6, padding: '6px 10px', borderRadius: 6, fontSize: 11,
+                      background: successResult.donation?.status === 'accepted' ? '#dcfce7' : '#fef9c3',
+                      color: successResult.donation?.status === 'accepted' ? '#166534' : '#78350f',
+                    }}>
+                      {successResult.donation?.status === 'accepted'
+                        ? 'Next: Coordinate direct pickup with the NGO. Acceptance reserves capacity only — it does not verify physical delivery.'
+                        : 'ℹ️ Next: Waiting for NGO acceptance via Admin Portal (not a confirmed delivery yet). If rejected or expired, capacity releases and SproutQ retries remaining eligible NGOs.'}
+                    </div>
+                  </>
+                )}
+                {!successResult.active_offer && (
+                  <div style={{ marginTop: 6, padding: '6px 10px', background: '#fef2f2', borderRadius: 6, color: '#dc2626', fontSize: 11 }}>
+                    No compatible NGO accepting <strong>{successResult.donation?.category}</strong> with sufficient remaining storage was found right now.
+                    The donation stays listed and will not be re-offered to any NGO that already rejected it.
+                  </div>
+                )}
               </div>
             </div>
           )}
@@ -896,6 +1009,12 @@ export default function SupplierPortalScreen() {
             const isDispatched = d.status === 'ngo_dispatched';
             const isReceived = d.status === 'received_at_hub';
             const isPending = d.status === 'pending_pickup';
+            const isOffered = d.status === 'offered';
+            const isAccepted = d.status === 'accepted';
+            const isListed = d.status === 'listed';
+            const isCancelled = d.status === 'cancelled';
+            const latestOffer = d.latest_offer || (d.offers && d.offers[0]) || null;
+            const rejectedOffers = (d.offers || []).filter(o => o.status === 'rejected');
 
             return (
               <div
@@ -921,11 +1040,20 @@ export default function SupplierPortalScreen() {
 
                     <span style={{
                       padding: '3px 8px', borderRadius: 99, fontSize: 11, fontWeight: 700,
-                      background: isReceived ? '#dcfce7' : isDispatched ? '#e0f2fe' : '#fef3c7',
-                      color: isReceived ? '#15803d' : isDispatched ? '#0369a1' : '#b45309',
+                      background: (isReceived || isAccepted) ? '#dcfce7'
+                        : (isDispatched || isOffered) ? '#e0f2fe'
+                        : (isListed || isCancelled) ? '#fee2e2'
+                        : '#fef3c7',
+                      color: (isReceived || isAccepted) ? '#15803d'
+                        : (isDispatched || isOffered) ? '#0369a1'
+                        : (isListed || isCancelled) ? '#b91c1c'
+                        : '#b45309',
                       whiteSpace: 'nowrap',
                     }}>
-                      {d.status?.replace('_', ' ').toUpperCase()}
+                      {isOffered ? 'OFFER PENDING'
+                        : isAccepted ? 'OFFER ACCEPTED'
+                        : isListed ? 'LISTED — NO MATCH'
+                        : d.status?.replace('_', ' ').toUpperCase()}
                     </span>
                   </div>
 
@@ -934,13 +1062,44 @@ export default function SupplierPortalScreen() {
                     <div style={{ color: '#475569', marginTop: 3, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
                       <span><strong>{d.quantity_kg} kg</strong></span>
                       <span>&bull;</span>
-                      <span>~{d.servings_count || d.quantity_kg * 2} meals</span>
-                      <span>&bull;</span>
-                      <span style={{ color: '#16a34a', fontWeight: 700 }}>₹{d.food_value_inr?.toLocaleString('en-IN') || 0}</span>
+                      <span>{d.category?.replace('_', ' ')}</span>
+                      {d.food_value_inr > 0 && (
+                        <>
+                          <span>&bull;</span>
+                          <span style={{ color: '#16a34a', fontWeight: 700 }}>₹{d.food_value_inr.toLocaleString('en-IN')}</span>
+                        </>
+                      )}
                     </div>
                   </div>
 
-                  {d.assigned_ngo && (
+                  {latestOffer && (isOffered || isAccepted) && (
+                    <div style={{
+                      background: isAccepted ? '#f0fdf4' : '#eff6ff',
+                      padding: '8px 12px', borderRadius: 8,
+                      border: `1px solid ${isAccepted ? '#bbf7d0' : '#bfdbfe'}`,
+                      fontSize: 12,
+                    }}>
+                      <div style={{ color: isAccepted ? '#15803d' : '#1d4ed8', fontWeight: 700, fontSize: 11 }}>
+                        {isAccepted ? '✅ ACCEPTED BY NGO (RESERVATION CONFIRMED):' : '⏳ PENDING OFFER SENT TO:'}
+                      </div>
+                      <div style={{ color: '#0f172a', fontWeight: 700 }}>{latestOffer.ngo_name}</div>
+                      <div style={{ color: '#475569', fontSize: 11, marginTop: 2 }}>
+                        {isAccepted
+                          ? 'Next: Coordinate pickup directly. Not yet marked as delivered.'
+                          : `Expires ${latestOffer.expires_at?.replace('T', ' ').slice(0, 16)} UTC (30 min — demo assumption). Awaiting NGO response.`}
+                      </div>
+                    </div>
+                  )}
+
+                  {isListed && (
+                    <div style={{ background: '#fef2f2', padding: '8px 12px', borderRadius: 8, border: '1px solid #fecaca', fontSize: 12, color: '#991b1b' }}>
+                      {rejectedOffers.length > 0
+                        ? `Rejected by ${rejectedOffers.map(o => o.ngo_name).join(', ')}. No other compatible NGO with enough free storage (${d.quantity_kg} kg needed) is currently available.`
+                        : `No compatible NGO accepting ${d.category?.replace('_', ' ')} has ${d.quantity_kg} kg free storage right now.`}
+                    </div>
+                  )}
+
+                  {!latestOffer && d.assigned_ngo && (
                     <div style={{ background: '#f0fdf4', padding: '8px 12px', borderRadius: 8, border: '1px solid #bbf7d0', fontSize: 12 }}>
                       <div style={{ color: '#15803d', fontWeight: 700, fontSize: 11 }}>🎯 CONNECTED NGO HUB:</div>
                       <div style={{ color: '#0f172a', fontWeight: 700 }}>{d.assigned_ngo.name}</div>
@@ -958,6 +1117,29 @@ export default function SupplierPortalScreen() {
 
                   {/* Status Action Buttons */}
                   <div style={{ display: 'flex', gap: 6 }}>
+                    {(isOffered || isListed) && (
+                      <button
+                        onClick={async () => {
+                          setStatusUpdating(d.id);
+                          try {
+                            await api.cancelDonation(d.id);
+                            refreshSupplierDonations();
+                          } catch (err) {
+                            alert(`Cancel failed: ${err.message}`);
+                          } finally {
+                            setStatusUpdating(null);
+                          }
+                        }}
+                        disabled={statusUpdating === d.id}
+                        style={{
+                          background: '#f1f5f9', color: '#475569', border: '1px solid #cbd5e1',
+                          borderRadius: 6, padding: '5px 10px', fontSize: 11, fontWeight: 700,
+                          cursor: 'pointer',
+                        }}
+                      >
+                        Cancel Listing
+                      </button>
+                    )}
                     {isPending && (
                       <button
                         onClick={() => handleStatusChange(d.id, 'ngo_dispatched')}

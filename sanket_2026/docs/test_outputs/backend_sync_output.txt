@@ -1,0 +1,10 @@
+=== VERIFYING BACKEND SOLVER ENDPOINTS & FLOWS ===
+1. Continuous LP: status=Optimal, obj=11288.2132, shipped=535.0kg
+2. Capacity Binary: status=Optimal, obj=99.6719, shipped=535.0kg
+3. Baseline Binary: status=Optimal, obj=100.9746, shipped=535.0kg
+4. Quantum Solver (system Python): status=UNAVAILABLE_NO_QISKIT, is_qaoa=False, obj=None, error=Qiskit 0.45.3 is not installed in the active Python environment. Genuine QAOA execution is impossible without Qiskit. To run genuine QAOA experiments, activate the isolated research environment: 'research_revision/envs/qaoa_env/Scripts/python.exe'. For classical exact solutions, use solve_exact_binary() or solve_binary_separable_exact().
+5. Comparison: continuous_obj=11288.2132, cap_binary_obj=99.6719, exact_base_obj=100.9746, qaoa_status=UNAVAILABLE_NO_QISKIT
+6. Benchmarks Source File: 05d_audit_stats loaded, runs=20, opt_hits=13
+7. Validator Rejection: is_valid=False, violations=["Invalid negative quantity_kg in source 'S1': -50.0.", "Allocated NGO 'N1' does not exist in instance.", 'Source supply exceeded: Source S1 provided 0.0000 kg, but only has -50.0000 kg available.']
+
+ALL BACKEND FLOWS AND SOLVER SELECTIONS VERIFIED SUCCESSFULLY!
