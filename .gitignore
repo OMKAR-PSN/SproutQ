@@ -48,6 +48,7 @@ sproutq.db
 sproutq.db-wal
 sproutq.db-shm
 evidence/_test_dbs/
+artifacts/
 
 .env
 
