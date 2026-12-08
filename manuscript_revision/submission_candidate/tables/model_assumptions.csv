@@ -1,5 +1,0 @@
-model,granularity,enforced_constraints,omissions,reference_solver
-Continuous LP,Fractional kg,Supply; demand; storage; 150-kg edge cap,Atomicity,PuLP/CBC
-Binary baseline,Whole source,Source exclusivity,"Storage, demand, vehicle cap",Exact source-wise
-Capacity binary,Whole source,Exclusivity; shared storage,Demand and vehicle cap,PuLP/CBC
-Capacity-QUBO,40-kg units,Exclusivity; exact slack capacity,Demand and vehicle cap,Enumeration/QAOA

@@ -1,5 +1,0 @@
-model,decision,enforced,omitted,reference
-LP,kg flow,"Supply, demand, storage, edge cap",Atomicity,CBC
-Baseline,Whole batch,Exclusivity,"Storage, demand, vehicle",Exact scan
-Capacity binary,Whole batch,"Exclusivity, storage","Demand, vehicle",CBC
-Capacity-QUBO,Batch + slack,Same as capacity binary,"Demand, vehicle",Enum.

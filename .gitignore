@@ -49,6 +49,8 @@ sproutq.db-wal
 sproutq.db-shm
 evidence/_test_dbs/
 artifacts/
+manuscript_revision/
+*.zip
 
 .env
 

@@ -1,9 +1,0 @@
-{
-  "executions": 166,
-  "instances": 15,
-  "cases": 53,
-  "p1_shots": 50000,
-  "p1_ground_counts": 7,
-  "p1_allocation_feasible_counts": 1128,
-  "ground_utility": 33.680657
-}

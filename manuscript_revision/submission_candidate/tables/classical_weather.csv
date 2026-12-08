@@ -1,9 +1,0 @@
-scenario,method,allocated_kg,urgency_proxy,distance_km_kg,overload_kg
-4x4 canonical,LP fixed,535,454.17,5242.9,0
-4x4 canonical,LP heatwave urgency-only,535,492.51,5242.9,0
-Bottleneck,LP fixed,100,10.00,69.0,0
-Bottleneck,LP heatwave urgency-only,100,83.62,3058.3,0
-Pune 12x16 tight heat,LP fixed,1325,1090.57,8013.8,0
-Pune 12x16 tight heat,Binary capacity,570,481.30,4646.5,0
-Delaware 10x10,LP weather full,700,606.99,6285.3,0
-Delaware 10x10,Binary capacity,155,79.90,2227.3,0
